@@ -1,0 +1,1097 @@
+{
+  "version": "1.0",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T05:05:49.312Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-1e5f2257797d",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/11/513535.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2026-11-28T14:12:50.000Z",
+        "title_en": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+        "title_zh": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+        "title_display": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+        "summary_zh": "摘要信息较少，建议阅读原文：刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+        "summary_display": "摘要信息较少，建议阅读原文：刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+        "tags": [
+          "资讯",
+          "中国电信",
+          "华为"
+        ],
+        "score": 127.07,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：开源。",
+        "highlights_zh": [
+          "核心主题：刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+          "信息来源：量子位（2026/11/28）",
+          "入选说明：命中栏目关键词：开源。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-a71f78b8292c",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-11-29T10:00:00.000Z",
+        "title_en": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "title_zh": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "title_display": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "summary_zh": "摘要信息较少，建议阅读原文：Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "summary_display": "摘要信息较少，建议阅读原文：Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "tags": [],
+        "score": 119,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+          "信息来源：InfoQ 中文（2026/11/29）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-74cb34cca1e9",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-11-29T08:00:00.000Z",
+        "title_en": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+        "title_zh": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+        "title_display": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+        "summary_zh": "摘要信息较少，建议阅读原文：微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+        "summary_display": "摘要信息较少，建议阅读原文：微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+        "tags": [],
+        "score": 119,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+          "信息来源：InfoQ 中文（2026/11/29）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-6bb0a738efe2",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-11-27T16:15:06.000Z",
+        "title_en": "瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力",
+        "title_zh": "瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力",
+        "title_display": "瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力",
+        "summary_zh": "摘要信息较少，建议阅读原文：瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力",
+        "summary_display": "摘要信息较少，建议阅读原文：瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力",
+        "tags": [],
+        "score": 108.89,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：机器人。",
+        "highlights_zh": [
+          "核心主题：瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力",
+          "信息来源：InfoQ 中文（2026/11/27）",
+          "入选说明：命中栏目关键词：机器人。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-dd07da15eac5",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-11-29T10:00:00.000Z",
+        "title_en": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+        "title_zh": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+        "title_display": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：如何构建并实践生产级 SRE Agent？｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：如何构建并实践生产级 SRE Agent？｜AICon北京",
+        "tags": [],
+        "score": 102,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：如何构建并实践生产级 SRE Agent？｜AICon北京",
+          "信息来源：InfoQ 中文（2026/11/29）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-b605402bf881",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/11-29/10739487.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-11-29T01:24:47.000Z",
+        "title_en": "A股利好来了：重要调整明起实施，近4000亿增量资金即将进场",
+        "title_zh": "A股利好来了：重要调整明起实施，近4000亿增量资金即将进场",
+        "title_display": "A股利好来了：重要调整明起实施，近4000亿增量资金即将进场",
+        "summary_zh": "11月22日，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自2026年11月30日起实施。",
+        "summary_display": "11月22日，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自2026年11月30日起实施。",
+        "tags": [],
+        "score": 109.79,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：融资、股、A股。",
+        "highlights_zh": [
+          "核心主题：A股利好来了：重要调整明起实施，近4000亿增量资金即将进场",
+          "信息来源：中新网财经（2026/11/29）",
+          "入选说明：命中栏目关键词：融资、股、A股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-12dce73cf9ca",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/11-29/10739505.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-11-29T02:04:11.000Z",
+        "title_en": "金观平：稳资本市场就是稳发展大局",
+        "title_zh": "金观平：稳资本市场就是稳发展大局",
+        "title_display": "金观平：稳资本市场就是稳发展大局",
+        "summary_zh": "首次作出“资本市场事关经济发展大局”的定位表述，首次在一个月内两次就资本市场作出专门部署，首次明确使用“国家队”……11月27日召开的国务院常务会议，在研究持续深化资本市场投融资综合改革工作时，出现多个历史首次，彰显了对资本市场的重视，对促进市场平稳健康发展的决心。会议释放的信号",
+        "summary_display": "首次作出“资本市场事关经济发展大局”的定位表述，首次在一个月内两次就资本市场作出专门部署，首次明确使用“国家队”……11月27日召开的国务院常务会议，在研究持续深化资本市场投融资综合改革工作时，出现多个历史首次，彰显了对资本市场的重视，对促进市场平稳健康发展的决心。会议释放的信号",
+        "tags": [],
+        "score": 94.18,
+        "category": "finance",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：融资。",
+        "highlights_zh": [
+          "核心主题：金观平：稳资本市场就是稳发展大局",
+          "信息来源：中新网财经（2026/11/29）",
+          "入选说明：命中栏目关键词：融资。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-da9e800d60bd",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/11-29/10739541.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-11-29T04:16:08.000Z",
+        "title_en": "1100余个项目涉资产规模近7万亿 央企专业化整合再提速",
+        "title_zh": "1100余个项目涉资产规模近7万亿 央企专业化整合再提速",
+        "title_display": "1100余个项目涉资产规模近7万亿 央企专业化整合再提速",
+        "summary_zh": "摘要信息较少，建议阅读原文：1100余个项目涉资产规模近7万亿 央企专业化整合再提速",
+        "summary_display": "摘要信息较少，建议阅读原文：1100余个项目涉资产规模近7万亿 央企专业化整合再提速",
+        "tags": [],
+        "score": 87.5,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：1100余个项目涉资产规模近7万亿 央企专业化整合再提速",
+          "信息来源：中新网财经（2026/11/29）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-4d759dadb12c",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/11-29/10739524.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-11-29T03:20:57.000Z",
+        "title_en": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”",
+        "title_zh": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”",
+        "title_display": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”",
+        "summary_zh": "中新网海口11月29日电 (记者 王子谦)海南全岛封关运作即将满一年，有意“掘金”自贸港的市场主体关注开放机遇。中共海南省委深改办(自贸港工委办)副主任王奉利28日说，海南推动政策从制度文本走向产业场景、从单项优惠走向系统集成，让企业真正用得上、用得好。",
+        "summary_display": "中新网海口11月29日电 (记者 王子谦)海南全岛封关运作即将满一年，有意“掘金”自贸港的市场主体关注开放机遇。中共海南省委深改办(自贸港工委办)副主任王奉利28日说，海南推动政策从制度文本走向产业场景、从单项优惠走向系统集成，让企业真正用得上、用得好。",
+        "tags": [],
+        "score": 86.95,
+        "category": "finance",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：海南官员谈自贸港机遇：多项政策能“同时享、组合用”",
+          "信息来源：中新网财经（2026/11/29）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-85b1be81b53a",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/11-29/10739499.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-11-29T01:52:14.000Z",
+        "title_en": "前十个月物流需求向新 新动能支撑明显",
+        "title_zh": "前十个月物流需求向新 新动能支撑明显",
+        "title_display": "前十个月物流需求向新 新动能支撑明显",
+        "summary_zh": "央视新闻客户端消息(新闻联播)：中国物流与采购联合会今天(11月28日)发布的数据显示，今年1—10月，我国物流运行延续稳中有进、质效提升的发展态势，高端物流需求加快释放，新动能拉动作用进一步增强。",
+        "summary_display": "央视新闻客户端消息(新闻联播)：中国物流与采购联合会今天(11月28日)发布的数据显示，今年1—10月，我国物流运行延续稳中有进、质效提升的发展态势，高端物流需求加快释放，新动能拉动作用进一步增强。",
+        "tags": [],
+        "score": 86.06,
+        "category": "finance",
+        "confidence_score": 91,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：前十个月物流需求向新 新动能支撑明显",
+          "信息来源：中新网财经（2026/11/29）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-9a690fe85132",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-11-28T16:28:16.000Z",
+        "title_en": "美方被曝正施压以色列落实加沙停火协议",
+        "title_zh": "美方被曝正施压以色列落实加沙停火协议",
+        "title_display": "美方被曝正施压以色列落实加沙停火协议",
+        "summary_zh": "据以色列方面28日消息，由美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺夫向以色列看守政府总理内塔尼亚胡施压，督促其落实加沙停火协议。",
+        "summary_display": "据以色列方面28日消息，由美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺夫向以色列看守政府总理内塔尼亚胡施压，督促其落实加沙停火协议。",
+        "tags": [],
+        "score": 96.42,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、停火。",
+        "highlights_zh": [
+          "核心主题：美方被曝正施压以色列落实加沙停火协议",
+          "信息来源：中新网国际（2026/11/28）",
+          "入选说明：命中栏目关键词：美国、停火。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-cce286e6c513",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/11-29/10739544.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-11-29T04:26:43.000Z",
+        "title_en": "八国外长发联合声明 呼吁巴勒斯坦于2027年第一季度举行选举",
+        "title_zh": "八国外长发联合声明 呼吁巴勒斯坦于2027年第一季度举行选举",
+        "title_display": "八国外长发联合声明 呼吁巴勒斯坦于2027年第一季度举行选举",
+        "summary_zh": "中新网11月29日电 综合外媒报道，法国、澳大利亚、加拿大、比利时、卢森堡、挪威、波兰和英国八国外交部长28日发表联合声明，呼吁巴勒斯坦民族权力机构在2027年第一季度举行立法委员会选举和总统选举。此前，阿巴斯10月10日发布总统令，宣布将两场选举推迟至2027年9月11日同时举",
+        "summary_display": "中新网11月29日电 综合外媒报道，法国、澳大利亚、加拿大、比利时、卢森堡、挪威、波兰和英国八国外交部长28日发表联合声明，呼吁巴勒斯坦民族权力机构在2027年第一季度举行立法委员会选举和总统选举。此前，阿巴斯10月10日发布总统令，宣布将两场选举推迟至2027年9月11日同时举",
+        "tags": [],
+        "score": 95.61,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：外交。",
+        "highlights_zh": [
+          "核心主题：八国外长发联合声明 呼吁巴勒斯坦于2027年第一季度举行选举",
+          "信息来源：中新网国际（2026/11/29）",
+          "入选说明：命中栏目关键词：外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-20735ef76296",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/11-29/10739538.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-11-29T04:07:36.000Z",
+        "title_en": "美国加州突发5级地震",
+        "title_zh": "美国加州突发5级地震",
+        "title_display": "美国加州突发5级地震",
+        "summary_zh": "中新网11月29日电 据法新社报道，美国加利福尼亚州当地时间28日发生5.0级地震，洛杉矶地区窗户震动。",
+        "summary_display": "中新网11月29日电 据法新社报道，美国加利福尼亚州当地时间28日发生5.0级地震，洛杉矶地区窗户震动。",
+        "tags": [],
+        "score": 95.42,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：美国加州突发5级地震",
+          "信息来源：中新网国际（2026/11/29）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-2521c3473d01",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/11-29/10739469.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-11-28T22:38:04.000Z",
+        "title_en": "纽约举行感恩节大游行 100个大型充气装置创纪录",
+        "title_zh": "纽约举行感恩节大游行 100个大型充气装置创纪录",
+        "title_display": "纽约举行感恩节大游行 100个大型充气装置创纪录",
+        "summary_zh": "中新社纽约11月28日电 (记者 王帆)因恶劣天气延期的第100届梅西百货感恩节大游行28日在美国纽约曼哈顿举行。今年的游行规模创下历史纪录，涉及100个大型充气装置、28辆花车、31组小丑队伍以及多支行进乐队和表演团体。",
+        "summary_display": "中新社纽约11月28日电 (记者 王帆)因恶劣天气延期的第100届梅西百货感恩节大游行28日在美国纽约曼哈顿举行。今年的游行规模创下历史纪录，涉及100个大型充气装置、28辆花车、31组小丑队伍以及多支行进乐队和表演团体。",
+        "tags": [],
+        "score": 92.12,
+        "category": "world",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：纽约举行感恩节大游行 100个大型充气装置创纪录",
+          "信息来源：中新网国际（2026/11/28）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-f94e5b3dddab",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/11-28/10739130.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-11-28T01:49:00.000Z",
+        "title_en": "【国际3分钟】警惕“切香肠”伎俩 日本核试探敲响地区安全警钟",
+        "title_zh": "【国际3分钟】警惕“切香肠”伎俩 日本核试探敲响地区安全警钟",
+        "title_display": "【国际3分钟】警惕“切香肠”伎俩 日本核试探敲响地区安全警钟",
+        "summary_zh": "视频：【国际3分钟】警惕“切香肠”伎俩 日本核试探敲响地区安全警钟来源：中央广电总台国际在线",
+        "summary_display": "视频：【国际3分钟】警惕“切香肠”伎俩 日本核试探敲响地区安全警钟来源：中央广电总台国际在线",
+        "tags": [],
+        "score": 87.63,
+        "category": "world",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、日本。",
+        "highlights_zh": [
+          "核心主题：【国际3分钟】警惕“切香肠”伎俩 日本核试探敲响地区安全警钟",
+          "信息来源：中新网国际（2026/11/28）",
+          "入选说明：命中栏目关键词：国际、日本。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-dd07da15eac5",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-11-29T10:00:00.000Z",
+        "title_en": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+        "title_zh": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+        "title_display": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：如何构建并实践生产级 SRE Agent？｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：如何构建并实践生产级 SRE Agent？｜AICon北京",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：如何构建并实践生产级 SRE Agent？｜AICon北京",
+          "信息来源：InfoQ 中文（2026/11/29）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-d97457593ebb",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/11/513611.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-11-29T03:30:12.000Z",
+        "title_en": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+        "title_zh": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+        "title_display": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+        "summary_zh": "摘要信息较少，建议阅读原文：刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+        "summary_display": "摘要信息较少，建议阅读原文：刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+        "tags": [
+          "资讯",
+          "Anthropic"
+        ],
+        "score": 87.04,
+        "category": "ai",
+        "confidence_score": 96,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+          "信息来源：量子位（2026/11/29）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-269343212aa4",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-11-29T11:00:00.000Z",
+        "title_en": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+        "title_zh": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+        "title_display": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+        "summary_zh": "摘要信息较少，建议阅读原文：Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+        "summary_display": "摘要信息较少，建议阅读原文：Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+        "tags": [],
+        "score": 80,
+        "category": "ai",
+        "confidence_score": 89,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+          "信息来源：InfoQ 中文（2026/11/29）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-899e2acf2c43",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-11-29T10:00:00.000Z",
+        "title_en": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+        "title_zh": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+        "title_display": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+        "summary_zh": "摘要信息较少，建议阅读原文：Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+        "summary_display": "摘要信息较少，建议阅读原文：Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+        "tags": [],
+        "score": 80,
+        "category": "ai",
+        "confidence_score": 89,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+          "信息来源：InfoQ 中文（2026/11/29）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-416a9d8e6016",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/11/513577.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-11-28T14:38:56.000Z",
+        "title_en": "200亿美元…史上最贵AI自媒体",
+        "title_zh": "200亿美元…史上最贵AI自媒体",
+        "title_display": "200亿美元…史上最贵AI自媒体",
+        "summary_zh": "摘要信息较少，建议阅读原文：200亿美元…史上最贵AI自媒体",
+        "summary_display": "摘要信息较少，建议阅读原文：200亿美元…史上最贵AI自媒体",
+        "tags": [
+          "资讯",
+          "AI",
+          "Anthropic"
+        ],
+        "score": 79.33,
+        "category": "ai",
+        "confidence_score": 88,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：200亿美元…史上最贵AI自媒体",
+          "信息来源：量子位（2026/11/28）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-67ba2ab836fc",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/11-29/10739474.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-11-29T00:33:06.000Z",
+        "title_en": "新疆有大范围降雪天气 南海海域和东北地区等地有大风",
+        "title_zh": "新疆有大范围降雪天气 南海海域和东北地区等地有大风",
+        "title_display": "新疆有大范围降雪天气 南海海域和东北地区等地有大风",
+        "summary_zh": "中新网11月29日电 据中央气象台网站消息，昨日，新疆北部出现强降雪，内蒙古中部、华北北部及山东、辽宁等地风力较大。预计未来三天，还将有冷空气影响北方地区，新疆北部、内蒙古东部及东北地区等地多雨雪天气，新疆天山山区局地有暴雪或大暴雪，关注对交通、旅游、能源保供、农牧业、人体健康等",
+        "summary_display": "中新网11月29日电 据中央气象台网站消息，昨日，新疆北部出现强降雪，内蒙古中部、华北北部及山东、辽宁等地风力较大。预计未来三天，还将有冷空气影响北方地区，新疆北部、内蒙古东部及东北地区等地多雨雪天气，新疆天山山区局地有暴雪或大暴雪，关注对交通、旅游、能源保供、农牧业、人体健康等",
+        "tags": [],
+        "score": 101.27,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、天气。",
+        "highlights_zh": [
+          "核心主题：新疆有大范围降雪天气 南海海域和东北地区等地有大风",
+          "信息来源：中新网社会（2026/11/29）",
+          "入选说明：命中栏目关键词：交通、天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-47f894d506a3",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/11-29/10739539.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-11-29T04:18:04.000Z",
+        "title_en": "“考生雇人假报名挤走对手”，“公考围岗”如何治？",
+        "title_zh": "“考生雇人假报名挤走对手”，“公考围岗”如何治？",
+        "title_display": "“考生雇人假报名挤走对手”，“公考围岗”如何治？",
+        "summary_zh": "中新网北京11月29日电(记者 邵萌)11月29日，中央机关及其直属机构2027年度考试录用公务员公共科目笔试正式开考。",
+        "summary_display": "中新网北京11月29日电(记者 邵萌)11月29日，中央机关及其直属机构2027年度考试录用公务员公共科目笔试正式开考。",
+        "tags": [],
+        "score": 95.52,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：公共。",
+        "highlights_zh": [
+          "核心主题：“考生雇人假报名挤走对手”，“公考围岗”如何治？",
+          "信息来源：中新网社会（2026/11/29）",
+          "入选说明：命中栏目关键词：公共。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-52ba5c770806",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/11-29/10739510.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-11-29T02:29:38.000Z",
+        "title_en": "青藏铁路护路员旦增旺堆：铁路通了 就是家乡的希望通了",
+        "title_zh": "青藏铁路护路员旦增旺堆：铁路通了 就是家乡的希望通了",
+        "title_display": "青藏铁路护路员旦增旺堆：铁路通了 就是家乡的希望通了",
+        "summary_zh": "中新网拉萨11月29日电 题：青藏铁路护路员旦增旺堆：铁路通了 就是家乡的希望通了",
+        "summary_display": "中新网拉萨11月29日电 题：青藏铁路护路员旦增旺堆：铁路通了 就是家乡的希望通了",
+        "tags": [],
+        "score": 94.44,
+        "category": "society",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：铁路。",
+        "highlights_zh": [
+          "核心主题：青藏铁路护路员旦增旺堆：铁路通了 就是家乡的希望通了",
+          "信息来源：中新网社会（2026/11/29）",
+          "入选说明：命中栏目关键词：铁路。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-406b56681767",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/11-29/10739488.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-11-29T01:43:40.000Z",
+        "title_en": "西安交通大学举办第八届“金色梧桐节”",
+        "title_zh": "西安交通大学举办第八届“金色梧桐节”",
+        "title_display": "西安交通大学举办第八届“金色梧桐节”",
+        "summary_zh": "中新网西安11月29日电 (记者 阿琳娜)九处主题景观、六处趣味打卡点、十六项主题活动……西安交通大学第八届“金色梧桐节”23日至29日在兴庆校区、雁塔校区、创新港同步举办。",
+        "summary_display": "中新网西安11月29日电 (记者 阿琳娜)九处主题景观、六处趣味打卡点、十六项主题活动……西安交通大学第八届“金色梧桐节”23日至29日在兴庆校区、雁塔校区、创新港同步举办。",
+        "tags": [],
+        "score": 93.98,
+        "category": "society",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通。",
+        "highlights_zh": [
+          "核心主题：西安交通大学举办第八届“金色梧桐节”",
+          "信息来源：中新网社会（2026/11/29）",
+          "入选说明：命中栏目关键词：交通。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-80d3a3dcdc3a",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/11-29/10739477.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-11-29T00:47:53.000Z",
+        "title_en": "陕西兴平一民办小学“卖惨骗捐”：4人被逮捕 5人被立案审查",
+        "title_zh": "陕西兴平一民办小学“卖惨骗捐”：4人被逮捕 5人被立案审查",
+        "title_display": "陕西兴平一民办小学“卖惨骗捐”：4人被逮捕 5人被立案审查",
+        "summary_zh": "中新网陕西兴平11月29日电 (记者 张一辰 杨英琦)陕西兴平市牵手希望小学相关负责人涉嫌诈骗案近日引发社会关注。28日，兴平市人民政府官网发布情况通报，称已逮捕4人，并对5名相关负责人立案审查。",
+        "summary_display": "中新网陕西兴平11月29日电 (记者 张一辰 杨英琦)陕西兴平市牵手希望小学相关负责人涉嫌诈骗案近日引发社会关注。28日，兴平市人民政府官网发布情况通报，称已逮捕4人，并对5名相关负责人立案审查。",
+        "tags": [],
+        "score": 93.42,
+        "category": "society",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：社会。",
+        "highlights_zh": [
+          "核心主题：陕西兴平一民办小学“卖惨骗捐”：4人被逮捕 5人被立案审查",
+          "信息来源：中新网社会（2026/11/29）",
+          "入选说明：命中栏目关键词：社会。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-269343212aa4",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-11-29T11:00:00.000Z",
+      "title_en": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+      "title_zh": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+      "title_display": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+      "summary_zh": "摘要信息较少，建议阅读原文：Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+      "summary_display": "摘要信息较少，建议阅读原文：Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+        "关键内容：摘要信息较少，建议阅读原文：Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-a71f78b8292c",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-11-29T10:00:00.000Z",
+      "title_en": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "title_zh": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "title_display": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "summary_zh": "摘要信息较少，建议阅读原文：Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "summary_display": "摘要信息较少，建议阅读原文：Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "关键内容：摘要信息较少，建议阅读原文：Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-dd07da15eac5",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-11-29T10:00:00.000Z",
+      "title_en": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "title_zh": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "title_display": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "summary_zh": "摘要信息较少，建议阅读原文：如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "summary_display": "摘要信息较少，建议阅读原文：如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：如何构建并实践生产级 SRE Agent？｜AICon北京",
+        "关键内容：摘要信息较少，建议阅读原文：如何构建并实践生产级 SRE Agent？｜AICon北京",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-899e2acf2c43",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-11-29T10:00:00.000Z",
+      "title_en": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+      "title_zh": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+      "title_display": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+      "summary_zh": "摘要信息较少，建议阅读原文：Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+      "summary_display": "摘要信息较少，建议阅读原文：Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+        "关键内容：摘要信息较少，建议阅读原文：Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-74cb34cca1e9",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-11-29T08:00:00.000Z",
+      "title_en": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "title_zh": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "title_display": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "summary_zh": "摘要信息较少，建议阅读原文：微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "summary_display": "摘要信息较少，建议阅读原文：微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+        "关键内容：摘要信息较少，建议阅读原文：微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 16,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 1,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
