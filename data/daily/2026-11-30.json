@@ -1,0 +1,1099 @@
+{
+  "version": "1.0",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T05:44:51.518Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-b6f6d6742f34",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1696099",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-11-30T00:32:59.000Z",
+        "title_en": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+        "title_zh": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+        "title_display": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+        "summary_zh": "· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 · 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 · 神舟二十三号成功着陆，中国空间站首名外籍航天员返回 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 · 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 · 神舟二十三号成功着陆，中国空间站首名外籍航天员返回 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "早报",
+          "Claude",
+          "Siri AI",
+          "SpaceX",
+          "张朝阳",
+          "特斯拉"
+        ],
+        "score": 146.88,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：系统、航天、空间站。",
+        "highlights_zh": [
+          "核心主题：早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+          "信息来源：爱范儿（2026/11/30）",
+          "入选说明：命中栏目关键词：系统、航天、空间站。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-f1bc00b97754",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/11/513820.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2026-11-30T03:41:09.000Z",
+        "title_en": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+        "title_zh": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+        "title_display": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+        "summary_zh": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+        "summary_display": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+        "tags": [
+          "资讯",
+          "范式智能"
+        ],
+        "score": 129.76,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：开源。",
+        "highlights_zh": [
+          "核心主题：范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+          "信息来源：量子位（2026/11/30）",
+          "入选说明：命中栏目关键词：开源。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ecde1bbe3941",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-11-30T10:12:33.000Z",
+        "title_en": "从微服务到智能体：分布式系统的下一次演进",
+        "title_zh": "从微服务到智能体：分布式系统的下一次演进",
+        "title_display": "从微服务到智能体：分布式系统的下一次演进",
+        "summary_zh": "摘要信息较少，建议阅读原文：从微服务到智能体：分布式系统的下一次演进",
+        "summary_display": "摘要信息较少，建议阅读原文：从微服务到智能体：分布式系统的下一次演进",
+        "tags": [],
+        "score": 114,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：系统。",
+        "highlights_zh": [
+          "核心主题：从微服务到智能体：分布式系统的下一次演进",
+          "信息来源：InfoQ 中文（2026/11/30）",
+          "入选说明：命中栏目关键词：系统。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-ff4fcdd62da6",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1696135",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-11-28T00:50:17.000Z",
+        "title_en": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
+        "title_zh": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
+        "title_display": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
+        "summary_zh": "· 千问辟遥后训练负责人离职，称将起诉发布者 · 小鹏机器人在广州车展上岗讲车，明年将进入部分门店 · 海康威视回应「取消大小周遭抵制」报道：不属实 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "· 千问辟遥后训练负责人离职，称将起诉发布者 · 小鹏机器人在广州车展上岗讲车，明年将进入部分门店 · 海康威视回应「取消大小周遭抵制」报道：不属实 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "早报",
+          "OpenAI",
+          "世界模型",
+          "广州车展",
+          "李斌"
+        ],
+        "score": 112,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：机器人。",
+        "highlights_zh": [
+          "核心主题：早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
+          "信息来源：爱范儿（2026/11/28）",
+          "入选说明：命中栏目关键词：机器人。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-a71f78b8292c",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-11-29T10:00:00.000Z",
+        "title_en": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "title_zh": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "title_display": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "summary_zh": "摘要信息较少，建议阅读原文：Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "summary_display": "摘要信息较少，建议阅读原文：Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "tags": [],
+        "score": 107.15,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+          "信息来源：InfoQ 中文（2026/11/29）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-146d1760546b",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10739959.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-11-30T03:06:11.000Z",
+        "title_en": "机构与中长期资金年内净买入A股近8500亿元",
+        "title_zh": "机构与中长期资金年内净买入A股近8500亿元",
+        "title_display": "机构与中长期资金年内净买入A股近8500亿元",
+        "summary_zh": "记者从中国证监会了解到，今年以来，公募基金、券商自营、各类养老金、保险资金等机构投资者和中长期资金积极入市，合计净买入A股近8500亿元。10月初以来，相关资金逆势净买入约2800亿元，在市场波动期间持续发挥稳定作用。",
+        "summary_display": "记者从中国证监会了解到，今年以来，公募基金、券商自营、各类养老金、保险资金等机构投资者和中长期资金积极入市，合计净买入A股近8500亿元。10月初以来，相关资金逆势净买入约2800亿元，在市场波动期间持续发挥稳定作用。",
+        "tags": [],
+        "score": 110.41,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股、基金。",
+        "highlights_zh": [
+          "核心主题：机构与中长期资金年内净买入A股近8500亿元",
+          "信息来源：中新网财经（2026/11/30）",
+          "入选说明：命中栏目关键词：股、A股、基金。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-47c9016c1a44",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10739883.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-11-30T01:53:59.000Z",
+        "title_en": "今日起A股融资保证金比例下限降至80%",
+        "title_zh": "今日起A股融资保证金比例下限降至80%",
+        "title_display": "今日起A股融资保证金比例下限降至80%",
+        "summary_zh": "摘要信息较少，建议阅读原文：今日起A股融资保证金比例下限降至80%",
+        "summary_display": "摘要信息较少，建议阅读原文：今日起A股融资保证金比例下限降至80%",
+        "tags": [],
+        "score": 109.69,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：融资、股、A股。",
+        "highlights_zh": [
+          "核心主题：今日起A股融资保证金比例下限降至80%",
+          "信息来源：中新网财经（2026/11/30）",
+          "入选说明：命中栏目关键词：融资、股、A股。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-7445cdd0f421",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10739995.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-11-30T03:51:16.000Z",
+        "title_en": "A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%",
+        "title_zh": "A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%",
+        "title_display": "A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%",
+        "summary_zh": "A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%；物理AI、半导体板块爆发，电脑硬件、通信设备上涨；煤炭下跌",
+        "summary_display": "A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%；物理AI、半导体板块爆发，电脑硬件、通信设备上涨；煤炭下跌",
+        "tags": [],
+        "score": 102.86,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股。",
+        "highlights_zh": [
+          "核心主题：A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%",
+          "信息来源：中新网财经（2026/11/30）",
+          "入选说明：命中栏目关键词：股、A股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-22f3d9dd6486",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10739987.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-11-30T03:41:55.000Z",
+        "title_en": "第四届“嘉庚论坛”在上海举行",
+        "title_zh": "第四届“嘉庚论坛”在上海举行",
+        "title_display": "第四届“嘉庚论坛”在上海举行",
+        "summary_zh": "2026年11月26日，第四届“嘉庚论坛”在上海交通大学召开举行。中国科学院副院长、党组成员，陈嘉庚科学奖基金会副理事长汪克强，中国科学院院士、上海交通大学校长丁奎岭，中国银行党委委员、副行长黄学玲，上海市教育委员会副主任张娣芳，上海市闵行区委常委、常务副区长华英姿出席开幕式并致",
+        "summary_display": "2026年11月26日，第四届“嘉庚论坛”在上海交通大学召开举行。中国科学院副院长、党组成员，陈嘉庚科学奖基金会副理事长汪克强，中国科学院院士、上海交通大学校长丁奎岭，中国银行党委委员、副行长黄学玲，上海市教育委员会副主任张娣芳，上海市闵行区委常委、常务副区长华英姿出席开幕式并致",
+        "tags": [],
+        "score": 102.77,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行、基金。",
+        "highlights_zh": [
+          "核心主题：第四届“嘉庚论坛”在上海举行",
+          "信息来源：中新网财经（2026/11/30）",
+          "入选说明：命中栏目关键词：银行、基金。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-fa5e51d974ea",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10739986.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-11-30T03:41:27.000Z",
+        "title_en": "金融滴灌算力 “中国芯”：宁波银行贴息贷款护航国产芯片企业攻坚创新",
+        "title_zh": "金融滴灌算力 “中国芯”：宁波银行贴息贷款护航国产芯片企业攻坚创新",
+        "title_display": "金融滴灌算力 “中国芯”：宁波银行贴息贷款护航国产芯片企业攻坚创新",
+        "summary_zh": "在深圳这片科创热土上，众多深耕硬科技赛道的企业，正以自主研发与持续创新，成为新质生产力版图中不可或缺的力量。BY科技股份有限公司(以下简称“BY科技”)便是国产算力芯片硬科技企业中的代表。该企业产品广泛应用于 AI智算、云计算等前沿领域，下游服务腾讯、中国移动等头部云厂商与运营商",
+        "summary_display": "在深圳这片科创热土上，众多深耕硬科技赛道的企业，正以自主研发与持续创新，成为新质生产力版图中不可或缺的力量。BY科技股份有限公司(以下简称“BY科技”)便是国产算力芯片硬科技企业中的代表。该企业产品广泛应用于 AI智算、云计算等前沿领域，下游服务腾讯、中国移动等头部云厂商与运营商",
+        "tags": [],
+        "score": 102.77,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、银行。",
+        "highlights_zh": [
+          "核心主题：金融滴灌算力 “中国芯”：宁波银行贴息贷款护航国产芯片企业攻坚创新",
+          "信息来源：中新网财经（2026/11/30）",
+          "入选说明：命中栏目关键词：股、银行。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-e7e5a227f64a",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/11-30/10740009.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-11-30T05:03:52.000Z",
+        "title_en": "马斯克现身海湖庄园与特朗普同框合照：两人面带微笑，竖起大拇指",
+        "title_zh": "马斯克现身海湖庄园与特朗普同框合照：两人面带微笑，竖起大拇指",
+        "title_display": "马斯克现身海湖庄园与特朗普同框合照：两人面带微笑，竖起大拇指",
+        "summary_zh": "中新网11月30日电 综合外媒报道，当地时间11月29日，美国总统特朗普的小女儿蒂芙尼·特朗普在社交媒体上发布了几张合照，并配文写道“最好的团队”。照片中，美国企业家马斯克同总统特朗普站在一起，面带微笑。",
+        "summary_display": "中新网11月30日电 综合外媒报道，当地时间11月29日，美国总统特朗普的小女儿蒂芙尼·特朗普在社交媒体上发布了几张合照，并配文写道“最好的团队”。照片中，美国企业家马斯克同总统特朗普站在一起，面带微笑。",
+        "tags": [],
+        "score": 95.59,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：马斯克现身海湖庄园与特朗普同框合照：两人面带微笑，竖起大拇指",
+          "信息来源：中新网国际（2026/11/30）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-58f7c3000c8c",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/11-30/10739996.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-11-30T04:00:36.000Z",
+        "title_en": "美国阿拉斯加附近海域发生7.4级地震 美方发布海啸预警",
+        "title_zh": "美国阿拉斯加附近海域发生7.4级地震 美方发布海啸预警",
+        "title_display": "美国阿拉斯加附近海域发生7.4级地震 美方发布海啸预警",
+        "summary_zh": "中新网11月30日电 据美国《新闻周刊》援引美国地质调查局地震信息网当地时间29日消息，阿拉斯加拉特群岛附近海域当晚发生7.4级地震。",
+        "summary_display": "中新网11月30日电 据美国《新闻周刊》援引美国地质调查局地震信息网当地时间29日消息，阿拉斯加拉特群岛附近海域当晚发生7.4级地震。",
+        "tags": [],
+        "score": 94.96,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：美国阿拉斯加附近海域发生7.4级地震 美方发布海啸预警",
+          "信息来源：中新网国际（2026/11/30）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ae79873c8831",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/11-30/10739985.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-11-30T03:33:37.000Z",
+        "title_en": "美国阿拉斯加附近海域发生7.4级地震",
+        "title_zh": "美国阿拉斯加附近海域发生7.4级地震",
+        "title_display": "美国阿拉斯加附近海域发生7.4级地震",
+        "summary_zh": "新华社快讯：据美国地质调查局地震信息网当地时间29日消息，阿拉斯加拉特群岛附近海域发生7.4级地震。",
+        "summary_display": "新华社快讯：据美国地质调查局地震信息网当地时间29日消息，阿拉斯加拉特群岛附近海域发生7.4级地震。",
+        "tags": [],
+        "score": 94.69,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：美国阿拉斯加附近海域发生7.4级地震",
+          "信息来源：中新网国际（2026/11/30）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-82a63640ad88",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/11-29/10739710.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-11-29T11:10:53.000Z",
+        "title_en": "泽连斯基：乌方愿沿当前战线停火并与俄方谈判",
+        "title_zh": "泽连斯基：乌方愿沿当前战线停火并与俄方谈判",
+        "title_display": "泽连斯基：乌方愿沿当前战线停火并与俄方谈判",
+        "summary_zh": "中新网11月29日电 综合《基辅独立报》《乌克兰真理报》等乌媒29日报道，乌克兰总统泽连斯基当天在接受采访时表示，乌方愿意沿军事接触线停火，并转向与俄罗斯进行外交谈判。他表示，这是一种非常重大的妥协，但乌克兰已准备好。",
+        "summary_display": "中新网11月29日电 综合《基辅独立报》《乌克兰真理报》等乌媒29日报道，乌克兰总统泽连斯基当天在接受采访时表示，乌方愿意沿军事接触线停火，并转向与俄罗斯进行外交谈判。他表示，这是一种非常重大的妥协，但乌克兰已准备好。",
+        "tags": [],
+        "score": 92.86,
+        "category": "world",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：外交、停火。",
+        "highlights_zh": [
+          "核心主题：泽连斯基：乌方愿沿当前战线停火并与俄方谈判",
+          "信息来源：中新网国际（2026/11/29）",
+          "入选说明：命中栏目关键词：外交、停火。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-dd33a6e5bef2",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/11-30/10739820.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-11-30T00:29:19.000Z",
+        "title_en": "巴基斯坦出兵增援沙特 “伊斯兰版北约”机制迎来实战检验",
+        "title_zh": "巴基斯坦出兵增援沙特 “伊斯兰版北约”机制迎来实战检验",
+        "title_display": "巴基斯坦出兵增援沙特 “伊斯兰版北约”机制迎来实战检验",
+        "summary_zh": "沙特屡遭胡塞武装袭击，巴基斯坦出兵增援，土耳其尚未派遣部队，“伊斯兰版北约”机制迎来实战检验｜国际早察",
+        "summary_display": "沙特屡遭胡塞武装袭击，巴基斯坦出兵增援，土耳其尚未派遣部队，“伊斯兰版北约”机制迎来实战检验｜国际早察",
+        "tags": [],
+        "score": 92.85,
+        "category": "world",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际。",
+        "highlights_zh": [
+          "核心主题：巴基斯坦出兵增援沙特 “伊斯兰版北约”机制迎来实战检验",
+          "信息来源：中新网国际（2026/11/30）",
+          "入选说明：命中栏目关键词：国际。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-14a45316970e",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-11-30T11:00:00.000Z",
+        "title_en": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+        "title_zh": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+        "title_display": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+        "summary_zh": "摘要信息较少，建议阅读原文：Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+        "summary_display": "摘要信息较少，建议阅读原文：Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+          "信息来源：InfoQ 中文（2026/11/30）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-db6340f54aea",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/YUzfNZZD8CZQqfJAGBl6",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-11-30T10:00:00.000Z",
+        "title_en": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+        "title_zh": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+        "title_display": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/11/30）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-76c031453d51",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/11/513824.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-11-30T03:49:14.000Z",
+        "title_en": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+        "title_zh": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+        "title_display": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+        "summary_zh": "摘要信息较少，建议阅读原文：刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+        "summary_display": "摘要信息较少，建议阅读原文：刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+        "tags": [
+          "资讯",
+          "AI数学"
+        ],
+        "score": 86.84,
+        "category": "ai",
+        "confidence_score": 96,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+          "信息来源：量子位（2026/11/30）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-668102da89db",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/xA1EeJY3z43WGUUWNKDW",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-11-30T13:00:00.000Z",
+        "title_en": "Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+        "title_zh": "Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+        "title_display": "Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+        "summary_zh": "摘要信息较少，建议阅读原文：Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+        "summary_display": "摘要信息较少，建议阅读原文：Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+        "tags": [],
+        "score": 80,
+        "category": "ai",
+        "confidence_score": 89,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+          "信息来源：InfoQ 中文（2026/11/30）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-a65d473e1538",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/b0LGQxtxjwT0PQ2ETaCu",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-11-30T12:00:00.000Z",
+        "title_en": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+        "title_zh": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+        "title_display": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+        "summary_zh": "摘要信息较少，建议阅读原文：禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+        "summary_display": "摘要信息较少，建议阅读原文：禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+        "tags": [],
+        "score": 80,
+        "category": "ai",
+        "confidence_score": 89,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+          "信息来源：InfoQ 中文（2026/11/30）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-007648e3ed85",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10739911.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-11-30T02:31:05.000Z",
+        "title_en": "成渝铁路重庆至江津段改造工程新金家岩隧道贯通",
+        "title_zh": "成渝铁路重庆至江津段改造工程新金家岩隧道贯通",
+        "title_display": "成渝铁路重庆至江津段改造工程新金家岩隧道贯通",
+        "summary_zh": "中新网重庆11月30日电 (何蓬磊 张旭)记者29日从中国铁路成都局集团有限公司重庆建设指挥部获悉，由中铁八局承建的新金家岩隧道当日顺利贯通，为成渝铁路重庆至江津段改造工程后续施工奠定坚实基础。",
+        "summary_display": "中新网重庆11月30日电 (何蓬磊 张旭)记者29日从中国铁路成都局集团有限公司重庆建设指挥部获悉，由中铁八局承建的新金家岩隧道当日顺利贯通，为成渝铁路重庆至江津段改造工程后续施工奠定坚实基础。",
+        "tags": [],
+        "score": 94.06,
+        "category": "society",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：铁路。",
+        "highlights_zh": [
+          "核心主题：成渝铁路重庆至江津段改造工程新金家岩隧道贯通",
+          "信息来源：中新网社会（2026/11/30）",
+          "入选说明：命中栏目关键词：铁路。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-2398685f0ba4",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10739821.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-11-30T00:34:47.000Z",
+        "title_en": "全国大部天气晴朗干燥 南方多地将挑战12月最暖纪录",
+        "title_zh": "全国大部天气晴朗干燥 南方多地将挑战12月最暖纪录",
+        "title_display": "全国大部天气晴朗干燥 南方多地将挑战12月最暖纪录",
+        "summary_zh": "中国天气网讯 今天(11月30日)，全国大部晴朗天气居多，空气干燥，而新疆北部等地仍有雨雪。未来一周冷空气实力不强，大江南北气温普遍处于较常年同期偏高的状态，南方暖热突出，12月初贵州、重庆、湖北、安徽、湖南、江西一带不少地方最高气温将突破或挑战历史同期极值。",
+        "summary_display": "中国天气网讯 今天(11月30日)，全国大部晴朗天气居多，空气干燥，而新疆北部等地仍有雨雪。未来一周冷空气实力不强，大江南北气温普遍处于较常年同期偏高的状态，南方暖热突出，12月初贵州、重庆、湖北、安徽、湖南、江西一带不少地方最高气温将突破或挑战历史同期极值。",
+        "tags": [],
+        "score": 92.9,
+        "category": "society",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气。",
+        "highlights_zh": [
+          "核心主题：全国大部天气晴朗干燥 南方多地将挑战12月最暖纪录",
+          "信息来源：中新网社会（2026/11/30）",
+          "入选说明：命中栏目关键词：天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-b456c9b1da16",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10739815.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-11-29T23:50:53.000Z",
+        "title_en": "打乱节奏、形成“路障”、诱发“路怒”——“龟速车” 应规束",
+        "title_zh": "打乱节奏、形成“路障”、诱发“路怒”——“龟速车” 应规束",
+        "title_display": "打乱节奏、形成“路障”、诱发“路怒”——“龟速车” 应规束",
+        "summary_zh": "清晨，城市快速路的早高峰车流如织。道路监控画面里，一辆白色轿车以明显低于其他车辆的速度在最左侧车道行驶。后方车流被迫向右变道，刹车灯交替闪烁……",
+        "summary_display": "清晨，城市快速路的早高峰车流如织。道路监控画面里，一辆白色轿车以明显低于其他车辆的速度在最左侧车道行驶。后方车流被迫向右变道，刹车灯交替闪烁……",
+        "tags": [],
+        "score": 92.46,
+        "category": "society",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：城市。",
+        "highlights_zh": [
+          "核心主题：打乱节奏、形成“路障”、诱发“路怒”——“龟速车” 应规束",
+          "信息来源：中新网社会（2026/11/29）",
+          "入选说明：命中栏目关键词：城市。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-20dbe61fe59d",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10740017.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-11-30T05:37:05.000Z",
+        "title_en": "湖北一中学通报“学生购买演出服穿完退货”",
+        "title_zh": "湖北一中学通报“学生购买演出服穿完退货”",
+        "title_display": "湖北一中学通报“学生购买演出服穿完退货”",
+        "summary_zh": "中新网11月30日电 据郧西县第三中学微信公众号消息，11月29日晚，湖北郧西县第三中学发布情况说明，具体内容如下：",
+        "summary_display": "中新网11月30日电 据郧西县第三中学微信公众号消息，11月29日晚，湖北郧西县第三中学发布情况说明，具体内容如下：",
+        "tags": [],
+        "score": 87.92,
+        "category": "society",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：湖北一中学通报“学生购买演出服穿完退货”",
+          "信息来源：中新网社会（2026/11/30）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-3df22db2c8a1",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10740023.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-11-30T05:36:17.000Z",
+        "title_en": "网络直播间里热闹相亲竟是剧本诈骗 26人被刑拘",
+        "title_zh": "网络直播间里热闹相亲竟是剧本诈骗 26人被刑拘",
+        "title_display": "网络直播间里热闹相亲竟是剧本诈骗 26人被刑拘",
+        "summary_zh": "二三十元的小礼物，在网络相亲直播间被包装成入场券：刷礼物后才能进入私域直播间，和心仪对象单独聊天。表白、加微信、约定见面，每推进一步都要继续打赏。有人短短几天就刷出一万五千元。而直播间里热闹相亲的女嘉宾，很可能是一群有家庭有孩子的人扮演的。",
+        "summary_display": "二三十元的小礼物，在网络相亲直播间被包装成入场券：刷礼物后才能进入私域直播间，和心仪对象单独聊天。表白、加微信、约定见面，每推进一步都要继续打赏。有人短短几天就刷出一万五千元。而直播间里热闹相亲的女嘉宾，很可能是一群有家庭有孩子的人扮演的。",
+        "tags": [],
+        "score": 87.91,
+        "category": "society",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：网络直播间里热闹相亲竟是剧本诈骗 26人被刑拘",
+          "信息来源：中新网社会（2026/11/30）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-668102da89db",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/xA1EeJY3z43WGUUWNKDW",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-11-30T13:00:00.000Z",
+      "title_en": "Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+      "title_zh": "Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+      "title_display": "Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+      "summary_zh": "摘要信息较少，建议阅读原文：Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+      "summary_display": "摘要信息较少，建议阅读原文：Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+        "关键内容：摘要信息较少，建议阅读原文：Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-a65d473e1538",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/b0LGQxtxjwT0PQ2ETaCu",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-11-30T12:00:00.000Z",
+      "title_en": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+      "title_zh": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+      "title_display": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+      "summary_zh": "摘要信息较少，建议阅读原文：禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+      "summary_display": "摘要信息较少，建议阅读原文：禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+        "关键内容：摘要信息较少，建议阅读原文：禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-14a45316970e",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-11-30T11:00:00.000Z",
+      "title_en": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "title_zh": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "title_display": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "summary_zh": "摘要信息较少，建议阅读原文：Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "summary_display": "摘要信息较少，建议阅读原文：Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+        "关键内容：摘要信息较少，建议阅读原文：Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-e254e01dc94d",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/mUVdzXxz31yQeu027alx",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-11-30T10:51:12.000Z",
+      "title_en": "Arm NSS 助力《无限暖暖》3.0 版本，开启更绚丽生动的移动游戏体验",
+      "title_zh": "Arm NSS 助力《无限暖暖》3.0 版本，开启更绚丽生动的移动游戏体验",
+      "title_display": "Arm NSS 助力《无限暖暖》3.0 版本，开启更绚丽生动的移动游戏体验",
+      "summary_zh": "摘要信息较少，建议阅读原文：Arm NSS 助力《无限暖暖》3.0 版本，开启更绚丽生动的移动游戏体验",
+      "summary_display": "摘要信息较少，建议阅读原文：Arm NSS 助力《无限暖暖》3.0 版本，开启更绚丽生动的移动游戏体验",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Arm NSS 助力《无限暖暖》3.0 版本，开启更绚丽生动的移动游戏体验",
+        "关键内容：摘要信息较少，建议阅读原文：Arm NSS 助力《无限暖暖》3.0 版本，开启更绚丽生动的移动游戏体验",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-ecde1bbe3941",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-11-30T10:12:33.000Z",
+      "title_en": "从微服务到智能体：分布式系统的下一次演进",
+      "title_zh": "从微服务到智能体：分布式系统的下一次演进",
+      "title_display": "从微服务到智能体：分布式系统的下一次演进",
+      "summary_zh": "摘要信息较少，建议阅读原文：从微服务到智能体：分布式系统的下一次演进",
+      "summary_display": "摘要信息较少，建议阅读原文：从微服务到智能体：分布式系统的下一次演进",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：从微服务到智能体：分布式系统的下一次演进",
+        "关键内容：摘要信息较少，建议阅读原文：从微服务到智能体：分布式系统的下一次演进",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 13,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 2,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 1,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
