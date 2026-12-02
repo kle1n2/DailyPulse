@@ -1,0 +1,1097 @@
+{
+  "version": "1.0",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T19:43:26.796Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-4146541ba1e4",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-02T19:27:38.000Z",
+        "title_en": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+        "title_zh": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+        "title_display": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+        "summary_zh": "摘要信息较少，建议阅读原文：Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+        "summary_display": "摘要信息较少，建议阅读原文：Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+        "tags": [],
+        "score": 135.84,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：开源。",
+        "highlights_zh": [
+          "核心主题：Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+          "信息来源：InfoQ 中文（2026/12/2）",
+          "入选说明：命中栏目关键词：开源。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-372037a5bf6a",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/514404.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2026-12-02T06:22:10.000Z",
+        "title_en": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+        "title_zh": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+        "title_display": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+        "summary_zh": "摘要信息较少，建议阅读原文：刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+        "summary_display": "摘要信息较少，建议阅读原文：刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+        "tags": [
+          "资讯",
+          "首页轮播",
+          "AWS",
+          "re:Invent 2026",
+          "云计算",
+          "亚马逊云科技"
+        ],
+        "score": 134.99,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：开源、云计算。",
+        "highlights_zh": [
+          "核心主题：刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+          "信息来源：量子位（2026/12/2）",
+          "入选说明：命中栏目关键词：开源、云计算。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-d1475a5aaa16",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/514400.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2026-12-02T06:04:44.000Z",
+        "title_en": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+        "title_zh": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+        "title_display": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+        "summary_zh": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+        "summary_display": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+        "tags": [
+          "资讯",
+          "OmAI联汇"
+        ],
+        "score": 125.81,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+          "信息来源：量子位（2026/12/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-bfc1601c28aa",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1697546",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-02T09:01:18.000Z",
+        "title_en": "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
+        "title_zh": "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
+        "title_display": "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
+        "summary_zh": "旗舰模型也要卷能效比 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "旗舰模型也要卷能效比 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "AIGC",
+          "AI",
+          "Step 5",
+          "阶跃星辰"
+        ],
+        "score": 117.58,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
+          "信息来源：爱范儿（2026/12/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-21496b9afc19",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-02T15:43:45.000Z",
+        "title_en": "影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
+        "title_zh": "影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
+        "title_display": "影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
+        "summary_zh": "摘要信息较少，建议阅读原文：影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
+        "summary_display": "摘要信息较少，建议阅读原文：影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
+        "tags": [],
+        "score": 116.6,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
+          "信息来源：InfoQ 中文（2026/12/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-a209344f7633",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-02/10741598.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-02T11:54:25.000Z",
+        "title_en": "报告：安徽A股上市公司“含科量”近八成",
+        "title_zh": "报告：安徽A股上市公司“含科量”近八成",
+        "title_display": "报告：安徽A股上市公司“含科量”近八成",
+        "summary_zh": "中新网合肥12月2日电 (记者 张强)12月2日，最新发布的《安徽上市公司发展报告(2026)》(以下简称《报告》)显示，截至2025年底，安徽省上市公司总数达211家。其中，该省185家A股上市公司中有高新技术企业138家，占比近八成。",
+        "summary_display": "中新网合肥12月2日电 (记者 张强)12月2日，最新发布的《安徽上市公司发展报告(2026)》(以下简称《报告》)显示，截至2025年底，安徽省上市公司总数达211家。其中，该省185家A股上市公司中有高新技术企业138家，占比近八成。",
+        "tags": [],
+        "score": 99.31,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股。",
+        "highlights_zh": [
+          "核心主题：报告：安徽A股上市公司“含科量”近八成",
+          "信息来源：中新网财经（2026/12/2）",
+          "入选说明：命中栏目关键词：股、A股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-3226c9f727f7",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-02/10741711.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-02T14:33:23.000Z",
+        "title_en": "广西柳城县多家制糖企业“甜蜜”开榨",
+        "title_zh": "广西柳城县多家制糖企业“甜蜜”开榨",
+        "title_display": "广西柳城县多家制糖企业“甜蜜”开榨",
+        "summary_zh": "中新网广西柳州12月2日电(汤晓逵 雷昕 张琳)近日，广西柳州市柳城县境内的广西凤糖生化股份有限公司凤山糖厂、柳城糖厂、六塘公司三家制糖企业开榨，拉开了柳城全县新一年度榨季的序幕。",
+        "summary_display": "中新网广西柳州12月2日电(汤晓逵 雷昕 张琳)近日，广西柳州市柳城县境内的广西凤糖生化股份有限公司凤山糖厂、柳城糖厂、六塘公司三家制糖企业开榨，拉开了柳城全县新一年度榨季的序幕。",
+        "tags": [],
+        "score": 92.9,
+        "category": "finance",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股。",
+        "highlights_zh": [
+          "核心主题：广西柳城县多家制糖企业“甜蜜”开榨",
+          "信息来源：中新网财经（2026/12/2）",
+          "入选说明：命中栏目关键词：股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-dbd8ff375da1",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-02/10741722.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-02T14:56:35.000Z",
+        "title_en": "四川先进材料，在供需对接中寻找产业“咬合点”",
+        "title_zh": "四川先进材料，在供需对接中寻找产业“咬合点”",
+        "title_display": "四川先进材料，在供需对接中寻找产业“咬合点”",
+        "summary_zh": "中新网眉山12月2日电 (单鹏)四川省先进材料产业链供需对接活动2日在眉山举行。会上发布的四川省先进材料产业链供需对接清单及技术成果供需清单，合计200余个条目，藏着四川先进材料产业真实的微观图景。",
+        "summary_display": "中新网眉山12月2日电 (单鹏)四川省先进材料产业链供需对接活动2日在眉山举行。会上发布的四川省先进材料产业链供需对接清单及技术成果供需清单，合计200余个条目，藏着四川先进材料产业真实的微观图景。",
+        "tags": [],
+        "score": 85.13,
+        "category": "finance",
+        "confidence_score": 90,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：四川先进材料，在供需对接中寻找产业“咬合点”",
+          "信息来源：中新网财经（2026/12/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-a24958dc505b",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-02/10741720.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-02T14:46:50.000Z",
+        "title_en": "广西首座500千伏装配式变电站投产 500千伏变电站达30座",
+        "title_zh": "广西首座500千伏装配式变电站投产 500千伏变电站达30座",
+        "title_display": "广西首座500千伏装配式变电站投产 500千伏变电站达30座",
+        "summary_zh": "中新网广西玉林12月2日电(韦露 刘恒 陈思萌)12月2日17时，位于广西玉林市博白县的南方电网500千伏龙景输变电工程正式投运。该工程的变电站是广西第30个500千伏变电站，也是广西首座500千伏装配式变电站。",
+        "summary_display": "中新网广西玉林12月2日电(韦露 刘恒 陈思萌)12月2日17时，位于广西玉林市博白县的南方电网500千伏龙景输变电工程正式投运。该工程的变电站是广西第30个500千伏变电站，也是广西首座500千伏装配式变电站。",
+        "tags": [],
+        "score": 85.03,
+        "category": "finance",
+        "confidence_score": 90,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：广西首座500千伏装配式变电站投产 500千伏变电站达30座",
+          "信息来源：中新网财经（2026/12/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-07d2c7d0fa0f",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-02/10741724.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-02T14:44:14.000Z",
+        "title_en": "巴菲特走了，留下6.1万倍的答案",
+        "title_zh": "巴菲特走了，留下6.1万倍的答案",
+        "title_display": "巴菲特走了，留下6.1万倍的答案",
+        "summary_zh": "摘要信息较少，建议阅读原文：巴菲特走了，留下6.1万倍的答案",
+        "summary_display": "摘要信息较少，建议阅读原文：巴菲特走了，留下6.1万倍的答案",
+        "tags": [],
+        "score": 85.01,
+        "category": "finance",
+        "confidence_score": 90,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：巴菲特走了，留下6.1万倍的答案",
+          "信息来源：中新网财经（2026/12/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "news-cd7493ec37a0",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-02/10741669.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-02T13:33:32.000Z",
+        "title_en": "阿联酋宣布退出苏丹问题“四方安全对话”机制",
+        "title_zh": "阿联酋宣布退出苏丹问题“四方安全对话”机制",
+        "title_display": "阿联酋宣布退出苏丹问题“四方安全对话”机制",
+        "summary_zh": "中新社北京12月2日电 阿布扎比消息：当地时间12月2日，阿联酋外交部发表声明称，由于在解决苏丹冲突的优先事项上存在分歧，阿联酋决定退出苏丹问题“四方安全对话”机制，并已通知美国、沙特阿拉伯和埃及三国，该决定即刻生效。",
+        "summary_display": "中新社北京12月2日电 阿布扎比消息：当地时间12月2日，阿联酋外交部发表声明称，由于在解决苏丹冲突的优先事项上存在分歧，阿联酋决定退出苏丹问题“四方安全对话”机制，并已通知美国、沙特阿拉伯和埃及三国，该决定即刻生效。",
+        "tags": [],
+        "score": 108.3,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、外交、冲突。",
+        "highlights_zh": [
+          "核心主题：阿联酋宣布退出苏丹问题“四方安全对话”机制",
+          "信息来源：中新网国际（2026/12/2）",
+          "入选说明：命中栏目关键词：美国、外交、冲突。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-12b2f9db5595",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-02/10741597.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-02T11:50:39.000Z",
+        "title_en": "阿联酋退出苏丹问题四方机制",
+        "title_zh": "阿联酋退出苏丹问题四方机制",
+        "title_display": "阿联酋退出苏丹问题四方机制",
+        "summary_zh": "中新网12月2日电 阿联酋外交部2日发布声明表示，由于在解决苏丹冲突的优先事项上存在分歧，阿联酋决定退出苏丹问题“四方安全对话”机制，即刻生效。目前，阿联酋外交部已将这一决定通报该机制其他三个成员国美国、沙特阿拉伯和埃及。",
+        "summary_display": "中新网12月2日电 阿联酋外交部2日发布声明表示，由于在解决苏丹冲突的优先事项上存在分歧，阿联酋决定退出苏丹问题“四方安全对话”机制，即刻生效。目前，阿联酋外交部已将这一决定通报该机制其他三个成员国美国、沙特阿拉伯和埃及。",
+        "tags": [],
+        "score": 107.27,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、外交、冲突。",
+        "highlights_zh": [
+          "核心主题：阿联酋退出苏丹问题四方机制",
+          "信息来源：中新网国际（2026/12/2）",
+          "入选说明：命中栏目关键词：美国、外交、冲突。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-f35b0b547667",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-02/10741379.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-02T07:29:55.000Z",
+        "title_en": "闪评丨引入核潜艇？日本右翼的“敲门砖”还是“丧钟”",
+        "title_zh": "闪评丨引入核潜艇？日本右翼的“敲门砖”还是“丧钟”",
+        "title_display": "闪评丨引入核潜艇？日本右翼的“敲门砖”还是“丧钟”",
+        "summary_zh": "据日本共同通讯社报道，日本防卫大臣小泉进次郎12月1日在参议院外交防卫委员会会议上表示，他认为日本引进核动力潜艇并不违反宪法。引进核动力潜艇问题是日本政府计划于年内完成的“安保三文件”修订工作的焦点之一。",
+        "summary_display": "据日本共同通讯社报道，日本防卫大臣小泉进次郎12月1日在参议院外交防卫委员会会议上表示，他认为日本引进核动力潜艇并不违反宪法。引进核动力潜艇问题是日本政府计划于年内完成的“安保三文件”修订工作的焦点之一。",
+        "tags": [],
+        "score": 96.66,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本、外交。",
+        "highlights_zh": [
+          "核心主题：闪评丨引入核潜艇？日本右翼的“敲门砖”还是“丧钟”",
+          "信息来源：中新网国际（2026/12/2）",
+          "入选说明：命中栏目关键词：日本、外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ee71542612c8",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-02/10741736.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-02T15:57:16.000Z",
+        "title_en": "柬埔寨“高棉传统婚礼”申遗成功",
+        "title_zh": "柬埔寨“高棉传统婚礼”申遗成功",
+        "title_display": "柬埔寨“高棉传统婚礼”申遗成功",
+        "summary_zh": "中新社金边12月2日电 (张安琪 杨强)当地时间12月2日，柬埔寨申报的“高棉传统婚礼”正式列入联合国教科文组织人类非物质文化遗产代表作名录。柬埔寨首相洪玛奈在贺信中表示，这是柬埔寨全民族的骄傲，也是柬文化遗产保护工作取得的又一项成就。",
+        "summary_display": "中新社金边12月2日电 (张安琪 杨强)当地时间12月2日，柬埔寨申报的“高棉传统婚礼”正式列入联合国教科文组织人类非物质文化遗产代表作名录。柬埔寨首相洪玛奈在贺信中表示，这是柬埔寨全民族的骄傲，也是柬文化遗产保护工作取得的又一项成就。",
+        "tags": [],
+        "score": 93.74,
+        "category": "world",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：联合国。",
+        "highlights_zh": [
+          "核心主题：柬埔寨“高棉传统婚礼”申遗成功",
+          "信息来源：中新网国际（2026/12/2）",
+          "入选说明：命中栏目关键词：联合国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-63ec8e7b0558",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-02/10741580.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-02T11:56:01.000Z",
+        "title_en": "“2026中日观光交流会”在东京举办",
+        "title_zh": "“2026中日观光交流会”在东京举办",
+        "title_display": "“2026中日观光交流会”在东京举办",
+        "summary_zh": "中新网东京12月2日电(记者 朱晨曦)12月1日，由中国驻东京旅游办事处主办的“2026中日观光交流会”在日本东京举办。日本国土交通省观光厅、日本国家旅游局(JNTO)、日本旅行业协会(JATA)、全国旅行业协会(ANTA)、阪急交通社、JTB等旅游机构和企业，以及航空、支付、通",
+        "summary_display": "中新网东京12月2日电(记者 朱晨曦)12月1日，由中国驻东京旅游办事处主办的“2026中日观光交流会”在日本东京举办。日本国土交通省观光厅、日本国家旅游局(JNTO)、日本旅行业协会(JATA)、全国旅行业协会(ANTA)、阪急交通社、JTB等旅游机构和企业，以及航空、支付、通",
+        "tags": [],
+        "score": 91.33,
+        "category": "world",
+        "confidence_score": 96,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：“2026中日观光交流会”在东京举办",
+          "信息来源：中新网国际（2026/12/2）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-ffd411f5fc31",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-02T19:47:37.000Z",
+        "title_en": "Quick BI 数据分析智能体的可靠工程实践",
+        "title_zh": "Quick BI 数据分析智能体的可靠工程实践",
+        "title_display": "Quick BI 数据分析智能体的可靠工程实践",
+        "summary_zh": "摘要信息较少，建议阅读原文：Quick BI 数据分析智能体的可靠工程实践",
+        "summary_display": "摘要信息较少，建议阅读原文：Quick BI 数据分析智能体的可靠工程实践",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：智能体。",
+        "highlights_zh": [
+          "核心主题：Quick BI 数据分析智能体的可靠工程实践",
+          "信息来源：InfoQ 中文（2026/12/2）",
+          "入选说明：命中栏目关键词：智能体。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-0c5f0f17e37d",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-02T17:48:08.000Z",
+        "title_en": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+        "title_zh": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+        "title_display": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+        "summary_display": "摘要信息较少，建议阅读原文：AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+        "tags": [],
+        "score": 86.85,
+        "category": "ai",
+        "confidence_score": 96,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+          "信息来源：InfoQ 中文（2026/12/2）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-bfff5d10e084",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-02T17:04:31.000Z",
+        "title_en": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
+        "title_zh": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
+        "title_display": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
+        "summary_zh": "摘要信息较少，建议阅读原文：技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
+        "summary_display": "摘要信息较少，建议阅读原文：技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
+        "tags": [],
+        "score": 86.41,
+        "category": "ai",
+        "confidence_score": 95,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
+          "信息来源：InfoQ 中文（2026/12/2）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-fb0e69289ed0",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-02T16:22:45.000Z",
+        "title_en": "阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
+        "title_zh": "阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
+        "title_display": "阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
+        "summary_zh": "摘要信息较少，建议阅读原文：阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
+        "summary_display": "摘要信息较少，建议阅读原文：阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
+        "tags": [],
+        "score": 85.99,
+        "category": "ai",
+        "confidence_score": 95,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
+          "信息来源：InfoQ 中文（2026/12/2）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-a78485e473ec",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-02T15:49:12.000Z",
+        "title_en": "黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
+        "title_zh": "黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
+        "title_display": "黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
+        "summary_zh": "摘要信息较少，建议阅读原文：黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
+        "summary_display": "摘要信息较少，建议阅读原文：黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
+        "tags": [],
+        "score": 85.66,
+        "category": "ai",
+        "confidence_score": 95,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：训练。",
+        "highlights_zh": [
+          "核心主题：黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
+          "信息来源：InfoQ 中文（2026/12/2）",
+          "入选说明：命中栏目关键词：训练。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-ad11cb71fe51",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-02/10741731.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-02T15:19:56.000Z",
+        "title_en": "超强厄尔尼诺峰值状态持续！今冬至明夏极端天气风险上升",
+        "title_zh": "超强厄尔尼诺峰值状态持续！今冬至明夏极端天气风险上升",
+        "title_display": "超强厄尔尼诺峰值状态持续！今冬至明夏极端天气风险上升",
+        "summary_zh": "国家气候中心最新监测显示，当前赤道中东太平洋海温仍在高位波动，厄尔尼诺事件处于峰值期。10月，尼诺3.4区海温距平指数为3.34℃，8月至10月海温距平滑动平均值2.96℃。11月，厄尔尼诺海温指数约为3.3℃，预计12月将持续处于峰值状态。此次厄尔尼诺事件强度已超过2014年至",
+        "summary_display": "国家气候中心最新监测显示，当前赤道中东太平洋海温仍在高位波动，厄尔尼诺事件处于峰值期。10月，尼诺3.4区海温距平指数为3.34℃，8月至10月海温距平滑动平均值2.96℃。11月，厄尔尼诺海温指数约为3.3℃，预计12月将持续处于峰值状态。此次厄尔尼诺事件强度已超过2014年至",
+        "tags": [],
+        "score": 93.37,
+        "category": "society",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气。",
+        "highlights_zh": [
+          "核心主题：超强厄尔尼诺峰值状态持续！今冬至明夏极端天气风险上升",
+          "信息来源：中新网社会（2026/12/2）",
+          "入选说明：命中栏目关键词：天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-158c8816f755",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-02/10741726.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-02T14:58:51.000Z",
+        "title_en": "山西“九五”普法聚焦青少年 法治教育融入学校教育教学全过程",
+        "title_zh": "山西“九五”普法聚焦青少年 法治教育融入学校教育教学全过程",
+        "title_display": "山西“九五”普法聚焦青少年 法治教育融入学校教育教学全过程",
+        "summary_zh": "中新网太原12月2日电 (记者 李庭耀 杨静)“学校是法治宣传教育的重要阵地，青少年是法治宣传教育法明确的重点对象。”山西省委教育工作领导小组办公室主任，省委教育工作委员会书记，省教育厅党组书记、厅长马骏2日在太原表示，“九五”普法期间，将把法治教育融入学校教育教学全过程，让法治",
+        "summary_display": "中新网太原12月2日电 (记者 李庭耀 杨静)“学校是法治宣传教育的重要阵地，青少年是法治宣传教育法明确的重点对象。”山西省委教育工作领导小组办公室主任，省委教育工作委员会书记，省教育厅党组书记、厅长马骏2日在太原表示，“九五”普法期间，将把法治教育融入学校教育教学全过程，让法治",
+        "tags": [],
+        "score": 93.15,
+        "category": "society",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：教育。",
+        "highlights_zh": [
+          "核心主题：山西“九五”普法聚焦青少年 法治教育融入学校教育教学全过程",
+          "信息来源：中新网社会（2026/12/2）",
+          "入选说明：命中栏目关键词：教育。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-027f2c31d830",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-02/10741721.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-02T14:49:18.000Z",
+        "title_en": "宁夏出台17条举措 非工程领域欠薪治理有章可循",
+        "title_zh": "宁夏出台17条举措 非工程领域欠薪治理有章可循",
+        "title_display": "宁夏出台17条举措 非工程领域欠薪治理有章可循",
+        "summary_zh": "中新网银川12月2日电 (记者 于晶)12月2日，记者从宁夏人力资源和社会保障厅获悉，该单位联合宁夏发展改革委、宁夏公安厅、宁夏财政厅等23个部门印发文件，推出五个方面共17条措施，把工程领域成熟的欠薪治理办法延伸到更多行业，新规自2027年1月1日起实施。",
+        "summary_display": "中新网银川12月2日电 (记者 于晶)12月2日，记者从宁夏人力资源和社会保障厅获悉，该单位联合宁夏发展改革委、宁夏公安厅、宁夏财政厅等23个部门印发文件，推出五个方面共17条措施，把工程领域成熟的欠薪治理办法延伸到更多行业，新规自2027年1月1日起实施。",
+        "tags": [],
+        "score": 93.06,
+        "category": "society",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：社会。",
+        "highlights_zh": [
+          "核心主题：宁夏出台17条举措 非工程领域欠薪治理有章可循",
+          "信息来源：中新网社会（2026/12/2）",
+          "入选说明：命中栏目关键词：社会。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-bdbc7190fb5c",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-02/10741710.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-02T14:30:53.000Z",
+        "title_en": "川渝联动演练特殊食品安全突发事件应急处置",
+        "title_zh": "川渝联动演练特殊食品安全突发事件应急处置",
+        "title_display": "川渝联动演练特殊食品安全突发事件应急处置",
+        "summary_zh": "中新网重庆12月2日电(陈媛 周毅)2日，2026年川渝特殊食品安全突发事件应急处置演练在重庆举行。演练旨在检验跨区域食品安全应急处置能力，优化川渝协同联动机制，切实防范化解特殊食品领域重大安全风险，保护“一老一小一病患”等特定人群的合法权益。",
+        "summary_display": "中新网重庆12月2日电(陈媛 周毅)2日，2026年川渝特殊食品安全突发事件应急处置演练在重庆举行。演练旨在检验跨区域食品安全应急处置能力，优化川渝协同联动机制，切实防范化解特殊食品领域重大安全风险，保护“一老一小一病患”等特定人群的合法权益。",
+        "tags": [],
+        "score": 92.87,
+        "category": "society",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：应急。",
+        "highlights_zh": [
+          "核心主题：川渝联动演练特殊食品安全突发事件应急处置",
+          "信息来源：中新网社会（2026/12/2）",
+          "入选说明：命中栏目关键词：应急。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-e556682912c8",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-02/10741653.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-02T13:08:27.000Z",
+        "title_en": "青海西宁五年民生累计投入超1500亿元",
+        "title_zh": "青海西宁五年民生累计投入超1500亿元",
+        "title_display": "青海西宁五年民生累计投入超1500亿元",
+        "summary_zh": "中新网西宁12月2日电 (祁增蓓)“‘十四五’这五年，西宁的财力并不宽裕，民生却始终排在优先位置不动摇，每年投入占财政支出的比重保持在80%以上，五年来累计投入1520.9亿元，民众的期盼在哪里，资金就投向哪里。”2日，中共西宁市委副书记、市长石建平说。",
+        "summary_display": "中新网西宁12月2日电 (祁增蓓)“‘十四五’这五年，西宁的财力并不宽裕，民生却始终排在优先位置不动摇，每年投入占财政支出的比重保持在80%以上，五年来累计投入1520.9亿元，民众的期盼在哪里，资金就投向哪里。”2日，中共西宁市委副书记、市长石建平说。",
+        "tags": [],
+        "score": 92.05,
+        "category": "society",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：民生。",
+        "highlights_zh": [
+          "核心主题：青海西宁五年民生累计投入超1500亿元",
+          "信息来源：中新网社会（2026/12/2）",
+          "入选说明：命中栏目关键词：民生。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-0df94a2cb5c4",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-02T23:03:20.000Z",
+      "title_en": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
+      "title_zh": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
+      "title_display": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
+      "summary_zh": "摘要信息较少，建议阅读原文：PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
+      "summary_display": "摘要信息较少，建议阅读原文：PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
+        "关键内容：摘要信息较少，建议阅读原文：PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-ffd411f5fc31",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-02T19:47:37.000Z",
+      "title_en": "Quick BI 数据分析智能体的可靠工程实践",
+      "title_zh": "Quick BI 数据分析智能体的可靠工程实践",
+      "title_display": "Quick BI 数据分析智能体的可靠工程实践",
+      "summary_zh": "摘要信息较少，建议阅读原文：Quick BI 数据分析智能体的可靠工程实践",
+      "summary_display": "摘要信息较少，建议阅读原文：Quick BI 数据分析智能体的可靠工程实践",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Quick BI 数据分析智能体的可靠工程实践",
+        "关键内容：摘要信息较少，建议阅读原文：Quick BI 数据分析智能体的可靠工程实践",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-bc5a60897a1d",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-02T19:39:57.000Z",
+      "title_en": "云计算的客户，正在从人变成 Agent",
+      "title_zh": "云计算的客户，正在从人变成 Agent",
+      "title_display": "云计算的客户，正在从人变成 Agent",
+      "summary_zh": "摘要信息较少，建议阅读原文：云计算的客户，正在从人变成 Agent",
+      "summary_display": "摘要信息较少，建议阅读原文：云计算的客户，正在从人变成 Agent",
+      "tags": [],
+      "score": 95.97,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：云计算的客户，正在从人变成 Agent",
+        "关键内容：摘要信息较少，建议阅读原文：云计算的客户，正在从人变成 Agent",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-4146541ba1e4",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-02T19:27:38.000Z",
+      "title_en": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+      "title_zh": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+      "title_display": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+      "summary_zh": "摘要信息较少，建议阅读原文：Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+      "summary_display": "摘要信息较少，建议阅读原文：Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+      "tags": [],
+      "score": 95.84,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+        "关键内容：摘要信息较少，建议阅读原文：Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-0c5f0f17e37d",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-02T17:48:08.000Z",
+      "title_en": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+      "title_zh": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+      "title_display": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+      "summary_zh": "摘要信息较少，建议阅读原文：AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+      "summary_display": "摘要信息较少，建议阅读原文：AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+      "tags": [],
+      "score": 94.85,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+        "关键内容：摘要信息较少，建议阅读原文：AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 14,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 3,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 1,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
