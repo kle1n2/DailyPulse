@@ -1,0 +1,1092 @@
+{
+  "version": "1.0",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T23:17:59.881Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-372037a5bf6a",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/514404.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2026-12-02T06:22:10.000Z",
+        "title_en": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+        "title_zh": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+        "title_display": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+        "summary_zh": "摘要信息较少，建议阅读原文：刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+        "summary_display": "摘要信息较少，建议阅读原文：刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+        "tags": [
+          "资讯",
+          "首页轮播",
+          "AWS",
+          "re:Invent 2026",
+          "云计算",
+          "亚马逊云科技"
+        ],
+        "score": 119,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：开源、云计算。",
+        "highlights_zh": [
+          "核心主题：刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+          "信息来源：量子位（2026/12/2）",
+          "入选说明：命中栏目关键词：开源、云计算。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-f3c7308a3608",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-03T21:47:44.000Z",
+        "title_en": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+        "title_zh": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+        "title_display": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+        "summary_zh": "摘要信息较少，建议阅读原文：多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+        "summary_display": "摘要信息较少，建议阅读原文：多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+        "tags": [],
+        "score": 113.1,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：系统。",
+        "highlights_zh": [
+          "核心主题：多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+          "信息来源：InfoQ 中文（2026/12/3）",
+          "入选说明：命中栏目关键词：系统。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-87f4950578d9",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/7KBTOH5BoUymFbTDxA0a",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-03T13:00:00.000Z",
+        "title_en": "谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障",
+        "title_zh": "谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障",
+        "title_display": "谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障",
+        "summary_zh": "摘要信息较少，建议阅读原文：谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障",
+        "summary_display": "摘要信息较少，建议阅读原文：谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障",
+        "tags": [],
+        "score": 112.82,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障",
+          "信息来源：InfoQ 中文（2026/12/3）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-d1475a5aaa16",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/514400.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2026-12-02T06:04:44.000Z",
+        "title_en": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+        "title_zh": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+        "title_display": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+        "summary_zh": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+        "summary_display": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+        "tags": [
+          "资讯",
+          "OmAI联汇"
+        ],
+        "score": 110,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+          "信息来源：量子位（2026/12/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-4f8a3367de89",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/WuuSzKik0LMEvECKwoEo",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-03T10:16:31.000Z",
+        "title_en": "评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训",
+        "title_zh": "评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训",
+        "title_display": "评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训",
+        "summary_zh": "摘要信息较少，建议阅读原文：评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训",
+        "summary_display": "摘要信息较少，建议阅读原文：评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训",
+        "tags": [],
+        "score": 106.19,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：系统。",
+        "highlights_zh": [
+          "核心主题：评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训",
+          "信息来源：InfoQ 中文（2026/12/3）",
+          "入选说明：命中栏目关键词：系统。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-02aa92b27303",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-04/10742409.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-03T22:49:19.000Z",
+        "title_en": "大额存单上新了 多家银行官宣开售",
+        "title_zh": "大额存单上新了 多家银行官宣开售",
+        "title_display": "大额存单上新了 多家银行官宣开售",
+        "summary_zh": "近日，大额存单迎来业务规则调整，个人、机构投资者的认购起点金额均下调一半，转让渠道也扩宽了，新规将于明年3月施行。进入四季度以来，已有不少商业银行加快了大额存单上新的步伐。在近期大额存单的“发行潮”中，三年期产品被更多银行集中发售。",
+        "summary_display": "近日，大额存单迎来业务规则调整，个人、机构投资者的认购起点金额均下调一半，转让渠道也扩宽了，新规将于明年3月施行。进入四季度以来，已有不少商业银行加快了大额存单上新的步伐。在近期大额存单的“发行潮”中，三年期产品被更多银行集中发售。",
+        "tags": [],
+        "score": 95.71,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：大额存单上新了 多家银行官宣开售",
+          "信息来源：中新网财经（2026/12/3）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-0961d740a688",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-03/10742211.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-03T11:43:23.000Z",
+        "title_en": "新央企成立，将实控的两家公司涨停",
+        "title_zh": "新央企成立，将实控的两家公司涨停",
+        "title_display": "新央企成立，将实控的两家公司涨停",
+        "summary_zh": "中新网北京12月3日电(记者 谢艺观)12月3日，江南化工开盘涨停，报6.78元/股；北化股份亦出现涨停，报24.74元/股。",
+        "summary_display": "中新网北京12月3日电(记者 谢艺观)12月3日，江南化工开盘涨停，报6.78元/股；北化股份亦出现涨停，报24.74元/股。",
+        "tags": [],
+        "score": 89.05,
+        "category": "finance",
+        "confidence_score": 94,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股。",
+        "highlights_zh": [
+          "核心主题：新央企成立，将实控的两家公司涨停",
+          "信息来源：中新网财经（2026/12/3）",
+          "入选说明：命中栏目关键词：股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-219dc863fd77",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-03/10742197.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-03T11:35:52.000Z",
+        "title_en": "外资金融机构看好亚洲市场的投资机会",
+        "title_zh": "外资金融机构看好亚洲市场的投资机会",
+        "title_display": "外资金融机构看好亚洲市场的投资机会",
+        "summary_zh": "中新社上海12月3日电 (记者 姜煜)汇丰私人银行及财富管理中国首席投资总监梁君馡3日发表“全球市场投资展望报告”称，看好亚洲市场的投资机会。",
+        "summary_display": "中新社上海12月3日电 (记者 姜煜)汇丰私人银行及财富管理中国首席投资总监梁君馡3日发表“全球市场投资展望报告”称，看好亚洲市场的投资机会。",
+        "tags": [],
+        "score": 88.98,
+        "category": "finance",
+        "confidence_score": 94,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：外资金融机构看好亚洲市场的投资机会",
+          "信息来源：中新网财经（2026/12/3）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-fc90cc806a4b",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-03/10742183.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-03T11:05:55.000Z",
+        "title_en": "（经济观察）一张票根、一艘渔船，金融支持文旅落于细处",
+        "title_zh": "（经济观察）一张票根、一艘渔船，金融支持文旅落于细处",
+        "title_display": "（经济观察）一张票根、一艘渔船，金融支持文旅落于细处",
+        "summary_zh": "中新社江苏无锡12月3日电 (陶思阅)白墙黛瓦枕着流水，江南古镇游人如织。经过一番修缮焕新，位于江苏无锡的古镇迎来新流量。近日，中国人民银行与媒体一行来到江苏、山东，了解金融对文旅的助力。",
+        "summary_display": "中新社江苏无锡12月3日电 (陶思阅)白墙黛瓦枕着流水，江南古镇游人如织。经过一番修缮焕新，位于江苏无锡的古镇迎来新流量。近日，中国人民银行与媒体一行来到江苏、山东，了解金融对文旅的助力。",
+        "tags": [],
+        "score": 88.68,
+        "category": "finance",
+        "confidence_score": 94,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：（经济观察）一张票根、一艘渔船，金融支持文旅落于细处",
+          "信息来源：中新网财经（2026/12/3）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-aa3a0ac6bac4",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-03/10742390.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-03T15:23:43.000Z",
+        "title_en": "探访第八届浙江交博会：新技术勾勒智慧交通新图景",
+        "title_zh": "探访第八届浙江交博会：新技术勾勒智慧交通新图景",
+        "title_display": "探访第八届浙江交博会：新技术勾勒智慧交通新图景",
+        "summary_zh": "中新网杭州12月3日电(鲍梦妮)12月3日至5日，第八届浙江国际智慧交通产业博览会在杭州举办。本届大会以“勇当开路先锋 共绘交通新篇”为主题，集中展示432项交通领域新技术、新产品、新装备，勾勒智慧交通发展新图景。",
+        "summary_display": "中新网杭州12月3日电(鲍梦妮)12月3日至5日，第八届浙江国际智慧交通产业博览会在杭州举办。本届大会以“勇当开路先锋 共绘交通新篇”为主题，集中展示432项交通领域新技术、新产品、新装备，勾勒智慧交通发展新图景。",
+        "tags": [],
+        "score": 83.26,
+        "category": "finance",
+        "confidence_score": 88,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：探访第八届浙江交博会：新技术勾勒智慧交通新图景",
+          "信息来源：中新网财经（2026/12/3）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-60c2782d266d",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-04/10742411.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-03T23:06:52.000Z",
+        "title_en": "俄外交部：若美方不立即释放被扣记者俄将对等反制",
+        "title_zh": "俄外交部：若美方不立即释放被扣记者俄将对等反制",
+        "title_display": "俄外交部：若美方不立即释放被扣记者俄将对等反制",
+        "summary_zh": "中新社莫斯科12月3日电 俄罗斯外交部发言人扎哈罗娃3日表示，如果美国不立即释放被扣押的俄罗斯第一频道电视台记者米哈伊尔·阿金琴科，俄方将不得不遵循对等原则采取行动。",
+        "summary_display": "中新社莫斯科12月3日电 俄罗斯外交部发言人扎哈罗娃3日表示，如果美国不立即释放被扣押的俄罗斯第一频道电视台记者米哈伊尔·阿金琴科，俄方将不得不遵循对等原则采取行动。",
+        "tags": [],
+        "score": 103.89,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、外交。",
+        "highlights_zh": [
+          "核心主题：俄外交部：若美方不立即释放被扣记者俄将对等反制",
+          "信息来源：中新网国际（2026/12/3）",
+          "入选说明：命中栏目关键词：美国、外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-1888fe705a60",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-04/10742414.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-03T23:08:16.000Z",
+        "title_en": "第十一届尼泊尔国际贸易博览会开幕",
+        "title_zh": "第十一届尼泊尔国际贸易博览会开幕",
+        "title_display": "第十一届尼泊尔国际贸易博览会开幕",
+        "summary_zh": "中新社加德满都12月3日电 (记者 崔楠)第十一届尼泊尔国际贸易博览会12月3日在尼首都加德满都开幕，吸引来自尼泊尔、中国、印度、孟加拉国、巴基斯坦等国的200余家企业参展。",
+        "summary_display": "中新社加德满都12月3日电 (记者 崔楠)第十一届尼泊尔国际贸易博览会12月3日在尼首都加德满都开幕，吸引来自尼泊尔、中国、印度、孟加拉国、巴基斯坦等国的200余家企业参展。",
+        "tags": [],
+        "score": 95.9,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际。",
+        "highlights_zh": [
+          "核心主题：第十一届尼泊尔国际贸易博览会开幕",
+          "信息来源：中新网国际（2026/12/3）",
+          "入选说明：命中栏目关键词：国际。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ddf863568cf3",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-04/10742413.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-03T23:07:50.000Z",
+        "title_en": "美国驻菲律宾大使馆因“可疑包裹”短暂闭馆后恢复正常",
+        "title_zh": "美国驻菲律宾大使馆因“可疑包裹”短暂闭馆后恢复正常",
+        "title_display": "美国驻菲律宾大使馆因“可疑包裹”短暂闭馆后恢复正常",
+        "summary_zh": "中新社马尼拉12月4日电 (记者 周璟)美国驻菲律宾大使馆3日称，因一件“可疑包裹”触发安全警报，使馆紧急闭馆并暂停领事服务。菲律宾警方随后派出排爆小组检查，确认包裹内未发现爆炸物或危险物质。约一小时后，使馆宣布恢复正常运作。",
+        "summary_display": "中新社马尼拉12月4日电 (记者 周璟)美国驻菲律宾大使馆3日称，因一件“可疑包裹”触发安全警报，使馆紧急闭馆并暂停领事服务。菲律宾警方随后派出排爆小组检查，确认包裹内未发现爆炸物或危险物质。约一小时后，使馆宣布恢复正常运作。",
+        "tags": [],
+        "score": 95.9,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：美国驻菲律宾大使馆因“可疑包裹”短暂闭馆后恢复正常",
+          "信息来源：中新网国际（2026/12/3）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-4a71eac694b2",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-04/10742418.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-03T23:04:06.000Z",
+        "title_en": "黄仁勋出席美国参议院听证会",
+        "title_zh": "黄仁勋出席美国参议院听证会",
+        "title_display": "黄仁勋出席美国参议院听证会",
+        "summary_zh": "中新社华盛顿12月3日电 (记者 陈孟统)美国英伟达公司首席执行官黄仁勋3日在华盛顿出席国会参议院银行、住房和城市事务委员会举行的公开听证会，就维护美国在人工智能领域的优势和遵守芯片出口管制等话题接受质询。",
+        "summary_display": "中新社华盛顿12月3日电 (记者 陈孟统)美国英伟达公司首席执行官黄仁勋3日在华盛顿出席国会参议院银行、住房和城市事务委员会举行的公开听证会，就维护美国在人工智能领域的优势和遵守芯片出口管制等话题接受质询。",
+        "tags": [],
+        "score": 95.86,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：黄仁勋出席美国参议院听证会",
+          "信息来源：中新网国际（2026/12/3）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-5ad81b3f4864",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-04/10742408.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-03T22:42:07.000Z",
+        "title_en": "特朗普否认考虑撤换防长：“假报道，毫无根据”",
+        "title_zh": "特朗普否认考虑撤换防长：“假报道，毫无根据”",
+        "title_display": "特朗普否认考虑撤换防长：“假报道，毫无根据”",
+        "summary_zh": "中新网12月4日电 综合外媒报道，美国总统特朗普当地时间3日在社交媒体上发文称，《华盛顿邮报》关于他打算撤换美国国防部长赫格塞思的报道是假的，“毫无根据”。",
+        "summary_display": "中新网12月4日电 综合外媒报道，美国总统特朗普当地时间3日在社交媒体上发文称，《华盛顿邮报》关于他打算撤换美国国防部长赫格塞思的报道是假的，“毫无根据”。",
+        "tags": [],
+        "score": 95.64,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：特朗普否认考虑撤换防长：“假报道，毫无根据”",
+          "信息来源：中新网国际（2026/12/3）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-6a222cdeaea9",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-03T21:42:25.000Z",
+        "title_en": "企业 AI 的下一场硬仗，在数据层",
+        "title_zh": "企业 AI 的下一场硬仗，在数据层",
+        "title_display": "企业 AI 的下一场硬仗，在数据层",
+        "summary_zh": "摘要信息较少，建议阅读原文：企业 AI 的下一场硬仗，在数据层",
+        "summary_display": "摘要信息较少，建议阅读原文：企业 AI 的下一场硬仗，在数据层",
+        "tags": [],
+        "score": 87.04,
+        "category": "ai",
+        "confidence_score": 96,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：企业 AI 的下一场硬仗，在数据层",
+          "信息来源：InfoQ 中文（2026/12/3）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-eb3e59a89fa2",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/O1WMB5Rbsd11TK8ldIOo",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-03T16:33:07.000Z",
+        "title_en": "【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
+        "title_zh": "【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
+        "title_display": "【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
+        "summary_zh": "摘要信息较少，建议阅读原文：【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
+        "summary_display": "摘要信息较少，建议阅读原文：【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
+        "tags": [],
+        "score": 83.95,
+        "category": "ai",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：模型。",
+        "highlights_zh": [
+          "核心主题：【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
+          "信息来源：InfoQ 中文（2026/12/3）",
+          "入选说明：命中栏目关键词：模型。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-bb58e03d96cf",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-03T15:33:59.000Z",
+        "title_en": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+        "title_zh": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+        "title_display": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+        "summary_zh": "摘要信息较少，建议阅读原文：“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+        "summary_display": "摘要信息较少，建议阅读原文：“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+        "tags": [],
+        "score": 83.36,
+        "category": "ai",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+          "信息来源：InfoQ 中文（2026/12/3）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-697d54ab4fde",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/yHz3ss5dLFha1uGTHLq8",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-03T14:49:52.000Z",
+        "title_en": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+        "title_zh": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+        "title_display": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+        "summary_zh": "摘要信息较少，建议阅读原文：AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+        "summary_display": "摘要信息较少，建议阅读原文：AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+        "tags": [],
+        "score": 82.92,
+        "category": "ai",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+          "信息来源：InfoQ 中文（2026/12/3）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-30cb1fc510fb",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/video/11xFfeyoXiirD0D3giCX",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-03T13:42:46.000Z",
+        "title_en": "re:Invent 2026 世界开发者说 EP 02 | 从 AI 助手到 Agent“上岗”，全球开发者玩到哪一步了？",
+        "title_zh": "re:Invent 2026 世界开发者说 EP 02 | 从 AI 助手到 Agent“上岗”，全球开发者玩到哪一步了？",
+        "title_display": "re:Invent 2026 世界开发者说 EP 02 | 从 AI 助手到 Agent“上岗”，全球开发者玩到哪一步了？",
+        "summary_zh": "摘要信息较少，建议阅读原文：re:Invent 2026 世界开发者说 EP 02 | 从 AI 助手到 Agent“上岗”，全球开发者玩到哪一步了？",
+        "summary_display": "摘要信息较少，建议阅读原文：re:Invent 2026 世界开发者说 EP 02 | 从 AI 助手到 Agent“上岗”，全球开发者玩到哪一步了？",
+        "tags": [],
+        "score": 82.25,
+        "category": "ai",
+        "confidence_score": 91,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：re:Invent 2026 世界开发者说 EP 02 | 从 AI 助手到 Agent“上岗”，全球开发者玩到哪一步了？",
+          "信息来源：InfoQ 中文（2026/12/3）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-27556e5ef6b2",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-04/10742404.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-03T16:49:02.000Z",
+        "title_en": "【中国游记】吃螃蟹、逛古镇、游“水上长城” 老外在江苏淮安找到了水乡的松弛感",
+        "title_zh": "【中国游记】吃螃蟹、逛古镇、游“水上长城” 老外在江苏淮安找到了水乡的松弛感",
+        "title_display": "【中国游记】吃螃蟹、逛古镇、游“水上长城” 老外在江苏淮安找到了水乡的松弛感",
+        "summary_zh": "江苏淮安，因水得名。碧波荡漾的洪泽湖，藏着这座城市因水而生的风物与诗意。",
+        "summary_display": "江苏淮安，因水得名。碧波荡漾的洪泽湖，藏着这座城市因水而生的风物与诗意。",
+        "tags": [],
+        "score": 92.11,
+        "category": "society",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：城市。",
+        "highlights_zh": [
+          "核心主题：【中国游记】吃螃蟹、逛古镇、游“水上长城” 老外在江苏淮安找到了水乡的松弛感",
+          "信息来源：中新网社会（2026/12/3）",
+          "入选说明：命中栏目关键词：城市。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-dff9b3ddb8da",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-03/10742334.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-03T14:02:00.000Z",
+        "title_en": "青年有岗，消费有底，经济有后劲",
+        "title_zh": "青年有岗，消费有底，经济有后劲",
+        "title_display": "青年有岗，消费有底，经济有后劲",
+        "summary_zh": "让更多青年在生产实践中增长才干，对未来通过劳动实现持续增收形成稳定而合理的预期，是扩大内需、增强社会信心和巩固中国经济内生发展动力的重要基础。",
+        "summary_display": "让更多青年在生产实践中增长才干，对未来通过劳动实现持续增收形成稳定而合理的预期，是扩大内需、增强社会信心和巩固中国经济内生发展动力的重要基础。",
+        "tags": [],
+        "score": 90.44,
+        "category": "society",
+        "confidence_score": 95,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：社会。",
+        "highlights_zh": [
+          "核心主题：青年有岗，消费有底，经济有后劲",
+          "信息来源：中新网社会（2026/12/3）",
+          "入选说明：命中栏目关键词：社会。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-c29755d2cba7",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-03/10742330.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-03T14:00:30.000Z",
+        "title_en": "西安以“唐诗之都·文明有你”为牵引 推进精神文明建设迭代升级",
+        "title_zh": "西安以“唐诗之都·文明有你”为牵引 推进精神文明建设迭代升级",
+        "title_display": "西安以“唐诗之都·文明有你”为牵引 推进精神文明建设迭代升级",
+        "summary_zh": "中新网西安12月3日电 (记者 梅镱泷)记者3日从西安市新时代文明实践中心建设工作现场推进会上获悉，该市正以“唐诗之都·文明有你”为总牵引，以城市文明建设和文明乡风建设融合发展为双轮驱动，稳步推进精神文明建设迭代升级。",
+        "summary_display": "中新网西安12月3日电 (记者 梅镱泷)记者3日从西安市新时代文明实践中心建设工作现场推进会上获悉，该市正以“唐诗之都·文明有你”为总牵引，以城市文明建设和文明乡风建设融合发展为双轮驱动，稳步推进精神文明建设迭代升级。",
+        "tags": [],
+        "score": 90.43,
+        "category": "society",
+        "confidence_score": 95,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：城市。",
+        "highlights_zh": [
+          "核心主题：西安以“唐诗之都·文明有你”为牵引 推进精神文明建设迭代升级",
+          "信息来源：中新网社会（2026/12/3）",
+          "入选说明：命中栏目关键词：城市。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-d60f0ea25a70",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-03/10742323.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-03T13:56:12.000Z",
+        "title_en": "广西举行部区联合环境应急演练 模拟多灾种叠加威胁水源地",
+        "title_zh": "广西举行部区联合环境应急演练 模拟多灾种叠加威胁水源地",
+        "title_display": "广西举行部区联合环境应急演练 模拟多灾种叠加威胁水源地",
+        "summary_zh": "中新网南宁12月3日电 (门仲元)12月3日，“环境应急·2026”广西典型突发生态环境事件部区联合应急演练在南宁市灵龟山公园举行。此次演练采用实战方式进行，覆盖了多金属尾矿库溢洪井破损、园区储罐燃爆等多类突发环境事件风险，全面检验多灾种叠加下的应急处置能力。",
+        "summary_display": "中新网南宁12月3日电 (门仲元)12月3日，“环境应急·2026”广西典型突发生态环境事件部区联合应急演练在南宁市灵龟山公园举行。此次演练采用实战方式进行，覆盖了多金属尾矿库溢洪井破损、园区储罐燃爆等多类突发环境事件风险，全面检验多灾种叠加下的应急处置能力。",
+        "tags": [],
+        "score": 90.38,
+        "category": "society",
+        "confidence_score": 95,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：应急。",
+        "highlights_zh": [
+          "核心主题：广西举行部区联合环境应急演练 模拟多灾种叠加威胁水源地",
+          "信息来源：中新网社会（2026/12/3）",
+          "入选说明：命中栏目关键词：应急。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-52e001afedc5",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-03/10742320.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-03T13:46:27.000Z",
+        "title_en": "广西柳州检察普法向乡村学校覆盖 学生成为“校园检察官助手”",
+        "title_zh": "广西柳州检察普法向乡村学校覆盖 学生成为“校园检察官助手”",
+        "title_display": "广西柳州检察普法向乡村学校覆盖 学生成为“校园检察官助手”",
+        "summary_zh": "中新网柳州12月3日电(林馨)在第十三个国家宪法日来临之际，广西柳州市柳北区人民检察院联合柳北区教育局走进乡村校园，举行国家宪法日暨校园检察官助手聘任仪式。柳州市三合小学20名学生受聘为“校园检察官助手”，参与校园法治宣传和线索反馈，推动法治教育融入校园生活。",
+        "summary_display": "中新网柳州12月3日电(林馨)在第十三个国家宪法日来临之际，广西柳州市柳北区人民检察院联合柳北区教育局走进乡村校园，举行国家宪法日暨校园检察官助手聘任仪式。柳州市三合小学20名学生受聘为“校园检察官助手”，参与校园法治宣传和线索反馈，推动法治教育融入校园生活。",
+        "tags": [],
+        "score": 90.28,
+        "category": "society",
+        "confidence_score": 95,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：教育。",
+        "highlights_zh": [
+          "核心主题：广西柳州检察普法向乡村学校覆盖 学生成为“校园检察官助手”",
+          "信息来源：中新网社会（2026/12/3）",
+          "入选说明：命中栏目关键词：教育。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-f3c7308a3608",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-03T21:47:44.000Z",
+      "title_en": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "title_zh": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "title_display": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "summary_zh": "摘要信息较少，建议阅读原文：多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "summary_display": "摘要信息较少，建议阅读原文：多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "tags": [],
+      "score": 95.1,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+        "关键内容：摘要信息较少，建议阅读原文：多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-6a222cdeaea9",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-03T21:42:25.000Z",
+      "title_en": "企业 AI 的下一场硬仗，在数据层",
+      "title_zh": "企业 AI 的下一场硬仗，在数据层",
+      "title_display": "企业 AI 的下一场硬仗，在数据层",
+      "summary_zh": "摘要信息较少，建议阅读原文：企业 AI 的下一场硬仗，在数据层",
+      "summary_display": "摘要信息较少，建议阅读原文：企业 AI 的下一场硬仗，在数据层",
+      "tags": [],
+      "score": 95.04,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：企业 AI 的下一场硬仗，在数据层",
+        "关键内容：摘要信息较少，建议阅读原文：企业 AI 的下一场硬仗，在数据层",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-2632b67f1167",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-03T18:34:15.000Z",
+      "title_en": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+      "title_zh": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+      "title_display": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+      "summary_zh": "摘要信息较少，建议阅读原文：Agent 能不能真正用到机器人上？杭擎智能探索总结",
+      "summary_display": "摘要信息较少，建议阅读原文：Agent 能不能真正用到机器人上？杭擎智能探索总结",
+      "tags": [],
+      "score": 93.16,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Agent 能不能真正用到机器人上？杭擎智能探索总结",
+        "关键内容：摘要信息较少，建议阅读原文：Agent 能不能真正用到机器人上？杭擎智能探索总结",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-63de343f2c69",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/9hPjYkxhAahXSootYgil",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-03T17:16:52.000Z",
+      "title_en": "亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本",
+      "title_zh": "亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本",
+      "title_display": "亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本",
+      "summary_zh": "摘要信息较少，建议阅读原文：亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本",
+      "summary_display": "摘要信息较少，建议阅读原文：亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本",
+      "tags": [],
+      "score": 92.39,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本",
+        "关键内容：摘要信息较少，建议阅读原文：亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-cf2709e1023b",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-03T16:58:13.000Z",
+      "title_en": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
+      "title_zh": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
+      "title_display": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
+      "summary_zh": "摘要信息较少，建议阅读原文：框架的灵活性：利用受控工具编排构建 MCP 服务器",
+      "summary_display": "摘要信息较少，建议阅读原文：框架的灵活性：利用受控工具编排构建 MCP 服务器",
+      "tags": [],
+      "score": 92.2,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：框架的灵活性：利用受控工具编排构建 MCP 服务器",
+        "关键内容：摘要信息较少，建议阅读原文：框架的灵活性：利用受控工具编排构建 MCP 服务器",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 14,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 4,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
