@@ -1,0 +1,1092 @@
+{
+  "version": "1.0",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T05:41:05.222Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-07950c83999a",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-05T11:00:00.000Z",
+        "title_en": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+        "title_zh": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+        "title_display": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+        "summary_zh": "摘要信息较少，建议阅读原文：连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+        "summary_display": "摘要信息较少，建议阅读原文：连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+        "tags": [],
+        "score": 148,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：系统。",
+        "highlights_zh": [
+          "核心主题：连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+          "信息来源：InfoQ 中文（2026/12/5）",
+          "入选说明：命中栏目关键词：系统。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-676a9274c724",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-05T10:00:00.000Z",
+        "title_en": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "title_zh": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "title_display": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "tags": [],
+        "score": 129,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：电商广告模型的生成式演进与后训练实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/5）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-3b6e00f2008c",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1698418",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-04T00:24:25.000Z",
+        "title_en": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+        "title_zh": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+        "title_display": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+        "summary_zh": "· 比特币跌破 5.3 万美元，17 年前的 200 枚 BTC 突然转移 · OPPO 与阿里巴巴深化 AI 合作，将探索个人智能体跨应用协作 · 全球 NAND 闪存营收单季创新高，出货容量环比只增 6% #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩",
+        "summary_display": "· 比特币跌破 5.3 万美元，17 年前的 200 枚 BTC 突然转移 · OPPO 与阿里巴巴深化 AI 合作，将探索个人智能体跨应用协作 · 全球 NAND 闪存营收单季创新高，出货容量环比只增 6% #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩",
+        "tags": [
+          "早报"
+        ],
+        "score": 113.43,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：算力。",
+        "highlights_zh": [
+          "核心主题：早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+          "信息来源：爱范儿（2026/12/4）",
+          "入选说明：命中栏目关键词：算力。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-062ed1330275",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1698821",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-05T04:00:48.000Z",
+        "title_en": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+        "title_zh": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+        "title_display": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+        "summary_zh": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "软件",
+          "Muse",
+          "TeleAgent",
+          "中国电信",
+          "云电脑"
+        ],
+        "score": 113,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+          "信息来源：爱范儿（2026/12/5）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-061e205d5548",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-04T13:00:00.000Z",
+        "title_en": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+        "title_zh": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+        "title_display": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+        "summary_zh": "摘要信息较少，建议阅读原文：谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+        "summary_display": "摘要信息较少，建议阅读原文：谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+        "tags": [],
+        "score": 108.99,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+          "信息来源：InfoQ 中文（2026/12/4）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-15b3ae7d1c53",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-05/10743240.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-05T05:01:42.000Z",
+        "title_en": "海口⇌马来西亚新山航线加密至每周四班",
+        "title_zh": "海口⇌马来西亚新山航线加密至每周四班",
+        "title_display": "海口⇌马来西亚新山航线加密至每周四班",
+        "summary_zh": "中新网海口12月5日电 (蔡莲珠 林杉)12月4日，由九元航空运营的海口#8652;新山航线正式开通。至此，海口美兰国际机场(简称美兰机场)海口#8652;新山航线加密至每周4班。本次航线加密后，可为两地人员流动、文旅融合与经贸合作提供更多航班选择，进一步织密海南自贸港通往东盟国",
+        "summary_display": "中新网海口12月5日电 (蔡莲珠 林杉)12月4日，由九元航空运营的海口#8652;新山航线正式开通。至此，海口美兰国际机场(简称美兰机场)海口#8652;新山航线加密至每周4班。本次航线加密后，可为两地人员流动、文旅融合与经贸合作提供更多航班选择，进一步织密海南自贸港通往东盟国",
+        "tags": [],
+        "score": 87.61,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：海口⇌马来西亚新山航线加密至每周四班",
+          "信息来源：中新网财经（2026/12/5）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-f6bf0d5db35e",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-05/10743236.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-05T04:37:06.000Z",
+        "title_en": "2026年EP电力展：电力装备折射我国能源转型新成就",
+        "title_zh": "2026年EP电力展：电力装备折射我国能源转型新成就",
+        "title_display": "2026年EP电力展：电力装备折射我国能源转型新成就",
+        "summary_zh": "中新网上海12月5日电 由中国电力企业联合会主办的第33届中国国际电力设备及技术展览会(以下简称“EP电力展”)12月3日至5日在上海新国际博览中心举办。",
+        "summary_display": "中新网上海12月5日电 由中国电力企业联合会主办的第33届中国国际电力设备及技术展览会(以下简称“EP电力展”)12月3日至5日在上海新国际博览中心举办。",
+        "tags": [],
+        "score": 87.36,
+        "category": "finance",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：2026年EP电力展：电力装备折射我国能源转型新成就",
+          "信息来源：中新网财经（2026/12/5）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-706f9ca832ab",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-05/10743256.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-05T04:30:54.000Z",
+        "title_en": "工业和信息化部发布汽车创新技术准入管理办法",
+        "title_zh": "工业和信息化部发布汽车创新技术准入管理办法",
+        "title_display": "工业和信息化部发布汽车创新技术准入管理办法",
+        "summary_zh": "记者从工业和信息化部获悉，《道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理办法(试行)》正式发布，为采用创新技术的汽车产品明确了进入市场的条件和程序。",
+        "summary_display": "记者从工业和信息化部获悉，《道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理办法(试行)》正式发布，为采用创新技术的汽车产品明确了进入市场的条件和程序。",
+        "tags": [],
+        "score": 87.3,
+        "category": "finance",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：工业和信息化部发布汽车创新技术准入管理办法",
+          "信息来源：中新网财经（2026/12/5）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-bf7fb14c189d",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-05/10743247.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-05T04:15:35.000Z",
+        "title_en": "《2026年雄安新区人才需求目录》今天发布",
+        "title_zh": "《2026年雄安新区人才需求目录》今天发布",
+        "title_display": "《2026年雄安新区人才需求目录》今天发布",
+        "summary_zh": "中新网12月5日电 据人社部网站消息，12月5日，《2026年雄安新区人才需求目录》在第十七届河北省高层次人才引进交流大会上正式发布。",
+        "summary_display": "中新网12月5日电 据人社部网站消息，12月5日，《2026年雄安新区人才需求目录》在第十七届河北省高层次人才引进交流大会上正式发布。",
+        "tags": [],
+        "score": 87.15,
+        "category": "finance",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：《2026年雄安新区人才需求目录》今天发布",
+          "信息来源：中新网财经（2026/12/5）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-299e5f9af9df",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-04/10743109.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-04T14:34:04.000Z",
+        "title_en": "广东出台政策性银行与地方法人机构深化同业合作实施方案",
+        "title_zh": "广东出台政策性银行与地方法人机构深化同业合作实施方案",
+        "title_display": "广东出台政策性银行与地方法人机构深化同业合作实施方案",
+        "summary_zh": "中新网广州12月4日电 (记者 郭军)据广东金融监管局4日通报，近日，该局与广东省发展改革委联合印发《辖内政策性银行与地方法人机构深化同业合作拓展金融服务助力广东经济金融高质量发展实施方案》(以下简称《实施方案》)，通过引导辖内政策性银行与地方法人机构深化合作，构建政策赋能、优势",
+        "summary_display": "中新网广州12月4日电 (记者 郭军)据广东金融监管局4日通报，近日，该局与广东省发展改革委联合印发《辖内政策性银行与地方法人机构深化同业合作拓展金融服务助力广东经济金融高质量发展实施方案》(以下简称《实施方案》)，通过引导辖内政策性银行与地方法人机构深化合作，构建政策赋能、优势",
+        "tags": [],
+        "score": 86.93,
+        "category": "finance",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：广东出台政策性银行与地方法人机构深化同业合作实施方案",
+          "信息来源：中新网财经（2026/12/4）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-da9d643db2b0",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-05/10743178.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-05T02:01:38.000Z",
+        "title_en": "俄外交部：美国太空霸权图谋藏不住了",
+        "title_zh": "俄外交部：美国太空霸权图谋藏不住了",
+        "title_display": "俄外交部：美国太空霸权图谋藏不住了",
+        "summary_zh": "中新网12月5日电 据俄罗斯国际文传电讯社等俄媒报道，当地时间12月4日，俄罗斯外交部发言人扎哈罗娃就美国领导层称美国正在太空测试武器发表评论，指责美国谋求太空霸权。",
+        "summary_display": "中新网12月5日电 据俄罗斯国际文传电讯社等俄媒报道，当地时间12月4日，俄罗斯外交部发言人扎哈罗娃就美国领导层称美国正在太空测试武器发表评论，指责美国谋求太空霸权。",
+        "tags": [],
+        "score": 109.81,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、美国、外交。",
+        "highlights_zh": [
+          "核心主题：俄外交部：美国太空霸权图谋藏不住了",
+          "信息来源：中新网国际（2026/12/5）",
+          "入选说明：命中栏目关键词：国际、美国、外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-5b418b7c9fd5",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-05/10743273.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-05T05:28:43.000Z",
+        "title_en": "特朗普宣布：美国常驻联合国代表将出任白宫新闻秘书",
+        "title_zh": "特朗普宣布：美国常驻联合国代表将出任白宫新闻秘书",
+        "title_display": "特朗普宣布：美国常驻联合国代表将出任白宫新闻秘书",
+        "summary_zh": "中新网12月5日电 据美联社、《华盛顿邮报》等美媒报道，美国总统特朗普4日宣布，美国常驻联合国代表迈克尔·华尔兹将出任白宫新闻秘书。",
+        "summary_display": "中新网12月5日电 据美联社、《华盛顿邮报》等美媒报道，美国总统特朗普4日宣布，美国常驻联合国代表迈克尔·华尔兹将出任白宫新闻秘书。",
+        "tags": [],
+        "score": 103.88,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、联合国。",
+        "highlights_zh": [
+          "核心主题：特朗普宣布：美国常驻联合国代表将出任白宫新闻秘书",
+          "信息来源：中新网国际（2026/12/5）",
+          "入选说明：命中栏目关键词：美国、联合国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ce22770d45f4",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-05/10743257.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-05T04:33:02.000Z",
+        "title_en": "特朗普宣布美国常驻联合国代表出任白宫新闻秘书",
+        "title_zh": "特朗普宣布美国常驻联合国代表出任白宫新闻秘书",
+        "title_display": "特朗普宣布美国常驻联合国代表出任白宫新闻秘书",
+        "summary_zh": "美国总统特朗普4日宣布，美国常驻联合国代表迈克尔·华尔兹将出任白宫新闻秘书。",
+        "summary_display": "美国总统特朗普4日宣布，美国常驻联合国代表迈克尔·华尔兹将出任白宫新闻秘书。",
+        "tags": [],
+        "score": 103.32,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、联合国。",
+        "highlights_zh": [
+          "核心主题：特朗普宣布美国常驻联合国代表出任白宫新闻秘书",
+          "信息来源：中新网国际（2026/12/5）",
+          "入选说明：命中栏目关键词：美国、联合国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-cd3f551e7996",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-05/10743151.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-05T01:02:23.000Z",
+        "title_en": "中方敦促少数西方国家彻底取消单边强制措施",
+        "title_zh": "中方敦促少数西方国家彻底取消单边强制措施",
+        "title_display": "中方敦促少数西方国家彻底取消单边强制措施",
+        "summary_zh": "中新社联合国12月4日电 中国常驻联合国代表傅聪4日在纪念“反对单边强制措施国际日”联大会议上发言，敦促少数西方国家立即无条件彻底取消单边强制措施。",
+        "summary_display": "中新社联合国12月4日电 中国常驻联合国代表傅聪4日在纪念“反对单边强制措施国际日”联大会议上发言，敦促少数西方国家立即无条件彻底取消单边强制措施。",
+        "tags": [],
+        "score": 101.21,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、联合国。",
+        "highlights_zh": [
+          "核心主题：中方敦促少数西方国家彻底取消单边强制措施",
+          "信息来源：中新网国际（2026/12/5）",
+          "入选说明：命中栏目关键词：国际、联合国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-724cf5223657",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-05/10743213.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-05T03:30:43.000Z",
+        "title_en": "日本民众发声反战反扩军 高市政府防卫费计划引争议",
+        "title_zh": "日本民众发声反战反扩军 高市政府防卫费计划引争议",
+        "title_display": "日本民众发声反战反扩军 高市政府防卫费计划引争议",
+        "summary_zh": "中新网12月5日电 综合日媒报道，随着高市政府日前推动强化防卫力量，防卫预算大幅增长及其资金来源引发日本政界和社会争议。",
+        "summary_display": "中新网12月5日电 综合日媒报道，随着高市政府日前推动强化防卫力量，防卫预算大幅增长及其资金来源引发日本政界和社会争议。",
+        "tags": [],
+        "score": 94.7,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：日本民众发声反战反扩军 高市政府防卫费计划引争议",
+          "信息来源：中新网国际（2026/12/5）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-676a9274c724",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-05T10:00:00.000Z",
+        "title_en": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "title_zh": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "title_display": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "tags": [],
+        "score": 112,
+        "category": "ai",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI、模型、训练。",
+        "highlights_zh": [
+          "核心主题：电商广告模型的生成式演进与后训练实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/5）",
+          "入选说明：命中栏目关键词：AI、模型、训练。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-6a2106d89498",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-04T18:11:03.000Z",
+        "title_en": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+        "title_zh": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+        "title_display": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+        "summary_zh": "摘要信息较少，建议阅读原文：OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+        "summary_display": "摘要信息较少，建议阅读原文：OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+        "tags": [],
+        "score": 89.1,
+        "category": "ai",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI、训练。",
+        "highlights_zh": [
+          "核心主题：OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+          "信息来源：InfoQ 中文（2026/12/4）",
+          "入选说明：命中栏目关键词：AI、训练。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-84afe4e4851e",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-05T11:09:13.000Z",
+        "title_en": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+        "title_zh": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+        "title_display": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+        "summary_zh": "摘要信息较少，建议阅读原文：再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+        "summary_display": "摘要信息较少，建议阅读原文：再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+          "信息来源：InfoQ 中文（2026/12/5）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-05f44f79434a",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-04T16:16:12.000Z",
+        "title_en": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+        "title_zh": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+        "title_display": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+        "summary_zh": "摘要信息较少，建议阅读原文：超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+        "summary_display": "摘要信息较少，建议阅读原文：超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+        "tags": [],
+        "score": 87.95,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI、模型。",
+        "highlights_zh": [
+          "核心主题：超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+          "信息来源：InfoQ 中文（2026/12/4）",
+          "入选说明：命中栏目关键词：AI、模型。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-ee2dd6b06adf",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-04T12:00:00.000Z",
+        "title_en": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
+        "title_zh": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
+        "title_display": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
+        "summary_zh": "摘要信息较少，建议阅读原文：AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
+        "summary_display": "摘要信息较少，建议阅读原文：AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
+        "tags": [],
+        "score": 85.39,
+        "category": "ai",
+        "confidence_score": 94,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：模型、推理。",
+        "highlights_zh": [
+          "核心主题：AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
+          "信息来源：InfoQ 中文（2026/12/4）",
+          "入选说明：命中栏目关键词：模型、推理。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-390f91fd03c4",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-05/10743215.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-05T03:33:37.000Z",
+        "title_en": "中东部大范围雨雪来袭 中国气象局启动暴雪寒潮强对流四级应急响应",
+        "title_zh": "中东部大范围雨雪来袭 中国气象局启动暴雪寒潮强对流四级应急响应",
+        "title_display": "中东部大范围雨雪来袭 中国气象局启动暴雪寒潮强对流四级应急响应",
+        "summary_zh": "中国天气网讯 12月5日至8日，中东部将出现大范围雨雪天气，陕西中北部、甘肃南部、山西、河北北部、河南中北部、内蒙古中西部等局地有大到暴雪，河南南部、安徽中南部、江苏中南部、江西东部、浙江、福建北部等局地有大到暴雨；辽宁南部、山西东部等局地有冻雨；安徽、江苏、湖北、湖南、江西等局",
+        "summary_display": "中国天气网讯 12月5日至8日，中东部将出现大范围雨雪天气，陕西中北部、甘肃南部、山西、河北北部、河南中北部、内蒙古中西部等局地有大到暴雪，河南南部、安徽中南部、江苏中南部、江西东部、浙江、福建北部等局地有大到暴雨；辽宁南部、山西东部等局地有冻雨；安徽、江苏、湖北、湖南、江西等局",
+        "tags": [],
+        "score": 110.73,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气、暴雨、应急。",
+        "highlights_zh": [
+          "核心主题：中东部大范围雨雪来袭 中国气象局启动暴雪寒潮强对流四级应急响应",
+          "信息来源：中新网社会（2026/12/5）",
+          "入选说明：命中栏目关键词：天气、暴雨、应急。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-e3722b4e33a7",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-05/10743191.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-05T02:18:43.000Z",
+        "title_en": "沈海高速一隧道发生事故致22人死亡 目前火情已扑灭",
+        "title_zh": "沈海高速一隧道发生事故致22人死亡 目前火情已扑灭",
+        "title_display": "沈海高速一隧道发生事故致22人死亡 目前火情已扑灭",
+        "summary_zh": "福建省福鼎市应急管理局发布通报，2026年12月5日0时许，一辆重型半挂牵引车在沈海高速A道1874公里400米处吉坑隧道内起火并产生大量浓烟，导致途经隧道内的车辆人员被困。接警后，高速交警、消防救援、医疗急救、应急管理、交通运输等部门人员迅速赶赴现场，联动福鼎市开展现场搜救、伤",
+        "summary_display": "福建省福鼎市应急管理局发布通报，2026年12月5日0时许，一辆重型半挂牵引车在沈海高速A道1874公里400米处吉坑隧道内起火并产生大量浓烟，导致途经隧道内的车辆人员被困。接警后，高速交警、消防救援、医疗急救、应急管理、交通运输等部门人员迅速赶赴现场，联动福鼎市开展现场搜救、伤",
+        "tags": [],
+        "score": 109.98,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、医疗、应急。",
+        "highlights_zh": [
+          "核心主题：沈海高速一隧道发生事故致22人死亡 目前火情已扑灭",
+          "信息来源：中新网社会（2026/12/5）",
+          "入选说明：命中栏目关键词：交通、医疗、应急。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-7fd336dcaa41",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-05/10743147.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-05T00:45:30.000Z",
+        "title_en": "中东部将有大范围雨雪天气 安徽江苏等地将有强对流天气",
+        "title_zh": "中东部将有大范围雨雪天气 安徽江苏等地将有强对流天气",
+        "title_display": "中东部将有大范围雨雪天气 安徽江苏等地将有强对流天气",
+        "summary_zh": "中新网12月5日电 据中央气象台网站5日消息，预计5日至8日，中东部地区将有大范围雨雪降温过程，局地有冻雨，关注积雪、道路结冰等对交通出行、城市运行等的影响，做好设施农业、临时搭建物、大跨度建筑等加固，防范压垮风险；5日河南、安徽、江苏等地部分地区有雷暴大风或冰雹等强对流天气，防",
+        "summary_display": "中新网12月5日电 据中央气象台网站5日消息，预计5日至8日，中东部地区将有大范围雨雪降温过程，局地有冻雨，关注积雪、道路结冰等对交通出行、城市运行等的影响，做好设施农业、临时搭建物、大跨度建筑等加固，防范压垮风险；5日河南、安徽、江苏等地部分地区有雷暴大风或冰雹等强对流天气，防",
+        "tags": [],
+        "score": 109.04,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、天气、城市。",
+        "highlights_zh": [
+          "核心主题：中东部将有大范围雨雪天气 安徽江苏等地将有强对流天气",
+          "信息来源：中新网社会（2026/12/5）",
+          "入选说明：命中栏目关键词：交通、天气、城市。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-69b82afc6282",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-05/10743198.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-05T04:09:45.000Z",
+        "title_en": "“中国国际志愿者行动”统一标识和服饰发布",
+        "title_zh": "“中国国际志愿者行动”统一标识和服饰发布",
+        "title_display": "“中国国际志愿者行动”统一标识和服饰发布",
+        "summary_zh": "今天是第41个“国际志愿者日”，中央社会工作部、中央精神文明建设办公室等6家单位共同主办联合国“2026国际志愿者年”中国主场活动。",
+        "summary_display": "今天是第41个“国际志愿者日”，中央社会工作部、中央精神文明建设办公室等6家单位共同主办联合国“2026国际志愿者年”中国主场活动。",
+        "tags": [],
+        "score": 95.09,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：社会。",
+        "highlights_zh": [
+          "核心主题：“中国国际志愿者行动”统一标识和服饰发布",
+          "信息来源：中新网社会（2026/12/5）",
+          "入选说明：命中栏目关键词：社会。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-6512e6a5f7a1",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-05/10743206.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-05T03:00:17.000Z",
+        "title_en": "沈海高速一隧道发生事故 致22人遇难",
+        "title_zh": "沈海高速一隧道发生事故 致22人遇难",
+        "title_display": "沈海高速一隧道发生事故 致22人遇难",
+        "summary_zh": "中新网宁德12月5日电 (记者 吕巧琴 叶茂)福建省宁德福鼎市应急管理局5日发布通报称，沈海高速一隧道发生事故，导致22人遇难。",
+        "summary_display": "中新网宁德12月5日电 (记者 吕巧琴 叶茂)福建省宁德福鼎市应急管理局5日发布通报称，沈海高速一隧道发生事故，导致22人遇难。",
+        "tags": [],
+        "score": 94.39,
+        "category": "society",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：应急。",
+        "highlights_zh": [
+          "核心主题：沈海高速一隧道发生事故 致22人遇难",
+          "信息来源：中新网社会（2026/12/5）",
+          "入选说明：命中栏目关键词：应急。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-84afe4e4851e",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-05T11:09:13.000Z",
+      "title_en": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "title_zh": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "title_display": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "summary_zh": "摘要信息较少，建议阅读原文：再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "summary_display": "摘要信息较少，建议阅读原文：再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+        "关键内容：摘要信息较少，建议阅读原文：再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-07950c83999a",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-05T11:00:00.000Z",
+      "title_en": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "title_zh": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "title_display": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "summary_zh": "摘要信息较少，建议阅读原文：连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "summary_display": "摘要信息较少，建议阅读原文：连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+        "关键内容：摘要信息较少，建议阅读原文：连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-676a9274c724",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-05T10:00:00.000Z",
+      "title_en": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "title_zh": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "title_display": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "summary_zh": "摘要信息较少，建议阅读原文：电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "summary_display": "摘要信息较少，建议阅读原文：电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "关键内容：摘要信息较少，建议阅读原文：电商广告模型的生成式演进与后训练实践｜AICon北京",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-90117e1db9a1",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-05T10:00:00.000Z",
+      "title_en": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "title_zh": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "title_display": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "summary_zh": "摘要信息较少，建议阅读原文：Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "summary_display": "摘要信息较少，建议阅读原文：Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+        "关键内容：摘要信息较少，建议阅读原文：Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-062ed1330275",
+      "type": "paper",
+      "source_name": "爱范儿",
+      "source_url": "https://www.ifanr.com/1698821",
+      "source_tier": "tech_media",
+      "source_group": "ifanr",
+      "allowed_categories": [],
+      "published_at": "2026-12-05T04:00:48.000Z",
+      "title_en": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+      "title_zh": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+      "title_display": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+      "summary_zh": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_display": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "tags": [
+        "软件",
+        "Muse",
+        "TeleAgent",
+        "中国电信",
+        "云电脑"
+      ],
+      "score": 95,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+        "关键内容：给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": []
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 12,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 3,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 4
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 4,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
