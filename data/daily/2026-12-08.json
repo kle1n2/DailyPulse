@@ -1,0 +1,1093 @@
+{
+  "version": "1.0",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T09:27:12.699Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-e3fe9d3e484e",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-08T16:44:41.000Z",
+        "title_en": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+        "title_zh": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+        "title_display": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+        "summary_zh": "摘要信息较少，建议阅读原文：【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+        "summary_display": "摘要信息较少，建议阅读原文：【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+        "tags": [],
+        "score": 123,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：技术。",
+        "highlights_zh": [
+          "核心主题：【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+          "信息来源：InfoQ 中文（2026/12/8）",
+          "入选说明：命中栏目关键词：技术。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-31fb66a577cd",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/515914.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2026-12-08T02:50:12.000Z",
+        "title_en": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+        "title_zh": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+        "title_display": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+        "summary_zh": "摘要信息较少，建议阅读原文：OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+        "summary_display": "摘要信息较少，建议阅读原文：OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+        "tags": [
+          "资讯",
+          "OmAI联汇"
+        ],
+        "score": 115.03,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+          "信息来源：量子位（2026/12/8）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-6c8f072a70f0",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1699511",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-08T02:34:14.000Z",
+        "title_en": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
+        "title_zh": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
+        "title_display": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
+        "summary_zh": "让好想法不再「倒」在开机前 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "让好想法不再「倒」在开机前 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "公司",
+          "AI 短剧",
+          "AI 视频生成"
+        ],
+        "score": 114.87,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
+          "信息来源：爱范儿（2026/12/8）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-2eb3a39745b6",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-08T14:00:00.000Z",
+        "title_en": "亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+        "title_zh": "亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+        "title_display": "亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+        "summary_zh": "摘要信息较少，建议阅读原文：亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+        "summary_display": "摘要信息较少，建议阅读原文：亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+        "tags": [],
+        "score": 114,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：开源。",
+        "highlights_zh": [
+          "核心主题：亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+          "信息来源：InfoQ 中文（2026/12/8）",
+          "入选说明：命中栏目关键词：开源。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-e1e0f407bf8d",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/bNUHmWs1JJWu6iAfz2wA",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-08T13:00:00.000Z",
+        "title_en": "Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+        "title_zh": "Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+        "title_display": "Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+        "summary_zh": "摘要信息较少，建议阅读原文：Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+        "summary_display": "摘要信息较少，建议阅读原文：Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+        "tags": [],
+        "score": 114,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：开源。",
+        "highlights_zh": [
+          "核心主题：Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+          "信息来源：InfoQ 中文（2026/12/8）",
+          "入选说明：命中栏目关键词：开源。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-55cdc1678b82",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-08/10744846.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-08T07:06:17.000Z",
+        "title_en": "A股收评：三大指数集体涨超1%，超5200只个股飘红",
+        "title_zh": "A股收评：三大指数集体涨超1%，超5200只个股飘红",
+        "title_display": "A股收评：三大指数集体涨超1%，超5200只个股飘红",
+        "summary_zh": "A股收评：三大指数集体涨超1%，超5200只个股飘红；航天军工爆发，贵金属、半导体、通信设备上涨；白酒、银行下跌",
+        "summary_display": "A股收评：三大指数集体涨超1%，超5200只个股飘红；航天军工爆发，贵金属、半导体、通信设备上涨；白酒、银行下跌",
+        "tags": [],
+        "score": 118.59,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股、银行。",
+        "highlights_zh": [
+          "核心主题：A股收评：三大指数集体涨超1%，超5200只个股飘红",
+          "信息来源：中新网财经（2026/12/8）",
+          "入选说明：命中栏目关键词：股、A股、银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-59e591d349e2",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-08/10744859.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-08T07:23:04.000Z",
+        "title_en": "深化普惠金融改革工作交流会在广东茂名举行",
+        "title_zh": "深化普惠金融改革工作交流会在广东茂名举行",
+        "title_display": "深化普惠金融改革工作交流会在广东茂名举行",
+        "summary_zh": "中新网茂名12月8日电 (记者 梁盛)7日至8日，深化普惠金融改革工作交流会在广东茂名举行。国家发展改革委、农业农村部、中国证监会有关负责人，各普惠金融改革试验区、深化普惠金融改革重点地区的省、市级地方金融管理部门及人民银行分行负责人，其他省(区、市)人民银行分行有关负责人，广东",
+        "summary_display": "中新网茂名12月8日电 (记者 梁盛)7日至8日，深化普惠金融改革工作交流会在广东茂名举行。国家发展改革委、农业农村部、中国证监会有关负责人，各普惠金融改革试验区、深化普惠金融改革重点地区的省、市级地方金融管理部门及人民银行分行负责人，其他省(区、市)人民银行分行有关负责人，广东",
+        "tags": [],
+        "score": 94.76,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：深化普惠金融改革工作交流会在广东茂名举行",
+          "信息来源：中新网财经（2026/12/8）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-20b16fdf4c6e",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-08/10744808.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-08T06:52:39.000Z",
+        "title_en": "银行计息每年将多出5天，“含金量”高在哪？",
+        "title_zh": "银行计息每年将多出5天，“含金量”高在哪？",
+        "title_display": "银行计息每年将多出5天，“含金量”高在哪？",
+        "summary_zh": "摘要信息较少，建议阅读原文：银行计息每年将多出5天，“含金量”高在哪？",
+        "summary_display": "摘要信息较少，建议阅读原文：银行计息每年将多出5天，“含金量”高在哪？",
+        "tags": [],
+        "score": 94.45,
+        "category": "finance",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：银行计息每年将多出5天，“含金量”高在哪？",
+          "信息来源：中新网财经（2026/12/8）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-939171dd6bea",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-08/10744767.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-08T05:33:14.000Z",
+        "title_en": "新股上市，中一签最高赚20万",
+        "title_zh": "新股上市，中一签最高赚20万",
+        "title_display": "新股上市，中一签最高赚20万",
+        "summary_zh": "12月8日，猎奇智能上市首日，开盘报450元/股，盘中一度涨超412%触及499.98元。该股发行价为97.53元/股，若按盘中目前最高价计算，投资者中一签(500股)最高浮盈约20万元。",
+        "summary_display": "12月8日，猎奇智能上市首日，开盘报450元/股，盘中一度涨超412%触及499.98元。该股发行价为97.53元/股，若按盘中目前最高价计算，投资者中一签(500股)最高浮盈约20万元。",
+        "tags": [],
+        "score": 93.66,
+        "category": "finance",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股。",
+        "highlights_zh": [
+          "核心主题：新股上市，中一签最高赚20万",
+          "信息来源：中新网财经（2026/12/8）",
+          "入选说明：命中栏目关键词：股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-2be10bc99140",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-08/10744981.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-08T09:13:14.000Z",
+        "title_en": "重庆发布民营经济高质量发展机会清单 共300个项目总投资超6800亿元",
+        "title_zh": "重庆发布民营经济高质量发展机会清单 共300个项目总投资超6800亿元",
+        "title_display": "重庆发布民营经济高质量发展机会清单 共300个项目总投资超6800亿元",
+        "summary_zh": "中新网重庆12月8日电 (记者 刘相琳)重庆市工商联8日发布《重庆市民营经济高质量发展机会清单》(以下简称清单)，精选300个优质项目，总投资超6800亿元，向民营企业家发出“合伙邀请”。",
+        "summary_display": "中新网重庆12月8日电 (记者 刘相琳)重庆市工商联8日发布《重庆市民营经济高质量发展机会清单》(以下简称清单)，精选300个优质项目，总投资超6800亿元，向民营企业家发出“合伙邀请”。",
+        "tags": [],
+        "score": 87.86,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：重庆发布民营经济高质量发展机会清单 共300个项目总投资超6800亿元",
+          "信息来源：中新网财经（2026/12/8）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-fae353ba74bb",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-08/10744992.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-08T09:17:51.000Z",
+        "title_en": "印度总理莫迪将访问捷克、加拿大、美国和比利时",
+        "title_zh": "印度总理莫迪将访问捷克、加拿大、美国和比利时",
+        "title_display": "印度总理莫迪将访问捷克、加拿大、美国和比利时",
+        "summary_zh": "中新网12月8日电 据路透社报道，印度外交部当地时间7日发表声明说，印度总理莫迪将于12月10日至17日访问捷克、加拿大、美国和比利时。",
+        "summary_display": "中新网12月8日电 据路透社报道，印度外交部当地时间7日发表声明说，印度总理莫迪将于12月10日至17日访问捷克、加拿大、美国和比利时。",
+        "tags": [],
+        "score": 103.91,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、外交。",
+        "highlights_zh": [
+          "核心主题：印度总理莫迪将访问捷克、加拿大、美国和比利时",
+          "信息来源：中新网国际（2026/12/8）",
+          "入选说明：命中栏目关键词：美国、外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-2eda8ecd5df4",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-08/10744751.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-08T04:41:02.000Z",
+        "title_en": "特朗普：永远不会忘记日本偷袭珍珠港",
+        "title_zh": "特朗普：永远不会忘记日本偷袭珍珠港",
+        "title_display": "特朗普：永远不会忘记日本偷袭珍珠港",
+        "summary_zh": "中新网12月8日电 综合报道，85年前的12月7日，日本偷袭美国海军基地珍珠港，并同时对东南亚多地发动攻击，太平洋战争全面爆发。当地时间7日，美国总统特朗普就日本偷袭美国珍珠港在社交媒体发文称，永远不会忘记85年前遭遇的这一惨烈袭击。",
+        "summary_display": "中新网12月8日电 综合报道，85年前的12月7日，日本偷袭美国海军基地珍珠港，并同时对东南亚多地发动攻击，太平洋战争全面爆发。当地时间7日，美国总统特朗普就日本偷袭美国珍珠港在社交媒体发文称，永远不会忘记85年前遭遇的这一惨烈袭击。",
+        "tags": [],
+        "score": 101.14,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、日本。",
+        "highlights_zh": [
+          "核心主题：特朗普：永远不会忘记日本偷袭珍珠港",
+          "信息来源：中新网国际（2026/12/8）",
+          "入选说明：命中栏目关键词：美国、日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-e5935d82dd9c",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-08/10744602.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-07T23:18:12.000Z",
+        "title_en": "泽连斯基：无法判断特朗普是不是“朋友”",
+        "title_zh": "泽连斯基：无法判断特朗普是不是“朋友”",
+        "title_display": "泽连斯基：无法判断特朗普是不是“朋友”",
+        "summary_zh": "中新网12月8日电 据路透社报道，当地时间12月7日，乌克兰总统泽连斯基在英国访问期间，呼吁美国停止在俄乌之间采取平衡的外交策略，并表示美国应果断支持乌克兰。",
+        "summary_display": "中新网12月8日电 据路透社报道，当地时间12月7日，乌克兰总统泽连斯基在英国访问期间，呼吁美国停止在俄乌之间采取平衡的外交策略，并表示美国应果断支持乌克兰。",
+        "tags": [],
+        "score": 97.91,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、外交。",
+        "highlights_zh": [
+          "核心主题：泽连斯基：无法判断特朗普是不是“朋友”",
+          "信息来源：中新网国际（2026/12/7）",
+          "入选说明：命中栏目关键词：美国、外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-c9772ff60ade",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-08/10744960.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-08T09:09:18.000Z",
+        "title_en": "中国驻日使馆提醒中国公民注意安全",
+        "title_zh": "中国驻日使馆提醒中国公民注意安全",
+        "title_display": "中国驻日使馆提醒中国公民注意安全",
+        "summary_zh": "中新网12月8日电 据中国驻日本大使馆官网消息，12月3日，一名61岁中国籍女性在日本横滨桥通商店街购物途中，遭陌生男子尾随并殴打致严重颅脑损伤，被紧急送医抢救。嫌疑人被日本警方当场控制。中国驻日本大使馆已第一时间向日本当地警方提出交涉，要求日方依法严惩施暴者，切实保护在日中国公",
+        "summary_display": "中新网12月8日电 据中国驻日本大使馆官网消息，12月3日，一名61岁中国籍女性在日本横滨桥通商店街购物途中，遭陌生男子尾随并殴打致严重颅脑损伤，被紧急送医抢救。嫌疑人被日本警方当场控制。中国驻日本大使馆已第一时间向日本当地警方提出交涉，要求日方依法严惩施暴者，切实保护在日中国公",
+        "tags": [],
+        "score": 95.82,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：中国驻日使馆提醒中国公民注意安全",
+          "信息来源：中新网国际（2026/12/8）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-d98aa3117198",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-08/10744948.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-08T08:35:14.000Z",
+        "title_en": "中国手术机器人在意大利“上岗”",
+        "title_zh": "中国手术机器人在意大利“上岗”",
+        "title_display": "中国手术机器人在意大利“上岗”",
+        "summary_zh": "今年，意大利重要的公立教学和科研医院之一——米兰综合医院引入两套中国手术机器人，成为意大利首家引入中国手术机器人的公立医院。中国高端医疗装备正在加快走进欧洲临床，成为观察中国科技出海向更高专业门槛领域拓展的一个新窗口。",
+        "summary_display": "今年，意大利重要的公立教学和科研医院之一——米兰综合医院引入两套中国手术机器人，成为意大利首家引入中国手术机器人的公立医院。中国高端医疗装备正在加快走进欧洲临床，成为观察中国科技出海向更高专业门槛领域拓展的一个新窗口。",
+        "tags": [],
+        "score": 95.48,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：欧洲。",
+        "highlights_zh": [
+          "核心主题：中国手术机器人在意大利“上岗”",
+          "信息来源：中新网国际（2026/12/8）",
+          "入选说明：命中栏目关键词：欧洲。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-ab2ec1426748",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/3vfJbjUisl7DJoz25DAI",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-08T10:00:00.000Z",
+        "title_en": "面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
+        "title_zh": "面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
+        "title_display": "面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
+        "tags": [],
+        "score": 96,
+        "category": "ai",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI、推理。",
+        "highlights_zh": [
+          "核心主题：面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/8）",
+          "入选说明：命中栏目关键词：AI、推理。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-1888e5ca2687",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-08T15:00:00.000Z",
+        "title_en": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+        "title_zh": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+        "title_display": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/8）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-5021f1d297e6",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/m8S12ZOpLQAYHG1LZ7wE",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-08T14:18:16.000Z",
+        "title_en": "从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+        "title_zh": "从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+        "title_display": "从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+        "summary_zh": "摘要信息较少，建议阅读原文：从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+        "summary_display": "摘要信息较少，建议阅读原文：从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+          "信息来源：InfoQ 中文（2026/12/8）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-4bfc55a24b5d",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/6ycU80R9lfFbdBBjsAkH",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-08T12:00:00.000Z",
+        "title_en": "从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
+        "title_zh": "从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
+        "title_display": "从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/8）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-724868353eb7",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/lgTyMLzTRCiI008NNck2",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-08T12:00:00.000Z",
+        "title_en": "GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+        "title_zh": "GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+        "title_display": "GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+        "summary_zh": "摘要信息较少，建议阅读原文：GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+        "summary_display": "摘要信息较少，建议阅读原文：GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：训练。",
+        "highlights_zh": [
+          "核心主题：GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+          "信息来源：InfoQ 中文（2026/12/8）",
+          "入选说明：命中栏目关键词：训练。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-c9d06a2c136d",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-08/10744939.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-08T08:27:50.000Z",
+        "title_en": "红星照耀中国丨一根“百年纱线”始终绷着实业报国的力道",
+        "title_zh": "红星照耀中国丨一根“百年纱线”始终绷着实业报国的力道",
+        "title_display": "红星照耀中国丨一根“百年纱线”始终绷着实业报国的力道",
+        "summary_zh": "央广网天津12月8日消息(记者韩雨晨)大幕缓缓落下，舞台上长衫挺立的青年目光越过满堂掌声，望向岁月深处。近日，天津工业大学原创校史话剧《张汉文》再度上演。该剧真实还原了我国纺织高等教育奠基人之一张汉文先生“实业救国、教育救国”的精彩人生，生动再现了张汉文先生从青年时期留学法国勤工",
+        "summary_display": "央广网天津12月8日消息(记者韩雨晨)大幕缓缓落下，舞台上长衫挺立的青年目光越过满堂掌声，望向岁月深处。近日，天津工业大学原创校史话剧《张汉文》再度上演。该剧真实还原了我国纺织高等教育奠基人之一张汉文先生“实业救国、教育救国”的精彩人生，生动再现了张汉文先生从青年时期留学法国勤工",
+        "tags": [],
+        "score": 95.41,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：教育。",
+        "highlights_zh": [
+          "核心主题：红星照耀中国丨一根“百年纱线”始终绷着实业报国的力道",
+          "信息来源：中新网社会（2026/12/8）",
+          "入选说明：命中栏目关键词：教育。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-5786bf0f760a",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-08/10744867.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-08T07:27:53.000Z",
+        "title_en": "新版消防产品CCC认证实施规则来了 实现全品类统一管理",
+        "title_zh": "新版消防产品CCC认证实施规则来了 实现全品类统一管理",
+        "title_display": "新版消防产品CCC认证实施规则来了 实现全品类统一管理",
+        "summary_zh": "中新网12月8日电 据国家市场监督管理总局网站消息，为切实保障人民群众生命财产安全和公共消防安全，近日，市场监管总局(国家认监委)发布《强制性产品认证实施规则 消防产品(试行)》(以下简称新版规则)，以更细要求、更严举措规范认证实施，从源头筑牢消防产品质量安全底线。",
+        "summary_display": "中新网12月8日电 据国家市场监督管理总局网站消息，为切实保障人民群众生命财产安全和公共消防安全，近日，市场监管总局(国家认监委)发布《强制性产品认证实施规则 消防产品(试行)》(以下简称新版规则)，以更细要求、更严举措规范认证实施，从源头筑牢消防产品质量安全底线。",
+        "tags": [],
+        "score": 94.81,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：公共。",
+        "highlights_zh": [
+          "核心主题：新版消防产品CCC认证实施规则来了 实现全品类统一管理",
+          "信息来源：中新网社会（2026/12/8）",
+          "入选说明：命中栏目关键词：公共。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-e09b69a47697",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-08/10744725.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-08T03:29:50.000Z",
+        "title_en": "“明厨亮灶”怎样更好守护舌尖上的安全？",
+        "title_zh": "“明厨亮灶”怎样更好守护舌尖上的安全？",
+        "title_display": "“明厨亮灶”怎样更好守护舌尖上的安全？",
+        "summary_zh": "点外卖，后厨干不干净，始终是消费者下单时最关心的问题。“明厨亮灶”，把看不见的食品制作过程，向社会实时公开，让消费者在下单前“眼见为实”。",
+        "summary_display": "点外卖，后厨干不干净，始终是消费者下单时最关心的问题。“明厨亮灶”，把看不见的食品制作过程，向社会实时公开，让消费者在下单前“眼见为实”。",
+        "tags": [],
+        "score": 92.43,
+        "category": "society",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：社会。",
+        "highlights_zh": [
+          "核心主题：“明厨亮灶”怎样更好守护舌尖上的安全？",
+          "信息来源：中新网社会（2026/12/8）",
+          "入选说明：命中栏目关键词：社会。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-c4e542cfc1c6",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-08/10744996.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-08T09:24:41.000Z",
+        "title_en": "气温起伏超25℃！全国多地上演夏冬极端穿越",
+        "title_zh": "气温起伏超25℃！全国多地上演夏冬极端穿越",
+        "title_display": "气温起伏超25℃！全国多地上演夏冬极端穿越",
+        "summary_zh": "摘要信息较少，建议阅读原文：气温起伏超25℃！全国多地上演夏冬极端穿越",
+        "summary_display": "摘要信息较少，建议阅读原文：气温起伏超25℃！全国多地上演夏冬极端穿越",
+        "tags": [],
+        "score": 87.97,
+        "category": "society",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：气温起伏超25℃！全国多地上演夏冬极端穿越",
+          "信息来源：中新网社会（2026/12/8）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-4705ae31b0dd",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-08/10744980.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-08T09:08:58.000Z",
+        "title_en": "省际交界路为何出现“接不上”“走不畅”？如何打通？",
+        "title_zh": "省际交界路为何出现“接不上”“走不畅”？如何打通？",
+        "title_display": "省际交界路为何出现“接不上”“走不畅”？如何打通？",
+        "summary_zh": "俗话说，要想富，先修路。平时我们说的“瓶颈路”和“断头路”，为何会出现？如何打通、消除“断头路”和“瓶颈路”？",
+        "summary_display": "俗话说，要想富，先修路。平时我们说的“瓶颈路”和“断头路”，为何会出现？如何打通、消除“断头路”和“瓶颈路”？",
+        "tags": [],
+        "score": 87.82,
+        "category": "society",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：省际交界路为何出现“接不上”“走不畅”？如何打通？",
+          "信息来源：中新网社会（2026/12/8）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-e3fe9d3e484e",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-08T16:44:41.000Z",
+      "title_en": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+      "title_zh": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+      "title_display": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+      "summary_zh": "摘要信息较少，建议阅读原文：【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+      "summary_display": "摘要信息较少，建议阅读原文：【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+        "关键内容：摘要信息较少，建议阅读原文：【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-7c9a90947cc5",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/SK9DfNCf6Ph06yrSoG2D",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-08T16:23:48.000Z",
+      "title_en": "Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
+      "title_zh": "Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
+      "title_display": "Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
+      "summary_zh": "摘要信息较少，建议阅读原文：Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
+      "summary_display": "摘要信息较少，建议阅读原文：Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
+        "关键内容：摘要信息较少，建议阅读原文：Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-ad13d997645d",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/KwlDqLwzoZ5MhFhBcfy8",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-08T16:19:46.000Z",
+      "title_en": "基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
+      "title_zh": "基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
+      "title_display": "基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
+      "summary_zh": "摘要信息较少，建议阅读原文：基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
+      "summary_display": "摘要信息较少，建议阅读原文：基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
+        "关键内容：摘要信息较少，建议阅读原文：基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-1bdf032c0c8e",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/JQNQkMy5oOPLO8q1CjbH",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-08T16:02:43.000Z",
+      "title_en": "Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
+      "title_zh": "Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
+      "title_display": "Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
+      "summary_zh": "摘要信息较少，建议阅读原文：Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
+      "summary_display": "摘要信息较少，建议阅读原文：Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
+        "关键内容：摘要信息较少，建议阅读原文：Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-25a6bf18fd55",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-08T15:37:47.000Z",
+      "title_en": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+      "title_zh": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+      "title_display": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+      "summary_zh": "摘要信息较少，建议阅读原文：坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+      "summary_display": "摘要信息较少，建议阅读原文：坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+        "关键内容：摘要信息较少，建议阅读原文：坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 16,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 4,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 1,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 1,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
