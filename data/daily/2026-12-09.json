@@ -1,0 +1,1092 @@
+{
+  "version": "1.0",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T09:05:56.423Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-9a43ee22bd46",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1699870",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-09T05:53:55.000Z",
+        "title_en": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+        "title_zh": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+        "title_display": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+        "summary_zh": "3130 万亿 Token 揭开 AI 市场的另一面 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "3130 万亿 Token 揭开 AI 市场的另一面 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "公司",
+          "Claude",
+          "DeepSeek V4 Flash",
+          "OpenRouter"
+        ],
+        "score": 134.08,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+          "信息来源：爱范儿（2026/12/9）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-1d18218e795c",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/X9zGk2th5TVrLs90qAMN",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-09T10:00:00.000Z",
+        "title_en": "Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
+        "title_zh": "Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
+        "title_display": "Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
+        "summary_zh": "摘要信息较少，建议阅读原文：Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
+        "summary_display": "摘要信息较少，建议阅读原文：Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
+        "tags": [],
+        "score": 131,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：开源。",
+        "highlights_zh": [
+          "核心主题：Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
+          "信息来源：InfoQ 中文（2026/12/9）",
+          "入选说明：命中栏目关键词：开源。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-a986afdf3021",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/N4z6iQidbP5vQJUCeBdy",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-09T12:00:00.000Z",
+        "title_en": "生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
+        "title_zh": "生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
+        "title_display": "生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
+        "tags": [],
+        "score": 119,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/9）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-97e8994a127f",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/516096.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2026-12-09T06:37:56.000Z",
+        "title_en": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+        "title_zh": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+        "title_display": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+        "summary_zh": "摘要信息较少，建议阅读原文：这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+        "summary_display": "摘要信息较少，建议阅读原文：这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+        "tags": [
+          "资讯",
+          "首页轮播",
+          "2026人工智能年度榜单",
+          "MEET2027智能未来大会"
+        ],
+        "score": 117.52,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+          "信息来源：量子位（2026/12/9）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-6169a95d35c0",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-08T18:24:43.000Z",
+        "title_en": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+        "title_zh": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+        "title_display": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+        "summary_zh": "摘要信息较少，建议阅读原文：700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+        "summary_display": "摘要信息较少，建议阅读原文：700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+        "tags": [],
+        "score": 110.19,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+          "信息来源：InfoQ 中文（2026/12/8）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-782eb3e84a7a",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-09/10745505.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-09T07:07:18.000Z",
+        "title_en": "A股收评：超4400只个股飘绿，三大指数集体收跌",
+        "title_zh": "A股收评：超4400只个股飘绿，三大指数集体收跌",
+        "title_display": "A股收评：超4400只个股飘绿，三大指数集体收跌",
+        "summary_zh": "A股收评：超4400只个股飘绿，三大指数集体收跌，科创50涨超1%；半导体翻红，量子科技、白酒上涨；通信设备下跌",
+        "summary_display": "A股收评：超4400只个股飘绿，三大指数集体收跌，科创50涨超1%；半导体翻红，量子科技、白酒上涨；通信设备下跌",
+        "tags": [],
+        "score": 110.81,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股、收评。",
+        "highlights_zh": [
+          "核心主题：A股收评：超4400只个股飘绿，三大指数集体收跌",
+          "信息来源：中新网财经（2026/12/9）",
+          "入选说明：命中栏目关键词：股、A股、收评。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-6a7428de9c1d",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-09/10745456.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-09T06:05:23.000Z",
+        "title_en": "从“交易通道”到“财富生态”：北京银行APP11.0焕新，解锁有温度的数字金融",
+        "title_zh": "从“交易通道”到“财富生态”：北京银行APP11.0焕新，解锁有温度的数字金融",
+        "title_display": "从“交易通道”到“财富生态”：北京银行APP11.0焕新，解锁有温度的数字金融",
+        "summary_zh": "围绕“新产品、新服务、新体验”三大维度进行了全面重构升级，在“焕新启程共见美好”的主题下，北京银行手机银行11.0版本日前正式焕新上线。",
+        "summary_display": "围绕“新产品、新服务、新体验”三大维度进行了全面重构升级，在“焕新启程共见美好”的主题下，北京银行手机银行11.0版本日前正式焕新上线。",
+        "tags": [],
+        "score": 94.19,
+        "category": "finance",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：从“交易通道”到“财富生态”：北京银行APP11.0焕新，解锁有温度的数字金融",
+          "信息来源：中新网财经（2026/12/9）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-a5387890262f",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-09/10745444.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-09T05:56:28.000Z",
+        "title_en": "财政部在香港成功发行2026年第六期90亿元人民币国债",
+        "title_zh": "财政部在香港成功发行2026年第六期90亿元人民币国债",
+        "title_display": "财政部在香港成功发行2026年第六期90亿元人民币国债",
+        "summary_zh": "中新网12月9日电 据财政部网站消息，12月9日，中华人民共和国财政部在香港特别行政区，面向机构投资者招标发行2026年第六期90亿元人民币国债，受到投资者广泛欢迎，认购倍数3.59倍。其中，2年期30亿元，发行利率1.18%；3年期30亿元，发行利率1.20%；5年期20亿元，",
+        "summary_display": "中新网12月9日电 据财政部网站消息，12月9日，中华人民共和国财政部在香港特别行政区，面向机构投资者招标发行2026年第六期90亿元人民币国债，受到投资者广泛欢迎，认购倍数3.59倍。其中，2年期30亿元，发行利率1.18%；3年期30亿元，发行利率1.20%；5年期20亿元，",
+        "tags": [],
+        "score": 94.11,
+        "category": "finance",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：债。",
+        "highlights_zh": [
+          "核心主题：财政部在香港成功发行2026年第六期90亿元人民币国债",
+          "信息来源：中新网财经（2026/12/9）",
+          "入选说明：命中栏目关键词：债。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-379e4a735ae8",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-09/10745423.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-09T04:47:14.000Z",
+        "title_en": "长护险覆盖超3.4亿人 累计超460万人享受待遇",
+        "title_zh": "长护险覆盖超3.4亿人 累计超460万人享受待遇",
+        "title_display": "长护险覆盖超3.4亿人 累计超460万人享受待遇",
+        "summary_zh": "中新网12月9日电 据国家医保局微信公众号消息，国家医保局落实《关于加快建立长期护理保险制度的意见》，推动长护险从制度试点探索转向全国建制、全面推行。27个省份及兵团印发省级实施方案，制度覆盖超3.4亿人，累计超460万人享受待遇，基金支出累计超1300亿元。",
+        "summary_display": "中新网12月9日电 据国家医保局微信公众号消息，国家医保局落实《关于加快建立长期护理保险制度的意见》，推动长护险从制度试点探索转向全国建制、全面推行。27个省份及兵团印发省级实施方案，制度覆盖超3.4亿人，累计超460万人享受待遇，基金支出累计超1300亿元。",
+        "tags": [],
+        "score": 93.41,
+        "category": "finance",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：基金。",
+        "highlights_zh": [
+          "核心主题：长护险覆盖超3.4亿人 累计超460万人享受待遇",
+          "信息来源：中新网财经（2026/12/9）",
+          "入选说明：命中栏目关键词：基金。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-98d95cedb967",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-09/10745610.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-09T08:57:00.000Z",
+        "title_en": "“六张网”加快织就",
+        "title_zh": "“六张网”加快织就",
+        "title_display": "“六张网”加快织就",
+        "summary_zh": "“十五五”开局之年，“六张网”顶层部署密集出台、重大项目接续起势。从通江达海的运河水道，到高速运转的智算集群；从跨省跨区的特高压大动脉，到不断延伸的城市地下管网……贯通城乡、融合数实、赋能全局的现代化基础设施立体网络加快织就。",
+        "summary_display": "“十五五”开局之年，“六张网”顶层部署密集出台、重大项目接续起势。从通江达海的运河水道，到高速运转的智算集群；从跨省跨区的特高压大动脉，到不断延伸的城市地下管网……贯通城乡、融合数实、赋能全局的现代化基础设施立体网络加快织就。",
+        "tags": [],
+        "score": 87.91,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：“六张网”加快织就",
+          "信息来源：中新网财经（2026/12/9）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-fcf997cc4080",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-09/10745330.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-09T03:00:37.000Z",
+        "title_en": "古巴就飞机侵犯领空向美加交涉：绝不容忍此类行为逍遥法外",
+        "title_zh": "古巴就飞机侵犯领空向美加交涉：绝不容忍此类行为逍遥法外",
+        "title_display": "古巴就飞机侵犯领空向美加交涉：绝不容忍此类行为逍遥法外",
+        "summary_zh": "中新社北京12月9日电 哈瓦那消息：当地时间8日，古巴外交部发表声明称，古巴已就一架轻型飞机侵犯其领空一事正式向美国和加拿大政府提出交涉，并强调不会容忍此类行为逍遥法外。",
+        "summary_display": "中新社北京12月9日电 哈瓦那消息：当地时间8日，古巴外交部发表声明称，古巴已就一架轻型飞机侵犯其领空一事正式向美国和加拿大政府提出交涉，并强调不会容忍此类行为逍遥法外。",
+        "tags": [],
+        "score": 100.35,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、外交。",
+        "highlights_zh": [
+          "核心主题：古巴就飞机侵犯领空向美加交涉：绝不容忍此类行为逍遥法外",
+          "信息来源：中新网国际（2026/12/9）",
+          "入选说明：命中栏目关键词：美国、外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-f51b7b9fe03d",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-09/10745239.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-08T23:14:04.000Z",
+        "title_en": "俄罗斯强烈抗议：日本拟在北海道部署导弹绝不可接受",
+        "title_zh": "俄罗斯强烈抗议：日本拟在北海道部署导弹绝不可接受",
+        "title_display": "俄罗斯强烈抗议：日本拟在北海道部署导弹绝不可接受",
+        "summary_zh": "中新网12月9日电 当地时间8日，俄罗斯外交部网站发布通报表示，俄方7日向日本驻俄罗斯大使馆提出强烈抗议，反对日本计划2026年年底前在北海道上富良野驻屯地长期部署配备高超音速弹头的导弹系统。",
+        "summary_display": "中新网12月9日电 当地时间8日，俄罗斯外交部网站发布通报表示，俄方7日向日本驻俄罗斯大使馆提出强烈抗议，反对日本计划2026年年底前在北海道上富良野驻屯地长期部署配备高超音速弹头的导弹系统。",
+        "tags": [],
+        "score": 98.08,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本、外交。",
+        "highlights_zh": [
+          "核心主题：俄罗斯强烈抗议：日本拟在北海道部署导弹绝不可接受",
+          "信息来源：中新网国际（2026/12/8）",
+          "入选说明：命中栏目关键词：日本、外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-652e099f2c73",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-09/10745625.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-09T09:01:24.000Z",
+        "title_en": "陶喆发文悼念梁杰财，自述曾在美国亲历种族歧视",
+        "title_zh": "陶喆发文悼念梁杰财，自述曾在美国亲历种族歧视",
+        "title_display": "陶喆发文悼念梁杰财，自述曾在美国亲历种族歧视",
+        "summary_zh": "中新网12月9日电 综合报道，12月9日，歌手陶喆发长文悼念遇害中国公民梁杰财，向其家属表达慰问，并自述曾在美国亲历种族歧视。",
+        "summary_display": "中新网12月9日电 综合报道，12月9日，歌手陶喆发长文悼念遇害中国公民梁杰财，向其家属表达慰问，并自述曾在美国亲历种族歧视。",
+        "tags": [],
+        "score": 95.95,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：陶喆发文悼念梁杰财，自述曾在美国亲历种族歧视",
+          "信息来源：中新网国际（2026/12/9）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-8cf5ef69f036",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-09/10745437.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-09T05:19:06.000Z",
+        "title_en": "梁杰财原定本月回国探母，前同事落泪讲述：“他是好人，什么都没做错，就这样被活活打死”",
+        "title_zh": "梁杰财原定本月回国探母，前同事落泪讲述：“他是好人，什么都没做错，就这样被活活打死”",
+        "title_display": "梁杰财原定本月回国探母，前同事落泪讲述：“他是好人，什么都没做错，就这样被活活打死”",
+        "summary_zh": "中新网12月9日电 中国公民梁杰财在纽约地铁遇袭身亡一案持续引发关注。据美国《世界日报》报道，当地时间12月8日，多名曾与梁杰财共事的同事在采访中回忆了他生前的工作和生活点滴。有同事透露，梁杰财早在9月便已购买好12月3日回国的机票，原本计划探望家人，并带有腿疾的母亲去按摩。",
+        "summary_display": "中新网12月9日电 中国公民梁杰财在纽约地铁遇袭身亡一案持续引发关注。据美国《世界日报》报道，当地时间12月8日，多名曾与梁杰财共事的同事在采访中回忆了他生前的工作和生活点滴。有同事透露，梁杰财早在9月便已购买好12月3日回国的机票，原本计划探望家人，并带有腿疾的母亲去按摩。",
+        "tags": [],
+        "score": 93.73,
+        "category": "world",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：梁杰财原定本月回国探母，前同事落泪讲述：“他是好人，什么都没做错，就这样被活活打死”",
+          "信息来源：中新网国际（2026/12/9）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-b90c1fd1cbbc",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-09/10745431.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-09T05:14:36.000Z",
+        "title_en": "白宫通讯主任张振熙宣布将离职",
+        "title_zh": "白宫通讯主任张振熙宣布将离职",
+        "title_display": "白宫通讯主任张振熙宣布将离职",
+        "summary_zh": "中新社华盛顿12月8日电 美国白宫通讯主任张振熙(Steven Cheung)8日宣布，他将于明年初离职，转赴私营部门工作。",
+        "summary_display": "中新社华盛顿12月8日电 美国白宫通讯主任张振熙(Steven Cheung)8日宣布，他将于明年初离职，转赴私营部门工作。",
+        "tags": [],
+        "score": 93.69,
+        "category": "world",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：白宫通讯主任张振熙宣布将离职",
+          "信息来源：中新网国际（2026/12/9）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-23b77fdf1b84",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/video/JJBsjGzOD2UJawUwCYer",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-09T16:49:58.000Z",
+        "title_en": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+        "title_zh": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+        "title_display": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+        "summary_display": "摘要信息较少，建议阅读原文：AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+          "信息来源：InfoQ 中文（2026/12/9）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-cb3cb8166f3b",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/21oodbFCfk9S5Hm8GRxK",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-09T15:37:16.000Z",
+        "title_en": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+        "title_zh": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+        "title_display": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+        "summary_zh": "摘要信息较少，建议阅读原文：“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+        "summary_display": "摘要信息较少，建议阅读原文：“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+          "信息来源：InfoQ 中文（2026/12/9）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-a990f0a39d1b",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-09T15:00:00.000Z",
+        "title_en": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+        "title_zh": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+        "title_display": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/9）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-34d33d7076da",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-09T14:08:01.000Z",
+        "title_en": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+        "title_zh": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+        "title_display": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+        "summary_zh": "摘要信息较少，建议阅读原文：AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+        "summary_display": "摘要信息较少，建议阅读原文：AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+          "信息来源：InfoQ 中文（2026/12/9）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-102fcf0ecc69",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-09T14:07:45.000Z",
+        "title_en": "基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
+        "title_zh": "基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
+        "title_display": "基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
+        "summary_zh": "摘要信息较少，建议阅读原文：基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
+        "summary_display": "摘要信息较少，建议阅读原文：基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
+          "信息来源：InfoQ 中文（2026/12/9）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-ee4c72f4f167",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-09/10745519.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-09T07:27:57.000Z",
+        "title_en": "国铁武汉局积极应对寒潮雨雪天 护航旅客出行安全",
+        "title_zh": "国铁武汉局积极应对寒潮雨雪天 护航旅客出行安全",
+        "title_display": "国铁武汉局积极应对寒潮雨雪天 护航旅客出行安全",
+        "summary_zh": "中新网武汉12月9日电(秦涛 余哲)近期，湖北多地迎来低温雨雪冰冻天气。中国铁路武汉局集团有限公司(以下简称国铁武汉局)第一时间启动应急预案，加强与气象部门联络，强化线路设备巡检、除雪防滑及旅客运输组织，全力保障铁路运输安全畅通和旅客出行安全。",
+        "summary_display": "中新网武汉12月9日电(秦涛 余哲)近期，湖北多地迎来低温雨雪冰冻天气。中国铁路武汉局集团有限公司(以下简称国铁武汉局)第一时间启动应急预案，加强与气象部门联络，强化线路设备巡检、除雪防滑及旅客运输组织，全力保障铁路运输安全畅通和旅客出行安全。",
+        "tags": [],
+        "score": 111.02,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气、铁路、应急。",
+        "highlights_zh": [
+          "核心主题：国铁武汉局积极应对寒潮雨雪天 护航旅客出行安全",
+          "信息来源：中新网社会（2026/12/9）",
+          "入选说明：命中栏目关键词：天气、铁路、应急。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-99475650110e",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-09/10745584.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-09T08:40:05.000Z",
+        "title_en": "北京市气象台发布道路结冰黄色预警信号",
+        "title_zh": "北京市气象台发布道路结冰黄色预警信号",
+        "title_display": "北京市气象台发布道路结冰黄色预警信号",
+        "summary_zh": "中新网12月9日电 据“气象北京”微信公众号消息，12月9日，北京市气象台发布道路结冰黄色预警信号：预计10日凌晨至上午，北京市自西向东将出现小雪天气；因地表温度低于0℃，部分地区将出现道路结冰，请注意交通安全。",
+        "summary_display": "中新网12月9日电 据“气象北京”微信公众号消息，12月9日，北京市气象台发布道路结冰黄色预警信号：预计10日凌晨至上午，北京市自西向东将出现小雪天气；因地表温度低于0℃，部分地区将出现道路结冰，请注意交通安全。",
+        "tags": [],
+        "score": 103.74,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、天气。",
+        "highlights_zh": [
+          "核心主题：北京市气象台发布道路结冰黄色预警信号",
+          "信息来源：中新网社会（2026/12/9）",
+          "入选说明：命中栏目关键词：交通、天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-8a601e60995e",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-09/10745571.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-09T08:17:24.000Z",
+        "title_en": "冬季为何也有强对流天气？专家提醒：防御难度更大",
+        "title_zh": "冬季为何也有强对流天气？专家提醒：防御难度更大",
+        "title_display": "冬季为何也有强对流天气？专家提醒：防御难度更大",
+        "summary_zh": "这几天，我国中东部经历了大范围雨雪降温天气，北方局地出现暴雪。今天起，本轮降雪及强降温过程逐渐进入尾声，但陕西、河南等地仍有较强降雪，江南、华南部分地区降温明显，公众仍需注意防寒保暖及外出交通安全。",
+        "summary_display": "这几天，我国中东部经历了大范围雨雪降温天气，北方局地出现暴雪。今天起，本轮降雪及强降温过程逐渐进入尾声，但陕西、河南等地仍有较强降雪，江南、华南部分地区降温明显，公众仍需注意防寒保暖及外出交通安全。",
+        "tags": [],
+        "score": 103.51,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、天气。",
+        "highlights_zh": [
+          "核心主题：冬季为何也有强对流天气？专家提醒：防御难度更大",
+          "信息来源：中新网社会（2026/12/9）",
+          "入选说明：命中栏目关键词：交通、天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-9ad11150350b",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-09/10745401.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-09T03:49:53.000Z",
+        "title_en": "各地铁路公安排查风险隐患 积极应对雨雪降温天气",
+        "title_zh": "各地铁路公安排查风险隐患 积极应对雨雪降温天气",
+        "title_display": "各地铁路公安排查风险隐患 积极应对雨雪降温天气",
+        "summary_zh": "中新网北京12月9日电 (梁西征)近期，各地出现新一轮大范围雨雪降温天气。记者9日从公安部铁路公安局获悉，各地铁路公安机关排查风险隐患，科学调整警力，加强巡逻防范，全力维护治安秩序稳定，确保铁路运输畅通和旅客安全出行。",
+        "summary_display": "中新网北京12月9日电 (梁西征)近期，各地出现新一轮大范围雨雪降温天气。记者9日从公安部铁路公安局获悉，各地铁路公安机关排查风险隐患，科学调整警力，加强巡逻防范，全力维护治安秩序稳定，确保铁路运输畅通和旅客安全出行。",
+        "tags": [],
+        "score": 100.84,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气、铁路。",
+        "highlights_zh": [
+          "核心主题：各地铁路公安排查风险隐患 积极应对雨雪降温天气",
+          "信息来源：中新网社会（2026/12/9）",
+          "入选说明：命中栏目关键词：天气、铁路。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-14b59e98b654",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-09/10745601.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-09T08:43:55.000Z",
+        "title_en": "中国植入式言语脑机接口进入注册临床阶段",
+        "title_zh": "中国植入式言语脑机接口进入注册临床阶段",
+        "title_display": "中国植入式言语脑机接口进入注册临床阶段",
+        "summary_zh": "中新网上海12月9日电 (记者 张亨伟)一项“全植入、全无线、全功能”(简称“三全”)的植入式言语脑机接口技术，近日在上海正式启动医疗器械临床试验质量管理规范注册临床试验。该系统主要面向脑卒中等疾病所致的严重言语功能障碍患者。",
+        "summary_display": "中新网上海12月9日电 (记者 张亨伟)一项“全植入、全无线、全功能”(简称“三全”)的植入式言语脑机接口技术，近日在上海正式启动医疗器械临床试验质量管理规范注册临床试验。该系统主要面向脑卒中等疾病所致的严重言语功能障碍患者。",
+        "tags": [],
+        "score": 95.78,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：医疗。",
+        "highlights_zh": [
+          "核心主题：中国植入式言语脑机接口进入注册临床阶段",
+          "信息来源：中新网社会（2026/12/9）",
+          "入选说明：命中栏目关键词：医疗。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-23b77fdf1b84",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/video/JJBsjGzOD2UJawUwCYer",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-09T16:49:58.000Z",
+      "title_en": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+      "title_zh": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+      "title_display": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+      "summary_zh": "摘要信息较少，建议阅读原文：AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+      "summary_display": "摘要信息较少，建议阅读原文：AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+        "关键内容：摘要信息较少，建议阅读原文：AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-cb3cb8166f3b",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/21oodbFCfk9S5Hm8GRxK",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-09T15:37:16.000Z",
+      "title_en": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+      "title_zh": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+      "title_display": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+      "summary_zh": "摘要信息较少，建议阅读原文：“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+      "summary_display": "摘要信息较少，建议阅读原文：“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+        "关键内容：摘要信息较少，建议阅读原文：“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-a0f21d8ebc1e",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/w5ANeToYmfJ3vmkF2WGJ",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-09T15:25:31.000Z",
+      "title_en": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+      "title_zh": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+      "title_display": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+      "summary_zh": "摘要信息较少，建议阅读原文：从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+      "summary_display": "摘要信息较少，建议阅读原文：从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+        "关键内容：摘要信息较少，建议阅读原文：从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-a990f0a39d1b",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-09T15:00:00.000Z",
+      "title_en": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+      "title_zh": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+      "title_display": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+      "summary_zh": "摘要信息较少，建议阅读原文：从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+      "summary_display": "摘要信息较少，建议阅读原文：从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+        "关键内容：摘要信息较少，建议阅读原文：从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-34d33d7076da",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-09T14:08:01.000Z",
+      "title_en": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+      "title_zh": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+      "title_display": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+      "summary_zh": "摘要信息较少，建议阅读原文：AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+      "summary_display": "摘要信息较少，建议阅读原文：AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+        "关键内容：摘要信息较少，建议阅读原文：AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 14,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 4,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
