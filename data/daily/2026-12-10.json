@@ -1,0 +1,1099 @@
+{
+  "version": "1.0",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T12:33:39.517Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-451f109cc32e",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-10T14:57:25.000Z",
+        "title_en": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+        "title_zh": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+        "title_display": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+        "summary_zh": "摘要信息较少，建议阅读原文：昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+        "summary_display": "摘要信息较少，建议阅读原文：昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+        "tags": [],
+        "score": 119,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+          "信息来源：InfoQ 中文（2026/12/10）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "duplicate_cluster"
+        ]
+      },
+      {
+        "id": "news-9a43ee22bd46",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1699870",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-09T05:53:55.000Z",
+        "title_en": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+        "title_zh": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+        "title_display": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+        "summary_zh": "3130 万亿 Token 揭开 AI 市场的另一面 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "3130 万亿 Token 揭开 AI 市场的另一面 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "公司",
+          "Claude",
+          "DeepSeek V4 Flash",
+          "OpenRouter"
+        ],
+        "score": 117.6,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+          "信息来源：爱范儿（2026/12/9）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ec9705e0a247",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/0VoMNfWX443xsH9bkoO9",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-10T10:00:00.000Z",
+        "title_en": "AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京",
+        "title_zh": "AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京",
+        "title_display": "AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京",
+        "tags": [],
+        "score": 117.46,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/10）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-3ce5c9c77979",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1699994",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-10T06:20:18.000Z",
+        "title_en": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
+        "title_zh": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
+        "title_display": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
+        "summary_zh": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "公司",
+          "软件",
+          "mac",
+          "Mac mini",
+          "Mac Studio",
+          "三顿半"
+        ],
+        "score": 110.27,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
+          "信息来源：爱范儿（2026/12/10）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-9ca6a665d016",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/516148.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2026-12-09T09:03:07.000Z",
+        "title_en": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+        "title_zh": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+        "title_display": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+        "summary_zh": "摘要信息较少，建议阅读原文：信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+        "summary_display": "摘要信息较少，建议阅读原文：信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+        "tags": [
+          "资讯"
+        ],
+        "score": 102.49,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+          "信息来源：量子位（2026/12/9）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-e99ceebe69c8",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-10/10746339.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-10T10:00:12.000Z",
+        "title_en": "天津落地首单浮动利率“三农”专项金融债券 规模30亿元",
+        "title_zh": "天津落地首单浮动利率“三农”专项金融债券 规模30亿元",
+        "title_display": "天津落地首单浮动利率“三农”专项金融债券 规模30亿元",
+        "summary_zh": "中新网天津12月10日电 (孙翼飞)记者从中国人民银行天津市分行获悉，近日，渤海银行在全国银行间债券市场成功发行“三农”专项金融债券，这是天津市首单浮动利率“三农”专项金融债券。",
+        "summary_display": "中新网天津12月10日电 (孙翼飞)记者从中国人民银行天津市分行获悉，近日，渤海银行在全国银行间债券市场成功发行“三农”专项金融债券，这是天津市首单浮动利率“三农”专项金融债券。",
+        "tags": [],
+        "score": 102.47,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行、债。",
+        "highlights_zh": [
+          "核心主题：天津落地首单浮动利率“三农”专项金融债券 规模30亿元",
+          "信息来源：中新网财经（2026/12/10）",
+          "入选说明：命中栏目关键词：银行、债。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-53af64d84354",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-10/10746369.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-10T11:34:21.000Z",
+        "title_en": "全国首个省域社保持股专属指数上线",
+        "title_zh": "全国首个省域社保持股专属指数上线",
+        "title_display": "全国首个省域社保持股专属指数上线",
+        "summary_zh": "中新网杭州12月10日电(奚金燕)12月10日，中证指数有限公司正式发布“中证浙江财开发展指数”。这是全国首个省域社保持股上市标的专属指数，其样本选取浙江省财开集团有限公司(下文简称：浙江财开)受托管理的40家浙江国企参控股上市公司，为市场观察社保股权资产提供新的价值标尺。",
+        "summary_display": "中新网杭州12月10日电(奚金燕)12月10日，中证指数有限公司正式发布“中证浙江财开发展指数”。这是全国首个省域社保持股上市标的专属指数，其样本选取浙江省财开集团有限公司(下文简称：浙江财开)受托管理的40家浙江国企参控股上市公司，为市场观察社保股权资产提供新的价值标尺。",
+        "tags": [],
+        "score": 95.41,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股。",
+        "highlights_zh": [
+          "核心主题：全国首个省域社保持股专属指数上线",
+          "信息来源：中新网财经（2026/12/10）",
+          "入选说明：命中栏目关键词：股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-a560ff5a3f48",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-10/10746433.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-10T12:25:52.000Z",
+        "title_en": "中央经济工作会议，极简版要点来了",
+        "title_zh": "中央经济工作会议，极简版要点来了",
+        "title_display": "中央经济工作会议，极简版要点来了",
+        "summary_zh": "摘要信息较少，建议阅读原文：中央经济工作会议，极简版要点来了",
+        "summary_display": "摘要信息较少，建议阅读原文：中央经济工作会议，极简版要点来了",
+        "tags": [],
+        "score": 87.92,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：中央经济工作会议，极简版要点来了",
+          "信息来源：中新网财经（2026/12/10）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-b0e1ea2141cf",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-10/10746427.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-10T12:12:07.000Z",
+        "title_en": "天津组建津贸集团 助力通道经济向港口经济跃升",
+        "title_zh": "天津组建津贸集团 助力通道经济向港口经济跃升",
+        "title_display": "天津组建津贸集团 助力通道经济向港口经济跃升",
+        "summary_zh": "中新网天津12月10日电 (记者 周亚强)天津津贸集团有限公司成立大会暨揭牌仪式10日在天津大礼堂举行。该集团由天津市通过国资国企战略性重组和专业化整合组建，将以“物流+服务+贸易”为方向，打造一流供应链综合运营商，助力通道经济向港口经济跃升。",
+        "summary_display": "中新网天津12月10日电 (记者 周亚强)天津津贸集团有限公司成立大会暨揭牌仪式10日在天津大礼堂举行。该集团由天津市通过国资国企战略性重组和专业化整合组建，将以“物流+服务+贸易”为方向，打造一流供应链综合运营商，助力通道经济向港口经济跃升。",
+        "tags": [],
+        "score": 87.78,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：天津组建津贸集团 助力通道经济向港口经济跃升",
+          "信息来源：中新网财经（2026/12/10）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-e40aa6f485c3",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-10/10746426.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-10T12:11:29.000Z",
+        "title_en": "北京亦庄综合保税区进出口总额突破176亿 共享保税维修检测平台投入使用",
+        "title_zh": "北京亦庄综合保税区进出口总额突破176亿 共享保税维修检测平台投入使用",
+        "title_display": "北京亦庄综合保税区进出口总额突破176亿 共享保税维修检测平台投入使用",
+        "summary_zh": "中新网北京12月10日电 (记者 杜燕)北京亦庄综保区“亦修港”共享保税维修检测平台目前搭建完成，通过“修全球”的模式，大幅降低企业场地、账册、运维投入成本，缩短服务响应周期，助力企业高效拓展全球维修市场。北京亦庄综合保税区将于12月11日迎来正式运营一周年，一年来通过“亦修港”",
+        "summary_display": "中新网北京12月10日电 (记者 杜燕)北京亦庄综保区“亦修港”共享保税维修检测平台目前搭建完成，通过“修全球”的模式，大幅降低企业场地、账册、运维投入成本，缩短服务响应周期，助力企业高效拓展全球维修市场。北京亦庄综合保税区将于12月11日迎来正式运营一周年，一年来通过“亦修港”",
+        "tags": [],
+        "score": 87.78,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：北京亦庄综合保税区进出口总额突破176亿 共享保税维修检测平台投入使用",
+          "信息来源：中新网财经（2026/12/10）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-3a49d8078ac1",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-10/10746402.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-10T11:47:10.000Z",
+        "title_en": "普京：发展对华关系是俄罗斯外交优先方向",
+        "title_zh": "普京：发展对华关系是俄罗斯外交优先方向",
+        "title_display": "普京：发展对华关系是俄罗斯外交优先方向",
+        "summary_zh": "中新网12月10日电 据俄罗斯卫星通讯社报道，俄罗斯总统普京10日表示，发展对华关系是俄罗斯外交优先方向。",
+        "summary_display": "中新网12月10日电 据俄罗斯卫星通讯社报道，俄罗斯总统普京10日表示，发展对华关系是俄罗斯外交优先方向。",
+        "tags": [],
+        "score": 95.54,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：外交。",
+        "highlights_zh": [
+          "核心主题：普京：发展对华关系是俄罗斯外交优先方向",
+          "信息来源：中新网国际（2026/12/10）",
+          "入选说明：命中栏目关键词：外交。"
+        ],
+        "quality_flags": [
+          "duplicate_cluster"
+        ]
+      },
+      {
+        "id": "news-4180ddacd431",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-10/10746398.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-10T11:45:16.000Z",
+        "title_en": "纽约市长道歉 称对梁杰财在地铁中遭遇的致命袭击反应不足",
+        "title_zh": "纽约市长道歉 称对梁杰财在地铁中遭遇的致命袭击反应不足",
+        "title_display": "纽约市长道歉 称对梁杰财在地铁中遭遇的致命袭击反应不足",
+        "summary_zh": "中新网12月10日电 据美国《纽约时报》报道，当地时间9日，美国纽约市长马姆达尼在市政厅向亚裔社区领袖表示道歉，称他对中国公民梁杰财在地铁中遭遇的致命袭击反应不足。",
+        "summary_display": "中新网12月10日电 据美国《纽约时报》报道，当地时间9日，美国纽约市长马姆达尼在市政厅向亚裔社区领袖表示道歉，称他对中国公民梁杰财在地铁中遭遇的致命袭击反应不足。",
+        "tags": [],
+        "score": 95.52,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：纽约市长道歉 称对梁杰财在地铁中遭遇的致命袭击反应不足",
+          "信息来源：中新网国际（2026/12/10）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-f8aaa7a1140e",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-10/10746380.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-10T11:17:06.000Z",
+        "title_en": "马斯克再就梁杰财案发声，一周内四次公开回应",
+        "title_zh": "马斯克再就梁杰财案发声，一周内四次公开回应",
+        "title_display": "马斯克再就梁杰财案发声，一周内四次公开回应",
+        "summary_zh": "中新网12月10日电 近日中国公民梁杰财在美国纽约地铁遇袭身亡一案持续引发关注。美国企业家马斯克9日在社交媒体上转发一段美国有线电视新闻网(CNN)讨论梁杰财案及美国社会治安问题的节目视频，并评论道：“说得好”(Well said)。",
+        "summary_display": "中新网12月10日电 近日中国公民梁杰财在美国纽约地铁遇袭身亡一案持续引发关注。美国企业家马斯克9日在社交媒体上转发一段美国有线电视新闻网(CNN)讨论梁杰财案及美国社会治安问题的节目视频，并评论道：“说得好”(Well said)。",
+        "tags": [],
+        "score": 95.23,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：马斯克再就梁杰财案发声，一周内四次公开回应",
+          "信息来源：中新网国际（2026/12/10）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-73c5db3fcd82",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-10/10746322.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-10T09:35:23.000Z",
+        "title_en": "梁杰财家属代理律师发声：家属盼正义得到伸张，希望有关讨论推动修法避免悲剧重演",
+        "title_zh": "梁杰财家属代理律师发声：家属盼正义得到伸张，希望有关讨论推动修法避免悲剧重演",
+        "title_display": "梁杰财家属代理律师发声：家属盼正义得到伸张，希望有关讨论推动修法避免悲剧重演",
+        "summary_zh": "中新网12月10日电 综合报道，通过亚裔美国人基金会(TAAF)安排的公益法律援助，梁杰财家属已获得专业公益法律顾问和相关的免费法律服务。梁杰财家属的两名代理律师Jennifer Wu和吴治玮(Chih-wei Wu)均来自Groombridge, Wu, Baughman am",
+        "summary_display": "中新网12月10日电 综合报道，通过亚裔美国人基金会(TAAF)安排的公益法律援助，梁杰财家属已获得专业公益法律顾问和相关的免费法律服务。梁杰财家属的两名代理律师Jennifer Wu和吴治玮(Chih-wei Wu)均来自Groombridge, Wu, Baughman am",
+        "tags": [],
+        "score": 94.22,
+        "category": "world",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：梁杰财家属代理律师发声：家属盼正义得到伸张，希望有关讨论推动修法避免悲剧重演",
+          "信息来源：中新网国际（2026/12/10）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-6927de7467c5",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-10/10746286.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-10T08:55:02.000Z",
+        "title_en": "北海道民众：反对日本进入“战时体制”",
+        "title_zh": "北海道民众：反对日本进入“战时体制”",
+        "title_display": "北海道民众：反对日本进入“战时体制”",
+        "summary_zh": "近期，围绕日本政府谋求突破“无核三原则”等动向，日本多地持续举行抗议集会，还有数万名民众联合签名反对政府相关动向。当地时间8日晚，北海道当地和平团体与民众举行集会，反对日本政府在陆上自卫队上富良野驻屯地部署“25式高速滑翔弹”，集会者认为日本社会正在进入一种全面动员的战时状态，令",
+        "summary_display": "近期，围绕日本政府谋求突破“无核三原则”等动向，日本多地持续举行抗议集会，还有数万名民众联合签名反对政府相关动向。当地时间8日晚，北海道当地和平团体与民众举行集会，反对日本政府在陆上自卫队上富良野驻屯地部署“25式高速滑翔弹”，集会者认为日本社会正在进入一种全面动员的战时状态，令",
+        "tags": [],
+        "score": 93.81,
+        "category": "world",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：北海道民众：反对日本进入“战时体制”",
+          "信息来源：中新网国际（2026/12/10）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-1c2287ab0c24",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-10T15:00:00.000Z",
+        "title_en": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+        "title_zh": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+        "title_display": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/10）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-5c04037bcc9f",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/I8B9oaV5fNTcLVdqd7dC",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-10T12:00:00.000Z",
+        "title_en": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+        "title_zh": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+        "title_display": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+        "tags": [],
+        "score": 87.66,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/10）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-20581ccf8116",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-10T12:00:00.000Z",
+        "title_en": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+        "title_zh": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+        "title_display": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+        "summary_zh": "摘要信息较少，建议阅读原文：谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+        "summary_display": "摘要信息较少，建议阅读原文：谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+        "tags": [],
+        "score": 87.66,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+          "信息来源：InfoQ 中文（2026/12/10）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-9b63d749d971",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/SiVVAXNS3e0tKu0zD0rY",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-10T10:00:00.000Z",
+        "title_en": "AI Infra 的下一场效率革命：从极致优化到自我进化",
+        "title_zh": "AI Infra 的下一场效率革命：从极致优化到自我进化",
+        "title_display": "AI Infra 的下一场效率革命：从极致优化到自我进化",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI Infra 的下一场效率革命：从极致优化到自我进化",
+        "summary_display": "摘要信息较少，建议阅读原文：AI Infra 的下一场效率革命：从极致优化到自我进化",
+        "tags": [],
+        "score": 86.46,
+        "category": "ai",
+        "confidence_score": 95,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AI Infra 的下一场效率革命：从极致优化到自我进化",
+          "信息来源：InfoQ 中文（2026/12/10）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-cfac891e4425",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-10T18:41:51.000Z",
+        "title_en": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+        "title_zh": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+        "title_display": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+        "summary_zh": "摘要信息较少，建议阅读原文：跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+        "summary_display": "摘要信息较少，建议阅读原文：跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+        "tags": [],
+        "score": 80,
+        "category": "ai",
+        "confidence_score": 89,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+          "信息来源：InfoQ 中文（2026/12/10）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-38184b50f523",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-10/10746422.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-10T12:08:07.000Z",
+        "title_en": "-41.9℃低温来袭 大兴安岭阿木尔林业局筑牢林区民生保障线",
+        "title_zh": "-41.9℃低温来袭 大兴安岭阿木尔林业局筑牢林区民生保障线",
+        "title_display": "-41.9℃低温来袭 大兴安岭阿木尔林业局筑牢林区民生保障线",
+        "summary_zh": "中新网大兴安岭12月10日电 (王力 田德雨)12月10日7时52分，漠河阿木尔国家气象站监测显示，阿木尔林业局气温降至-41.9℃，创下当地今年入冬以来最低气温极值。",
+        "summary_display": "中新网大兴安岭12月10日电 (王力 田德雨)12月10日7时52分，漠河阿木尔国家气象站监测显示，阿木尔林业局气温降至-41.9℃，创下当地今年入冬以来最低气温极值。",
+        "tags": [],
+        "score": 95.74,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：民生。",
+        "highlights_zh": [
+          "核心主题：-41.9℃低温来袭 大兴安岭阿木尔林业局筑牢林区民生保障线",
+          "信息来源：中新网社会（2026/12/10）",
+          "入选说明：命中栏目关键词：民生。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-72b28b79a2ef",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-10/10746415.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-10T11:59:22.000Z",
+        "title_en": "湖北发布农业低温雨雪冰冻灾害风险预警",
+        "title_zh": "湖北发布农业低温雨雪冰冻灾害风险预警",
+        "title_display": "湖北发布农业低温雨雪冰冻灾害风险预警",
+        "summary_zh": "中新网武汉12月10日电 (记者 马芙蓉)湖北省气象局、湖北省农业农村厅10日联合发布“农业低温雨雪冰冻灾害风险预警”，预计13日至16日，该省将有低温雨雪冰冻天气，过程雨雪量大、降水相态复杂、极端气温低、冰冻时间长，对设施农业、油菜、露地蔬菜和畜禽水产等有不利影响。",
+        "summary_display": "中新网武汉12月10日电 (记者 马芙蓉)湖北省气象局、湖北省农业农村厅10日联合发布“农业低温雨雪冰冻灾害风险预警”，预计13日至16日，该省将有低温雨雪冰冻天气，过程雨雪量大、降水相态复杂、极端气温低、冰冻时间长，对设施农业、油菜、露地蔬菜和畜禽水产等有不利影响。",
+        "tags": [],
+        "score": 95.66,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气。",
+        "highlights_zh": [
+          "核心主题：湖北发布农业低温雨雪冰冻灾害风险预警",
+          "信息来源：中新网社会（2026/12/10）",
+          "入选说明：命中栏目关键词：天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-94abdfe3eaf3",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-10/10746372.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-10T11:35:53.000Z",
+        "title_en": "冬暖花开游云南 交通气象有保障",
+        "title_zh": "冬暖花开游云南 交通气象有保障",
+        "title_display": "冬暖花开游云南 交通气象有保障",
+        "summary_zh": "中新网昆明12月10日电 (黄兴鸿)10日，2026年“冬暖花开游云南”文旅主题媒体通气会在昆明市大观公园举行，发布冬季游系列旅游线路、产品和保障措施等，邀游客赴滇“暖冬游”“康养游”“赏花游”，感受“七彩云南·旅居天堂”魅力。",
+        "summary_display": "中新网昆明12月10日电 (黄兴鸿)10日，2026年“冬暖花开游云南”文旅主题媒体通气会在昆明市大观公园举行，发布冬季游系列旅游线路、产品和保障措施等，邀游客赴滇“暖冬游”“康养游”“赏花游”，感受“七彩云南·旅居天堂”魅力。",
+        "tags": [],
+        "score": 95.42,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通。",
+        "highlights_zh": [
+          "核心主题：冬暖花开游云南 交通气象有保障",
+          "信息来源：中新网社会（2026/12/10）",
+          "入选说明：命中栏目关键词：交通。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-90c10e12d84f",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-10/10746371.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-10T11:34:43.000Z",
+        "title_en": "山西统一实施城乡居民养老保险丧葬补助金制度",
+        "title_zh": "山西统一实施城乡居民养老保险丧葬补助金制度",
+        "title_display": "山西统一实施城乡居民养老保险丧葬补助金制度",
+        "summary_zh": "中新网太原12月10日电 (记者 杨静)“2026年山西将城乡居民养老保险丧葬补助金工作纳入省政府15件民生实事，自2026年1月1日起在全省统一实施城乡居民养老保险丧葬补助金制度。”山西省人社厅党组成员，省社保局局长王涛10日表示，目前，全省117个县(市、区)已全部启动业务办",
+        "summary_display": "中新网太原12月10日电 (记者 杨静)“2026年山西将城乡居民养老保险丧葬补助金工作纳入省政府15件民生实事，自2026年1月1日起在全省统一实施城乡居民养老保险丧葬补助金制度。”山西省人社厅党组成员，省社保局局长王涛10日表示，目前，全省117个县(市、区)已全部启动业务办",
+        "tags": [],
+        "score": 95.41,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：民生。",
+        "highlights_zh": [
+          "核心主题：山西统一实施城乡居民养老保险丧葬补助金制度",
+          "信息来源：中新网社会（2026/12/10）",
+          "入选说明：命中栏目关键词：民生。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-3ca7f997e749",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-10/10746356.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-10T11:33:33.000Z",
+        "title_en": "“雄安一卡通”实现京雄城际“免预约购票乘车”",
+        "title_zh": "“雄安一卡通”实现京雄城际“免预约购票乘车”",
+        "title_display": "“雄安一卡通”实现京雄城际“免预约购票乘车”",
+        "summary_zh": "中新网雄安12月10日电 (谌诗雨 韩冰)10日，“雄安一卡通”社会保障卡加载中铁银通应用首发活动在雄安新区举办。活动现场为6名疏解企业职工代表发放首批加载中铁银通应用的“雄安一卡通”社保卡，在全国率先实现现行的京雄城际“无需提前购票、刷卡直接乘车”。",
+        "summary_display": "中新网雄安12月10日电 (谌诗雨 韩冰)10日，“雄安一卡通”社会保障卡加载中铁银通应用首发活动在雄安新区举办。活动现场为6名疏解企业职工代表发放首批加载中铁银通应用的“雄安一卡通”社保卡，在全国率先实现现行的京雄城际“无需提前购票、刷卡直接乘车”。",
+        "tags": [],
+        "score": 95.4,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：社会。",
+        "highlights_zh": [
+          "核心主题：“雄安一卡通”实现京雄城际“免预约购票乘车”",
+          "信息来源：中新网社会（2026/12/10）",
+          "入选说明：命中栏目关键词：社会。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-cfac891e4425",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-10T18:41:51.000Z",
+      "title_en": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+      "title_zh": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+      "title_display": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+      "summary_zh": "摘要信息较少，建议阅读原文：跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+      "summary_display": "摘要信息较少，建议阅读原文：跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+        "关键内容：摘要信息较少，建议阅读原文：跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-1c2287ab0c24",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-10T15:00:00.000Z",
+      "title_en": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+      "title_zh": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+      "title_display": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+      "summary_zh": "摘要信息较少，建议阅读原文：AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+      "summary_display": "摘要信息较少，建议阅读原文：AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+        "关键内容：摘要信息较少，建议阅读原文：AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-4ed1391891f1",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/CNexhxQG6zPA3WLMQH6K",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-10T14:00:00.000Z",
+      "title_en": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+      "title_zh": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+      "title_display": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+      "summary_zh": "摘要信息较少，建议阅读原文：Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+      "summary_display": "摘要信息较少，建议阅读原文：Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+        "关键内容：摘要信息较少，建议阅读原文：Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-af7f91bef333",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/WWjEM1e1DwkN2rurjtje",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-10T13:00:00.000Z",
+      "title_en": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+      "title_zh": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+      "title_display": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+      "summary_zh": "摘要信息较少，建议阅读原文：Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+      "summary_display": "摘要信息较少，建议阅读原文：Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+        "关键内容：摘要信息较少，建议阅读原文：Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-5c04037bcc9f",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/I8B9oaV5fNTcLVdqd7dC",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-10T12:00:00.000Z",
+      "title_en": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+      "title_zh": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+      "title_display": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+      "summary_zh": "摘要信息较少，建议阅读原文：打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+      "summary_display": "摘要信息较少，建议阅读原文：打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+      "tags": [],
+      "score": 95.66,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+        "关键内容：摘要信息较少，建议阅读原文：打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 14,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 3,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 1,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 1,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 1,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
