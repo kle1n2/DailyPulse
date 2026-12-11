@@ -1,0 +1,1093 @@
+{
+  "version": "1.0",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T13:15:08.331Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-914953ca893c",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-11T14:00:00.000Z",
+        "title_en": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+        "title_zh": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+        "title_display": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+        "summary_zh": "摘要信息较少，建议阅读原文：DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+        "summary_display": "摘要信息较少，建议阅读原文：DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+        "tags": [],
+        "score": 119,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+          "信息来源：InfoQ 中文（2026/12/11）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-95dffa097943",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-10T21:39:39.000Z",
+        "title_en": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+        "title_zh": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+        "title_display": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+        "summary_zh": "摘要信息较少，建议阅读原文：从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+        "summary_display": "摘要信息较少，建议阅读原文：从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+        "tags": [],
+        "score": 116.65,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：软件、开源。",
+        "highlights_zh": [
+          "核心主题：从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+          "信息来源：InfoQ 中文（2026/12/10）",
+          "入选说明：命中栏目关键词：软件、开源。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-bb7a90deb7d6",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/zDUe7WeAdyrHDvUH3O98",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-11T12:00:00.000Z",
+        "title_en": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+        "title_zh": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+        "title_display": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+        "tags": [],
+        "score": 113.25,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：软件。",
+        "highlights_zh": [
+          "核心主题：SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/11）",
+          "入选说明：命中栏目关键词：软件。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-b535b6549902",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1700537",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-11T10:00:14.000Z",
+        "title_en": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+        "title_zh": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+        "title_display": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+        "summary_zh": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "软件",
+          "wps",
+          "WPS Comate",
+          "WPS 灵犀",
+          "金山办公"
+        ],
+        "score": 112.05,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+          "信息来源：爱范儿（2026/12/11）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-9a43ee22bd46",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1699870",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-09T05:53:55.000Z",
+        "title_en": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+        "title_zh": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+        "title_display": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+        "summary_zh": "3130 万亿 Token 揭开 AI 市场的另一面 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "3130 万亿 Token 揭开 AI 市场的另一面 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "公司",
+          "Claude",
+          "DeepSeek V4 Flash",
+          "OpenRouter"
+        ],
+        "score": 112,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+          "信息来源：爱范儿（2026/12/9）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-1eceab65b8ad",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-11/10747142.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-11T12:40:41.000Z",
+        "title_en": "中国证监会严肃查处晶华微财务造假案件",
+        "title_zh": "中国证监会严肃查处晶华微财务造假案件",
+        "title_display": "中国证监会严肃查处晶华微财务造假案件",
+        "summary_zh": "中新网12月11日电 据“证监会发布”微信公众号消息，近日，中国证监会对杭州晶华微电子股份有限公司(简称晶华微)财务造假案件作出行政处罚事先告知。经查，晶华微2022年相关披露文件虚增收入和利润，涉嫌欺诈发行、定期报告信息披露违法违规等。中国证监会拟对上市公司罚款1.1亿元，对5",
+        "summary_display": "中新网12月11日电 据“证监会发布”微信公众号消息，近日，中国证监会对杭州晶华微电子股份有限公司(简称晶华微)财务造假案件作出行政处罚事先告知。经查，晶华微2022年相关披露文件虚增收入和利润，涉嫌欺诈发行、定期报告信息披露违法违规等。中国证监会拟对上市公司罚款1.1亿元，对5",
+        "tags": [],
+        "score": 95.66,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股。",
+        "highlights_zh": [
+          "核心主题：中国证监会严肃查处晶华微财务造假案件",
+          "信息来源：中新网财经（2026/12/11）",
+          "入选说明：命中栏目关键词：股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-f831c5a1f4ae",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-11/10747141.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-11T12:39:07.000Z",
+        "title_en": "沪深北交易所：住宅房地产开发企业新增发行债券募集资金可以用于建设、收购住宅项目",
+        "title_zh": "沪深北交易所：住宅房地产开发企业新增发行债券募集资金可以用于建设、收购住宅项目",
+        "title_display": "沪深北交易所：住宅房地产开发企业新增发行债券募集资金可以用于建设、收购住宅项目",
+        "summary_zh": "今天，沪深北交易所发布关于房地产企业发行公司债券有关事项的通知。通知提到，住宅房地产开发企业新增发行债券募集资金可以用于下列领域：",
+        "summary_display": "今天，沪深北交易所发布关于房地产企业发行公司债券有关事项的通知。通知提到，住宅房地产开发企业新增发行债券募集资金可以用于下列领域：",
+        "tags": [],
+        "score": 95.64,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：债。",
+        "highlights_zh": [
+          "核心主题：沪深北交易所：住宅房地产开发企业新增发行债券募集资金可以用于建设、收购住宅项目",
+          "信息来源：中新网财经（2026/12/11）",
+          "入选说明：命中栏目关键词：债。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ebad78e98f26",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-11/10747121.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-11T11:59:37.000Z",
+        "title_en": "前10个月河南民企贷款余额2.7万亿元 融资成本持续下行",
+        "title_zh": "前10个月河南民企贷款余额2.7万亿元 融资成本持续下行",
+        "title_display": "前10个月河南民企贷款余额2.7万亿元 融资成本持续下行",
+        "summary_zh": "中新网郑州12月11日电(记者 韩章云)12月11日，2026河南省民营经济高质量发展系列新闻发布会第四场在郑州举行。发布会披露，截至今年10月底，河南民营企业贷款余额达2.7万亿元，较年初增长6.8%，增速高于全省各项贷款平均增速2.5个百分点，金融对民营市场主体的支持力度持续",
+        "summary_display": "中新网郑州12月11日电(记者 韩章云)12月11日，2026河南省民营经济高质量发展系列新闻发布会第四场在郑州举行。发布会披露，截至今年10月底，河南民营企业贷款余额达2.7万亿元，较年初增长6.8%，增速高于全省各项贷款平均增速2.5个百分点，金融对民营市场主体的支持力度持续",
+        "tags": [],
+        "score": 95.24,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：融资。",
+        "highlights_zh": [
+          "核心主题：前10个月河南民企贷款余额2.7万亿元 融资成本持续下行",
+          "信息来源：中新网财经（2026/12/11）",
+          "入选说明：命中栏目关键词：融资。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-23bc8fb4429a",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-11/10747075.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-11T10:58:15.000Z",
+        "title_en": "天津天开园融资观察：金融“接力”为硬科技打通转化关",
+        "title_zh": "天津天开园融资观察：金融“接力”为硬科技打通转化关",
+        "title_display": "天津天开园融资观察：金融“接力”为硬科技打通转化关",
+        "summary_zh": "中新网天津12月11日电 题：天津天开园融资观察：金融“接力”为硬科技打通转化关",
+        "summary_display": "中新网天津12月11日电 题：天津天开园融资观察：金融“接力”为硬科技打通转化关",
+        "tags": [],
+        "score": 94.63,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：融资。",
+        "highlights_zh": [
+          "核心主题：天津天开园融资观察：金融“接力”为硬科技打通转化关",
+          "信息来源：中新网财经（2026/12/11）",
+          "入选说明：命中栏目关键词：融资。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-3c71eb0fa43d",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-11/10747034.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-11T10:13:45.000Z",
+        "title_en": "京津冀科技金融联盟座谈会在津召开 共商三地协同创新",
+        "title_zh": "京津冀科技金融联盟座谈会在津召开 共商三地协同创新",
+        "title_display": "京津冀科技金融联盟座谈会在津召开 共商三地协同创新",
+        "summary_zh": "中新网天津12月11日电 (孙翼飞)记者从中国人民银行天津市分行获悉，近日，京津冀科技金融联盟座谈会在津召开，交流科技金融重点工作，分析当前形势，部署下一阶段重点任务。京津冀三地人民银行、科技管理部门及部分金融机构代表参加会议。",
+        "summary_display": "中新网天津12月11日电 (孙翼飞)记者从中国人民银行天津市分行获悉，近日，京津冀科技金融联盟座谈会在津召开，交流科技金融重点工作，分析当前形势，部署下一阶段重点任务。京津冀三地人民银行、科技管理部门及部分金融机构代表参加会议。",
+        "tags": [],
+        "score": 94.19,
+        "category": "finance",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：京津冀科技金融联盟座谈会在津召开 共商三地协同创新",
+          "信息来源：中新网财经（2026/12/11）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-8ab010211818",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-11/10746955.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-11T08:50:28.000Z",
+        "title_en": "第五届国际茶日纪念活动在联合国教科文巴黎总部举行",
+        "title_zh": "第五届国际茶日纪念活动在联合国教科文巴黎总部举行",
+        "title_display": "第五届国际茶日纪念活动在联合国教科文巴黎总部举行",
+        "summary_zh": "中新网巴黎12月11日电 由联合国教科文组织协会与法中文化艺术交流中心共同主办的第五届国际茶日纪念活动当地时间9日在联合国教科文组织巴黎总部举行。",
+        "summary_display": "中新网巴黎12月11日电 由联合国教科文组织协会与法中文化艺术交流中心共同主办的第五届国际茶日纪念活动当地时间9日在联合国教科文组织巴黎总部举行。",
+        "tags": [],
+        "score": 101.35,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、联合国。",
+        "highlights_zh": [
+          "核心主题：第五届国际茶日纪念活动在联合国教科文巴黎总部举行",
+          "信息来源：中新网国际（2026/12/11）",
+          "入选说明：命中栏目关键词：国际、联合国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-8d7d9ad752af",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-11/10746961.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-11T08:47:18.000Z",
+        "title_en": "以色列新总理就职：美英德法等多国密集表态，哈马斯发声",
+        "title_zh": "以色列新总理就职：美英德法等多国密集表态，哈马斯发声",
+        "title_display": "以色列新总理就职：美英德法等多国密集表态，哈马斯发声",
+        "summary_zh": "中新网12月11日电 当地时间12月10日，以色列议会通过对正直党领导人艾森科特组建新一届政府的信任投票。以色列第38届政府正式成立，艾森科特宣誓就任以色列总理，终结了内塔尼亚胡累计近20年的长期执政。国际社会迅速作出反应。美国、英国、德国、法国等多国领导人纷纷向其表示祝贺，表达",
+        "summary_display": "中新网12月11日电 当地时间12月10日，以色列议会通过对正直党领导人艾森科特组建新一届政府的信任投票。以色列第38届政府正式成立，艾森科特宣誓就任以色列总理，终结了内塔尼亚胡累计近20年的长期执政。国际社会迅速作出反应。美国、英国、德国、法国等多国领导人纷纷向其表示祝贺，表达",
+        "tags": [],
+        "score": 101.32,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、美国。",
+        "highlights_zh": [
+          "核心主题：以色列新总理就职：美英德法等多国密集表态，哈马斯发声",
+          "信息来源：中新网国际（2026/12/11）",
+          "入选说明：命中栏目关键词：国际、美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-8760272fe3fa",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-11/10747057.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-11T10:44:13.000Z",
+        "title_en": "中国农展品企业探路印尼市场",
+        "title_zh": "中国农展品企业探路印尼市场",
+        "title_display": "中国农展品企业探路印尼市场",
+        "summary_zh": "中新网雅加达12月11日电 (李志全 魏之强)中国国际农业合作(东盟)博览会10日至12日在印度尼西亚唐格朗举办，吸引近200家中印尼企业参展。",
+        "summary_display": "中新网雅加达12月11日电 (李志全 魏之强)中国国际农业合作(东盟)博览会10日至12日在印度尼西亚唐格朗举办，吸引近200家中印尼企业参展。",
+        "tags": [],
+        "score": 94.49,
+        "category": "world",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际。",
+        "highlights_zh": [
+          "核心主题：中国农展品企业探路印尼市场",
+          "信息来源：中新网国际（2026/12/11）",
+          "入选说明：命中栏目关键词：国际。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-6b11db546b56",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-11/10747018.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-11T09:40:15.000Z",
+        "title_en": "英国工人党领袖驳斥“中国产能过剩”论：西方虚伪双标暴露无遗",
+        "title_zh": "英国工人党领袖驳斥“中国产能过剩”论：西方虚伪双标暴露无遗",
+        "title_display": "英国工人党领袖驳斥“中国产能过剩”论：西方虚伪双标暴露无遗",
+        "summary_zh": "近日，英国工人党创始人兼领袖、前国会议员乔治·加洛韦在接受中国日报网谈笑风声OpinionXpress工作室采访时，驳斥了西方炒作的所谓“产能过剩”论。他指出，西方给中国贴上“产能过剩”等标签，这本身就充满矛盾：欧洲民众争相购买中国商品，政客却对此深感不适，一边享受中国制造带来的",
+        "summary_display": "近日，英国工人党创始人兼领袖、前国会议员乔治·加洛韦在接受中国日报网谈笑风声OpinionXpress工作室采访时，驳斥了西方炒作的所谓“产能过剩”论。他指出，西方给中国贴上“产能过剩”等标签，这本身就充满矛盾：欧洲民众争相购买中国商品，政客却对此深感不适，一边享受中国制造带来的",
+        "tags": [],
+        "score": 93.85,
+        "category": "world",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：欧洲。",
+        "highlights_zh": [
+          "核心主题：英国工人党领袖驳斥“中国产能过剩”论：西方虚伪双标暴露无遗",
+          "信息来源：中新网国际（2026/12/11）",
+          "入选说明：命中栏目关键词：欧洲。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-8d8a4cbfd363",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-11/10747009.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-11T09:32:19.000Z",
+        "title_en": "突破“无核三原则” 日本将付出代价！",
+        "title_zh": "突破“无核三原则” 日本将付出代价！",
+        "title_display": "突破“无核三原则” 日本将付出代价！",
+        "summary_zh": "摘要信息较少，建议阅读原文：突破“无核三原则” 日本将付出代价！",
+        "summary_display": "摘要信息较少，建议阅读原文：突破“无核三原则” 日本将付出代价！",
+        "tags": [],
+        "score": 93.77,
+        "category": "world",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：突破“无核三原则” 日本将付出代价！",
+          "信息来源：中新网国际（2026/12/11）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-3f162f1e372d",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-11T15:48:39.000Z",
+        "title_en": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+        "title_zh": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+        "title_display": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+        "summary_display": "摘要信息较少，建议阅读原文：AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+          "信息来源：InfoQ 中文（2026/12/11）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-a07e963164ad",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-11T15:00:00.000Z",
+        "title_en": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+        "title_zh": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+        "title_display": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/11）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-1c5eab80a7d9",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/VMW1G42rGAsSGtdYRTVc",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-11T13:36:15.000Z",
+        "title_en": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+        "title_zh": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+        "title_display": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+        "summary_zh": "摘要信息较少，建议阅读原文：让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+        "summary_display": "摘要信息较少，建议阅读原文：让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+          "信息来源：InfoQ 中文（2026/12/11）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-c9871cd8243f",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-11T11:00:00.000Z",
+        "title_en": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+        "title_zh": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+        "title_display": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+        "summary_zh": "摘要信息较少，建议阅读原文：Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+        "summary_display": "摘要信息较少，建议阅读原文：Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+        "tags": [],
+        "score": 86.65,
+        "category": "ai",
+        "confidence_score": 96,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+          "信息来源：InfoQ 中文（2026/12/11）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-7f969f95a870",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/DDXqFAMWS2BhDqhbMax7",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-11T10:00:00.000Z",
+        "title_en": "AI Friendly 架构：大规模微服务的可读性实践｜AICon北京",
+        "title_zh": "AI Friendly 架构：大规模微服务的可读性实践｜AICon北京",
+        "title_display": "AI Friendly 架构：大规模微服务的可读性实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI Friendly 架构：大规模微服务的可读性实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：AI Friendly 架构：大规模微服务的可读性实践｜AICon北京",
+        "tags": [],
+        "score": 86.05,
+        "category": "ai",
+        "confidence_score": 95,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AI Friendly 架构：大规模微服务的可读性实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/11）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-7b006abc1803",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-11/10747116.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-11T11:23:51.000Z",
+        "title_en": "今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发 最新研判",
+        "title_zh": "今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发 最新研判",
+        "title_display": "今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发 最新研判",
+        "summary_zh": "12月11日，国家防灾减灾救灾委员会办公室、应急管理部组织交通运输部、中国气象局、国家能源局等部门及安徽、河南、湖北等14个重点省份专题会商，研判近期寒潮和大范围雨雪冰冻天气形势，部署低温雨雪冰冻灾害防范应对工作。",
+        "summary_display": "12月11日，国家防灾减灾救灾委员会办公室、应急管理部组织交通运输部、中国气象局、国家能源局等部门及安徽、河南、湖北等14个重点省份专题会商，研判近期寒潮和大范围雨雪冰冻天气形势，部署低温雨雪冰冻灾害防范应对工作。",
+        "tags": [],
+        "score": 110.89,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、天气、应急。",
+        "highlights_zh": [
+          "核心主题：今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发 最新研判",
+          "信息来源：中新网社会（2026/12/11）",
+          "入选说明：命中栏目关键词：交通、天气、应急。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-88f761579570",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-11/10747037.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-11T10:19:43.000Z",
+        "title_en": "银川推进亲水大街等道路提质改造 优化城市快速通行网络",
+        "title_zh": "银川推进亲水大街等道路提质改造 优化城市快速通行网络",
+        "title_display": "银川推进亲水大街等道路提质改造 优化城市快速通行网络",
+        "summary_zh": "中新网银川12月11日电 (记者 李佩珊)记者11日从宁夏银川市获悉，银川2027年将对亲水大街中段、沈阳路配套路网实施优化改造，统筹车行效率、慢行风貌、市政提质与应急保障功能，并新增绕城高速收费站，打通城北对外交通瓶颈，完善城市内外联动交通疏解体系。",
+        "summary_display": "中新网银川12月11日电 (记者 李佩珊)记者11日从宁夏银川市获悉，银川2027年将对亲水大街中段、沈阳路配套路网实施优化改造，统筹车行效率、慢行风貌、市政提质与应急保障功能，并新增绕城高速收费站，打通城北对外交通瓶颈，完善城市内外联动交通疏解体系。",
+        "tags": [],
+        "score": 110.25,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、城市、应急。",
+        "highlights_zh": [
+          "核心主题：银川推进亲水大街等道路提质改造 优化城市快速通行网络",
+          "信息来源：中新网社会（2026/12/11）",
+          "入选说明：命中栏目关键词：交通、城市、应急。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-254f38e8e59d",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-11/10747134.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-11T12:19:14.000Z",
+        "title_en": "两轮大范围雨雪将来袭！局地降雪量或突破历史同期极值",
+        "title_zh": "两轮大范围雨雪将来袭！局地降雪量或突破历史同期极值",
+        "title_display": "两轮大范围雨雪将来袭！局地降雪量或突破历史同期极值",
+        "summary_zh": "中新网北京12月11日电(记者 邵萌)12月11日，记者从中国气象局媒体通气会上获悉，预计12月中旬，影响我国的冷空气活动频繁，暖湿气流偏强。12日至15日、17日至20日，中东部地区将先后经历两轮大范围雨雪天气过程，将出现持续性的低温雨雪冰冻天气。",
+        "summary_display": "中新网北京12月11日电(记者 邵萌)12月11日，记者从中国气象局媒体通气会上获悉，预计12月中旬，影响我国的冷空气活动频繁，暖湿气流偏强。12日至15日、17日至20日，中东部地区将先后经历两轮大范围雨雪天气过程，将出现持续性的低温雨雪冰冻天气。",
+        "tags": [],
+        "score": 95.44,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气。",
+        "highlights_zh": [
+          "核心主题：两轮大范围雨雪将来袭！局地降雪量或突破历史同期极值",
+          "信息来源：中新网社会（2026/12/11）",
+          "入选说明：命中栏目关键词：天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-b01c1a991f12",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-11/10747125.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-11T11:57:23.000Z",
+        "title_en": "重庆与陕西联合举行公路低温雨雪冰冻保通保畅应急演练",
+        "title_zh": "重庆与陕西联合举行公路低温雨雪冰冻保通保畅应急演练",
+        "title_display": "重庆与陕西联合举行公路低温雨雪冰冻保通保畅应急演练",
+        "summary_zh": "中新网重庆12月11日电 (张旭)12月11日，2026年渝陕省际普通公路低温雨雪冰冻保通保畅联合应急演练在重庆市城口县举行。",
+        "summary_display": "中新网重庆12月11日电 (张旭)12月11日，2026年渝陕省际普通公路低温雨雪冰冻保通保畅联合应急演练在重庆市城口县举行。",
+        "tags": [],
+        "score": 95.22,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：应急。",
+        "highlights_zh": [
+          "核心主题：重庆与陕西联合举行公路低温雨雪冰冻保通保畅应急演练",
+          "信息来源：中新网社会（2026/12/11）",
+          "入选说明：命中栏目关键词：应急。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-b1b4792e0a57",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-11/10747115.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-11T11:49:10.000Z",
+        "title_en": "农村自来水普及率达99% 山西多举措筑牢农村供水保障线",
+        "title_zh": "农村自来水普及率达99% 山西多举措筑牢农村供水保障线",
+        "title_display": "农村自来水普及率达99% 山西多举措筑牢农村供水保障线",
+        "summary_zh": "中新网太原12月11日电 (记者 杨静)农村供水事关民生福祉，是巩固拓展脱贫攻坚成果、推进乡村全面振兴的重要支撑。山西省水利厅党组书记、厅长兰康杰11日表示，山西连续3年将农村供水工程维修养护列入省级民生实事，今年省级维修养护项目已完成1985处、涉及近2700个村。",
+        "summary_display": "中新网太原12月11日电 (记者 杨静)农村供水事关民生福祉，是巩固拓展脱贫攻坚成果、推进乡村全面振兴的重要支撑。山西省水利厅党组书记、厅长兰康杰11日表示，山西连续3年将农村供水工程维修养护列入省级民生实事，今年省级维修养护项目已完成1985处、涉及近2700个村。",
+        "tags": [],
+        "score": 95.14,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：民生。",
+        "highlights_zh": [
+          "核心主题：农村自来水普及率达99% 山西多举措筑牢农村供水保障线",
+          "信息来源：中新网社会（2026/12/11）",
+          "入选说明：命中栏目关键词：民生。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-3f162f1e372d",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-11T15:48:39.000Z",
+      "title_en": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+      "title_zh": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+      "title_display": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+      "summary_zh": "摘要信息较少，建议阅读原文：AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+      "summary_display": "摘要信息较少，建议阅读原文：AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+        "关键内容：摘要信息较少，建议阅读原文：AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-d4f89254a274",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-11T15:37:16.000Z",
+      "title_en": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+      "title_zh": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+      "title_display": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+      "summary_zh": "摘要信息较少，建议阅读原文：业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+      "summary_display": "摘要信息较少，建议阅读原文：业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+        "关键内容：摘要信息较少，建议阅读原文：业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-a07e963164ad",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-11T15:00:00.000Z",
+      "title_en": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+      "title_zh": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+      "title_display": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+      "summary_zh": "摘要信息较少，建议阅读原文：企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+      "summary_display": "摘要信息较少，建议阅读原文：企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+        "关键内容：摘要信息较少，建议阅读原文：企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-914953ca893c",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-11T14:00:00.000Z",
+      "title_en": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+      "title_zh": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+      "title_display": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+      "summary_zh": "摘要信息较少，建议阅读原文：DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+      "summary_display": "摘要信息较少，建议阅读原文：DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+        "关键内容：摘要信息较少，建议阅读原文：DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-1c5eab80a7d9",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/VMW1G42rGAsSGtdYRTVc",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-11T13:36:15.000Z",
+      "title_en": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+      "title_zh": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+      "title_display": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+      "summary_zh": "摘要信息较少，建议阅读原文：让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+      "summary_display": "摘要信息较少，建议阅读原文：让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+        "关键内容：摘要信息较少，建议阅读原文：让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 14,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 3,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 1,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
