@@ -1,0 +1,1101 @@
+{
+  "version": "1.0",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T13:21:23.044Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-eeedb187ef07",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-12T15:00:00.000Z",
+        "title_en": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+        "title_zh": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+        "title_display": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+        "tags": [],
+        "score": 119,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/12）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-914953ca893c",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-11T14:00:00.000Z",
+        "title_en": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+        "title_zh": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+        "title_display": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+        "summary_zh": "摘要信息较少，建议阅读原文：DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+        "summary_display": "摘要信息较少，建议阅读原文：DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+        "tags": [],
+        "score": 104.99,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+          "信息来源：InfoQ 中文（2026/12/11）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-bfc34f977455",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/516571.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2026-12-11T13:53:48.000Z",
+        "title_en": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "title_zh": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "title_display": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "summary_zh": "摘要信息较少，建议阅读原文：刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "summary_display": "摘要信息较少，建议阅读原文：刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "tags": [
+          "资讯",
+          "首页轮播",
+          "AI视频生成",
+          "SenseNova Realita",
+          "商汤科技",
+          "直播"
+        ],
+        "score": 104.92,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+          "信息来源：量子位（2026/12/11）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-95dffa097943",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-10T21:39:39.000Z",
+        "title_en": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+        "title_zh": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+        "title_display": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+        "summary_zh": "摘要信息较少，建议阅读原文：从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+        "summary_display": "摘要信息较少，建议阅读原文：从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+        "tags": [],
+        "score": 102.18,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：软件、开源。",
+        "highlights_zh": [
+          "核心主题：从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+          "信息来源：InfoQ 中文（2026/12/10）",
+          "入选说明：命中栏目关键词：软件、开源。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-b827a4845bbe",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-12T12:00:00.000Z",
+        "title_en": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+        "title_zh": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+        "title_display": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+        "tags": [],
+        "score": 101.19,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/12）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-8d99dc0230a2",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-12/10747571.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-12T13:18:07.000Z",
+        "title_en": "借旅交会搭桥外国旅行商盼客源双向流动",
+        "title_zh": "借旅交会搭桥外国旅行商盼客源双向流动",
+        "title_display": "借旅交会搭桥外国旅行商盼客源双向流动",
+        "summary_zh": "中新社海口12月12日电 (记者 张茜翼)“海南是哈萨克斯坦游客感兴趣的海岛旅游目的地，其中三亚尤其受青睐。”2026中国国际旅游交易会(旅交会)12日在海口举行，来自哈萨克斯坦的旅游公司代表英迪拉(Indira)一边对接中国客源，一边推介本国旅游，希望推动游客互送。",
+        "summary_display": "中新社海口12月12日电 (记者 张茜翼)“海南是哈萨克斯坦游客感兴趣的海岛旅游目的地，其中三亚尤其受青睐。”2026中国国际旅游交易会(旅交会)12日在海口举行，来自哈萨克斯坦的旅游公司代表英迪拉(Indira)一边对接中国客源，一边推介本国旅游，希望推动游客互送。",
+        "tags": [],
+        "score": 87.97,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：借旅交会搭桥外国旅行商盼客源双向流动",
+          "信息来源：中新网财经（2026/12/12）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-4054b9418e3b",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-12/10747581.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-12T13:07:47.000Z",
+        "title_en": "以旧换新政策着眼长期撬动消费",
+        "title_zh": "以旧换新政策着眼长期撬动消费",
+        "title_display": "以旧换新政策着眼长期撬动消费",
+        "summary_zh": "摘要信息较少，建议阅读原文：以旧换新政策着眼长期撬动消费",
+        "summary_display": "摘要信息较少，建议阅读原文：以旧换新政策着眼长期撬动消费",
+        "tags": [],
+        "score": 87.86,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：以旧换新政策着眼长期撬动消费",
+          "信息来源：中新网财经（2026/12/12）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-9514cb9c9463",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-12/10747543.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-12T12:55:20.000Z",
+        "title_en": "中国商务部约谈通用汽车等美国车企",
+        "title_zh": "中国商务部约谈通用汽车等美国车企",
+        "title_display": "中国商务部约谈通用汽车等美国车企",
+        "summary_zh": "中新社北京12月12日电 中国商务部新闻发言人12日表示，商务部近日约谈了通用汽车等美国车企，了解相关法案具体情况，提醒有关企业不要做有损中美经贸关系稳定的事。",
+        "summary_display": "中新社北京12月12日电 中国商务部新闻发言人12日表示，商务部近日约谈了通用汽车等美国车企，了解相关法案具体情况，提醒有关企业不要做有损中美经贸关系稳定的事。",
+        "tags": [],
+        "score": 87.74,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：中国商务部约谈通用汽车等美国车企",
+          "信息来源：中新网财经（2026/12/12）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-5415b6b54e89",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-12/10747449.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-12T12:41:09.000Z",
+        "title_en": "培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
+        "title_zh": "培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
+        "title_display": "培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
+        "summary_zh": "摘要信息较少，建议阅读原文：培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
+        "summary_display": "摘要信息较少，建议阅读原文：培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
+        "tags": [],
+        "score": 87.6,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
+          "信息来源：中新网财经（2026/12/12）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-4d2385a983fb",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-12/10747564.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-12T12:19:00.000Z",
+        "title_en": "法国学者：从深圳到迈阿密，两场会议，一次“大考”",
+        "title_zh": "法国学者：从深圳到迈阿密，两场会议，一次“大考”",
+        "title_display": "法国学者：从深圳到迈阿密，两场会议，一次“大考”",
+        "summary_zh": "摘要信息较少，建议阅读原文：法国学者：从深圳到迈阿密，两场会议，一次“大考”",
+        "summary_display": "摘要信息较少，建议阅读原文：法国学者：从深圳到迈阿密，两场会议，一次“大考”",
+        "tags": [],
+        "score": 87.38,
+        "category": "finance",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：法国学者：从深圳到迈阿密，两场会议，一次“大考”",
+          "信息来源：中新网财经（2026/12/12）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "news-6d1f201a6f1d",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-12/10747370.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-12T05:25:08.000Z",
+        "title_en": "中国慈善机构向柬埔寨捐赠医疗急救设备",
+        "title_zh": "中国慈善机构向柬埔寨捐赠医疗急救设备",
+        "title_display": "中国慈善机构向柬埔寨捐赠医疗急救设备",
+        "summary_zh": "中新网金边12月12日电 (张安琪 杨强)当地时间12月11日，中国浙江省微笑明天慈善基金会在金边向柬埔寨外交与国际合作部捐赠救护车、心电监护仪、除颤器等一批医疗急救设备。柬外交部常务国务秘书易索菲、微笑明天慈善基金会理事长吴伟等出席捐赠仪式。",
+        "summary_display": "中新网金边12月12日电 (张安琪 杨强)当地时间12月11日，中国浙江省微笑明天慈善基金会在金边向柬埔寨外交与国际合作部捐赠救护车、心电监护仪、除颤器等一批医疗急救设备。柬外交部常务国务秘书易索菲、微笑明天慈善基金会理事长吴伟等出席捐赠仪式。",
+        "tags": [],
+        "score": 99.24,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、外交。",
+        "highlights_zh": [
+          "核心主题：中国慈善机构向柬埔寨捐赠医疗急救设备",
+          "信息来源：中新网国际（2026/12/12）",
+          "入选说明：命中栏目关键词：国际、外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-64d3862a317d",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-12/10747342.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-12T03:55:05.000Z",
+        "title_en": "全球洞察｜美国学者：中国推动创新 与世界共享发展",
+        "title_zh": "全球洞察｜美国学者：中国推动创新 与世界共享发展",
+        "title_display": "全球洞察｜美国学者：中国推动创新 与世界共享发展",
+        "summary_zh": "中央经济工作会议12月9日至10日在北京举行。会议认为，当前，世界百年变局加速演进，大国关系牵动国际形势，国际形势演变深刻影响国内发展。我们要把握新情况，争取主动权。",
+        "summary_display": "中央经济工作会议12月9日至10日在北京举行。会议认为，当前，世界百年变局加速演进，大国关系牵动国际形势，国际形势演变深刻影响国内发展。我们要把握新情况，争取主动权。",
+        "tags": [],
+        "score": 98.34,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、美国。",
+        "highlights_zh": [
+          "核心主题：全球洞察｜美国学者：中国推动创新 与世界共享发展",
+          "信息来源：中新网国际（2026/12/12）",
+          "入选说明：命中栏目关键词：国际、美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-16c356d8b6d0",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-12/10747324.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-12T02:42:13.000Z",
+        "title_en": "泽连斯基称乌方支持节日停火 俄乌拟交换3404名被俘人员",
+        "title_zh": "泽连斯基称乌方支持节日停火 俄乌拟交换3404名被俘人员",
+        "title_display": "泽连斯基称乌方支持节日停火 俄乌拟交换3404名被俘人员",
+        "summary_zh": "中新社北京12月12日电 综合消息：当地时间11日，乌克兰总统泽连斯基与美国总统特朗普通电话后表示，乌克兰支持节日期间停火。当天早些时候，俄罗斯总统普京与特朗普通电话，提议俄乌双方在新年和相关节日期间停火两次。",
+        "summary_display": "中新社北京12月12日电 综合消息：当地时间11日，乌克兰总统泽连斯基与美国总统特朗普通电话后表示，乌克兰支持节日期间停火。当天早些时候，俄罗斯总统普京与特朗普通电话，提议俄乌双方在新年和相关节日期间停火两次。",
+        "tags": [],
+        "score": 97.61,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、停火。",
+        "highlights_zh": [
+          "核心主题：泽连斯基称乌方支持节日停火 俄乌拟交换3404名被俘人员",
+          "信息来源：中新网国际（2026/12/12）",
+          "入选说明：命中栏目关键词：美国、停火。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-05fbce9b3741",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-12/10747559.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-12T12:10:54.000Z",
+        "title_en": "全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方",
+        "title_zh": "全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方",
+        "title_display": "全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方",
+        "summary_zh": "今年是中国正式加入世界贸易组织(WTO)25周年。2001年12月11日，中国正式成为世贸组织第143个成员。",
+        "summary_display": "今年是中国正式加入世界贸易组织(WTO)25周年。2001年12月11日，中国正式成为世贸组织第143个成员。",
+        "tags": [],
+        "score": 95.3,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方",
+          "信息来源：中新网国际（2026/12/12）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-9b9b85bfc9ba",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-12/10747432.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-12T08:28:56.000Z",
+        "title_en": "美参议院通过临时预算案以避免联邦政府“停摆”",
+        "title_zh": "美参议院通过临时预算案以避免联邦政府“停摆”",
+        "title_display": "美参议院通过临时预算案以避免联邦政府“停摆”",
+        "summary_zh": "中新社华盛顿12月12日电 (记者 沙晗汀)美国国会参议院当地时间11日通过一项临时预算案，以避免联邦政府自12日零时因资金用尽“停摆”。",
+        "summary_display": "中新社华盛顿12月12日电 (记者 沙晗汀)美国国会参议院当地时间11日通过一项临时预算案，以避免联邦政府自12日零时因资金用尽“停摆”。",
+        "tags": [],
+        "score": 93.08,
+        "category": "world",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：美参议院通过临时预算案以避免联邦政府“停摆”",
+          "信息来源：中新网国际（2026/12/12）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-b827a4845bbe",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-12T12:00:00.000Z",
+        "title_en": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+        "title_zh": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+        "title_display": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+        "tags": [],
+        "score": 87.19,
+        "category": "ai",
+        "confidence_score": 96,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/12）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-ad51715d7d5d",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-12T11:00:00.000Z",
+        "title_en": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+        "title_zh": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+        "title_display": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+        "summary_zh": "摘要信息较少，建议阅读原文：我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+        "summary_display": "摘要信息较少，建议阅读原文：我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+        "tags": [],
+        "score": 86.59,
+        "category": "ai",
+        "confidence_score": 96,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+          "信息来源：InfoQ 中文（2026/12/12）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-14734fa33cdd",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-12T10:00:00.000Z",
+        "title_en": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+        "title_zh": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+        "title_display": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+        "tags": [],
+        "score": 85.99,
+        "category": "ai",
+        "confidence_score": 95,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/12）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-c3131e99f792",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1700690",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-12T01:00:13.000Z",
+        "title_en": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+        "title_zh": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+        "title_display": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+        "summary_zh": "· iPhone 分期逾期可被贷款方限制使用，电话和信息仍可用 · Google 工程师因 AI 安全担忧离职，称公司违背武器开发承诺 · 任天堂公布《黄昏血族》限定版 Switch 2，明年 3 月与游戏同日发售 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更",
+        "summary_display": "· iPhone 分期逾期可被贷款方限制使用，电话和信息仍可用 · Google 工程师因 AI 安全担忧离职，称公司违背武器开发承诺 · 任天堂公布《黄昏血族》限定版 Switch 2，明年 3 月与游戏同日发售 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更",
+        "tags": [
+          "早报",
+          "ai 安全",
+          "iPhone",
+          "OpenAI",
+          "影之刃零"
+        ],
+        "score": 80.59,
+        "category": "ai",
+        "confidence_score": 90,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+          "信息来源：爱范儿（2026/12/12）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-c3a8a9eef6db",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/acuMLVWBhzNGc3Qj8k6Q",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-12T10:00:00.000Z",
+        "title_en": "LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+        "title_zh": "LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+        "title_display": "LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+        "summary_zh": "摘要信息较少，建议阅读原文：LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+        "summary_display": "摘要信息较少，建议阅读原文：LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+        "tags": [],
+        "score": 77.99,
+        "category": "ai",
+        "confidence_score": 87,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+          "信息来源：InfoQ 中文（2026/12/12）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-51a89004c2b2",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-12/10747465.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-12T09:28:15.000Z",
+        "title_en": "湖北遭强低温雨雪冰冻天气 多部门出台应急措施",
+        "title_zh": "湖北遭强低温雨雪冰冻天气 多部门出台应急措施",
+        "title_display": "湖北遭强低温雨雪冰冻天气 多部门出台应急措施",
+        "summary_zh": "中新网武汉12月12日电 (记者 武一力)记者12日从湖北省防办获悉，12日凌晨至15日，湖北省将有一轮强低温雨雪冰冻过程。整个过程持续时间一周以上，最大积雪深度可达25厘米以上，致灾风险高。",
+        "summary_display": "中新网武汉12月12日电 (记者 武一力)记者12日从湖北省防办获悉，12日凌晨至15日，湖北省将有一轮强低温雨雪冰冻过程。整个过程持续时间一周以上，最大积雪深度可达25厘米以上，致灾风险高。",
+        "tags": [],
+        "score": 101.67,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气、应急。",
+        "highlights_zh": [
+          "核心主题：湖北遭强低温雨雪冰冻天气 多部门出台应急措施",
+          "信息来源：中新网社会（2026/12/12）",
+          "入选说明：命中栏目关键词：天气、应急。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-3828580e0114",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-12/10747415.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-12T06:51:27.000Z",
+        "title_en": "山东省招考院回应艺考生睫毛被剪：相关人员受到严肃批评教育",
+        "title_zh": "山东省招考院回应艺考生睫毛被剪：相关人员受到严肃批评教育",
+        "title_display": "山东省招考院回应艺考生睫毛被剪：相关人员受到严肃批评教育",
+        "summary_zh": "中新网济南12月12日电 (记者 赵晓)近日，山东省艺术统考现场，考生睫毛被剪事件引发社会关注。山东省教育招生考试院(简称“山东省招考院”)12日就此事作出回应。",
+        "summary_display": "中新网济南12月12日电 (记者 赵晓)近日，山东省艺术统考现场，考生睫毛被剪事件引发社会关注。山东省教育招生考试院(简称“山东省招考院”)12日就此事作出回应。",
+        "tags": [],
+        "score": 100.1,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：社会、教育。",
+        "highlights_zh": [
+          "核心主题：山东省招考院回应艺考生睫毛被剪：相关人员受到严肃批评教育",
+          "信息来源：中新网社会（2026/12/12）",
+          "入选说明：命中栏目关键词：社会、教育。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-356dc2c15207",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-12/10747515.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-12T11:18:23.000Z",
+        "title_en": "湖北启动低温雨雪冰冻灾害四级应急响应",
+        "title_zh": "湖北启动低温雨雪冰冻灾害四级应急响应",
+        "title_display": "湖北启动低温雨雪冰冻灾害四级应急响应",
+        "summary_zh": "中新网武汉12月12日电 (记者 武一力)受强冷空气影响，12日至19日湖北省将先后出现两轮强低温雨雪冰冻过程。根据《湖北省低温雨雪冰冻灾害应急预案》规定，湖北省防办和省防减救灾办决定于12日16时启动低温雨雪冰冻灾害四级应急响应。",
+        "summary_display": "中新网武汉12月12日电 (记者 武一力)受强冷空气影响，12日至19日湖北省将先后出现两轮强低温雨雪冰冻过程。根据《湖北省低温雨雪冰冻灾害应急预案》规定，湖北省防办和省防减救灾办决定于12日16时启动低温雨雪冰冻灾害四级应急响应。",
+        "tags": [],
+        "score": 94.77,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：应急。",
+        "highlights_zh": [
+          "核心主题：湖北启动低温雨雪冰冻灾害四级应急响应",
+          "信息来源：中新网社会（2026/12/12）",
+          "入选说明：命中栏目关键词：应急。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-6a8347072cd7",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-12/10747492.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-12T09:49:08.000Z",
+        "title_en": "国家电网通报“招考撞题”：已报案，将重新组织电工类招考",
+        "title_zh": "国家电网通报“招考撞题”：已报案，将重新组织电工类招考",
+        "title_display": "国家电网通报“招考撞题”：已报案，将重新组织电工类招考",
+        "summary_zh": "中新网12月12日电 据国家电网官网消息，国家电网有限公司12月12日发布情况通报。通报称，近日，网传“某教育培训机构题库试题与国家电网招聘考试试题部分重合”。国家电网有限公司高度重视，对违反考试公平现象零容忍，立即组织开展核查，在发现2027年第一批招聘考试中的电工类本科专业试",
+        "summary_display": "中新网12月12日电 据国家电网官网消息，国家电网有限公司12月12日发布情况通报。通报称，近日，网传“某教育培训机构题库试题与国家电网招聘考试试题部分重合”。国家电网有限公司高度重视，对违反考试公平现象零容忍，立即组织开展核查，在发现2027年第一批招聘考试中的电工类本科专业试",
+        "tags": [],
+        "score": 93.88,
+        "category": "society",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：教育。",
+        "highlights_zh": [
+          "核心主题：国家电网通报“招考撞题”：已报案，将重新组织电工类招考",
+          "信息来源：中新网社会（2026/12/12）",
+          "入选说明：命中栏目关键词：教育。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-35206f136c89",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-12/10747455.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-12T08:35:32.000Z",
+        "title_en": "琼州海峡渔船遇险7名渔民被困 南海救助局成功营救",
+        "title_zh": "琼州海峡渔船遇险7名渔民被困 南海救助局成功营救",
+        "title_display": "琼州海峡渔船遇险7名渔民被困 南海救助局成功营救",
+        "summary_zh": "中新网海口12月12日电 (张伟 陈泳楷)12月12日，受冷空气影响，琼州海峡东口附近海域海况恶劣，一艘渔船在湛江外罗水道附近海域搁浅、失去动力，7名渔民被困。交通运输部南海第二救助飞行队紧急出动救助直升机，成功将遇险渔民全部安全救起。",
+        "summary_display": "中新网海口12月12日电 (张伟 陈泳楷)12月12日，受冷空气影响，琼州海峡东口附近海域海况恶劣，一艘渔船在湛江外罗水道附近海域搁浅、失去动力，7名渔民被困。交通运输部南海第二救助飞行队紧急出动救助直升机，成功将遇险渔民全部安全救起。",
+        "tags": [],
+        "score": 93.14,
+        "category": "society",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通。",
+        "highlights_zh": [
+          "核心主题：琼州海峡渔船遇险7名渔民被困 南海救助局成功营救",
+          "信息来源：中新网社会（2026/12/12）",
+          "入选说明：命中栏目关键词：交通。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-eeedb187ef07",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-12T15:00:00.000Z",
+      "title_en": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+      "title_zh": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+      "title_display": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+      "summary_zh": "摘要信息较少，建议阅读原文：快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+      "summary_display": "摘要信息较少，建议阅读原文：快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+        "关键内容：摘要信息较少，建议阅读原文：快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-b827a4845bbe",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-12T12:00:00.000Z",
+      "title_en": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+      "title_zh": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+      "title_display": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+      "summary_zh": "摘要信息较少，建议阅读原文：面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+      "summary_display": "摘要信息较少，建议阅读原文：面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+      "tags": [],
+      "score": 95.19,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+        "关键内容：摘要信息较少，建议阅读原文：面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-ad51715d7d5d",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-12T11:00:00.000Z",
+      "title_en": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+      "title_zh": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+      "title_display": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+      "summary_zh": "摘要信息较少，建议阅读原文：我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+      "summary_display": "摘要信息较少，建议阅读原文：我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+      "tags": [],
+      "score": 94.59,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+        "关键内容：摘要信息较少，建议阅读原文：我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-14734fa33cdd",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-12T10:00:00.000Z",
+      "title_en": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+      "title_zh": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+      "title_display": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+      "summary_zh": "摘要信息较少，建议阅读原文：面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+      "summary_display": "摘要信息较少，建议阅读原文：面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+      "tags": [],
+      "score": 93.99,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+        "关键内容：摘要信息较少，建议阅读原文：面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-c3a8a9eef6db",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/acuMLVWBhzNGc3Qj8k6Q",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-12T10:00:00.000Z",
+      "title_en": "LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+      "title_zh": "LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+      "title_display": "LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+      "summary_zh": "摘要信息较少，建议阅读原文：LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+      "summary_display": "摘要信息较少，建议阅读原文：LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+      "tags": [],
+      "score": 93.99,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+        "关键内容：摘要信息较少，建议阅读原文：LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 17,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 3,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 4,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 4
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
