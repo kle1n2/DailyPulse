@@ -1,0 +1,1095 @@
+{
+  "version": "1.0",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T17:57:38.017Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-5f871a2aa166",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/iJ1UacFFpObTVAHNzwKm",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-15T14:00:00.000Z",
+        "title_en": "OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
+        "title_zh": "OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
+        "title_display": "OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
+        "summary_zh": "摘要信息较少，建议阅读原文：OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
+        "summary_display": "摘要信息较少，建议阅读原文：OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
+        "tags": [],
+        "score": 133.62,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
+          "信息来源：InfoQ 中文（2026/12/15）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-412cce6ab139",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/bIikPAJSot8dNbNGew9h",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-15T12:00:00.000Z",
+        "title_en": "亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点",
+        "title_zh": "亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点",
+        "title_display": "亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点",
+        "summary_zh": "摘要信息较少，建议阅读原文：亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点",
+        "summary_display": "摘要信息较少，建议阅读原文：亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点",
+        "tags": [],
+        "score": 127.42,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：数据库。",
+        "highlights_zh": [
+          "核心主题：亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点",
+          "信息来源：InfoQ 中文（2026/12/15）",
+          "入选说明：命中栏目关键词：数据库。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-0d5a5f3c869e",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1701221",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-14T14:11:49.000Z",
+        "title_en": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
+        "title_zh": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
+        "title_display": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
+        "summary_zh": "百万输入 Token 只要 1 元 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "百万输入 Token 只要 1 元 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "公司",
+          "3D 建模",
+          "Vibe Coding",
+          "交互设计",
+          "商汤科技",
+          "多模态大模型"
+        ],
+        "score": 124.34,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：代码。",
+        "highlights_zh": [
+          "核心主题：实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
+          "信息来源：爱范儿（2026/12/14）",
+          "入选说明：命中栏目关键词：代码。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-b53d04e8f1d8",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1700917",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-14T08:05:14.000Z",
+        "title_en": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+        "title_zh": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+        "title_display": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+        "summary_zh": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "AIGC",
+          "公司",
+          "AI",
+          "LibTV",
+          "竞技场"
+        ],
+        "score": 120.68,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+          "信息来源：爱范儿（2026/12/14）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-bbe6a8a3907b",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1701279",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-14T22:52:57.000Z",
+        "title_en": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+        "title_zh": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+        "title_display": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+        "summary_zh": "一个 DeepSeek 已经足够让世界惊讶，而中国 AI 更大的想象空间，在于源源不断地创造出比今天的 DeepSeek 更强大的模型。",
+        "summary_display": "一个 DeepSeek 已经足够让世界惊讶，而中国 AI 更大的想象空间，在于源源不断地创造出比今天的 DeepSeek 更强大的模型。",
+        "tags": [
+          "AIGC",
+          "AI",
+          "deepseek"
+        ],
+        "score": 117.55,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：编程。",
+        "highlights_zh": [
+          "核心主题：刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+          "信息来源：爱范儿（2026/12/14）",
+          "入选说明：命中栏目关键词：编程。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-bef394158090",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-15/10749328.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-15T13:24:03.000Z",
+        "title_en": "（经济观察）中国民企发债规模走高 企业积蓄发展动力",
+        "title_zh": "（经济观察）中国民企发债规模走高 企业积蓄发展动力",
+        "title_display": "（经济观察）中国民企发债规模走高 企业积蓄发展动力",
+        "summary_zh": "中新社北京12月15日电 (陶思阅)根据中国央行最新发布的数据，前11个月的社会融资规模增量中，债券、股票等直接融资占比约54%，已超信贷占比，融资方式正从银行信贷主导向多元市场融资拓展。",
+        "summary_display": "中新社北京12月15日电 (陶思阅)根据中国央行最新发布的数据，前11个月的社会融资规模增量中，债券、股票等直接融资占比约54%，已超信贷占比，融资方式正从银行信贷主导向多元市场融资拓展。",
+        "tags": [],
+        "score": 117.26,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：融资、股、银行。",
+        "highlights_zh": [
+          "核心主题：（经济观察）中国民企发债规模走高 企业积蓄发展动力",
+          "信息来源：中新网财经（2026/12/15）",
+          "入选说明：命中栏目关键词：融资、股、银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-e78e90635e73",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-15/10749381.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-15T14:35:01.000Z",
+        "title_en": "从“做成一单”到“做成一条通道” 海南文昌航天数据出海提速",
+        "title_zh": "从“做成一单”到“做成一条通道” 海南文昌航天数据出海提速",
+        "title_display": "从“做成一单”到“做成一条通道” 海南文昌航天数据出海提速",
+        "summary_zh": "中新网海南澄迈12月15日电 题：从“做成一单”到“做成一条通道” 海南文昌航天数据出海提速",
+        "summary_display": "中新网海南澄迈12月15日电 题：从“做成一单”到“做成一条通道” 海南文昌航天数据出海提速",
+        "tags": [],
+        "score": 85.97,
+        "category": "finance",
+        "confidence_score": 91,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：从“做成一单”到“做成一条通道” 海南文昌航天数据出海提速",
+          "信息来源：中新网财经（2026/12/15）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-c6600a43a08b",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-15/10749352.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-15T14:13:32.000Z",
+        "title_en": "北京怀柔将打造“智慧科学城” 提升创新生态水平",
+        "title_zh": "北京怀柔将打造“智慧科学城” 提升创新生态水平",
+        "title_display": "北京怀柔将打造“智慧科学城” 提升创新生态水平",
+        "summary_zh": "中新网北京12月15日电 (记者 杜燕)北京怀柔将构建一个以数据为驱动、以智能为核心、以服务为导向的“智慧怀柔科学城”数智化平台。目前，平台项目已取得立项批复，2027年将正式启动建设，计划2028年上线运行，将打造会思考的科学城、不打烊的创新场、近悦远来的人才高地。",
+        "summary_display": "中新网北京12月15日电 (记者 杜燕)北京怀柔将构建一个以数据为驱动、以智能为核心、以服务为导向的“智慧怀柔科学城”数智化平台。目前，平台项目已取得立项批复，2027年将正式启动建设，计划2028年上线运行，将打造会思考的科学城、不打烊的创新场、近悦远来的人才高地。",
+        "tags": [],
+        "score": 85.76,
+        "category": "finance",
+        "confidence_score": 91,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：北京怀柔将打造“智慧科学城” 提升创新生态水平",
+          "信息来源：中新网财经（2026/12/15）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-9adcde69f53e",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-15/10749362.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-15T14:13:00.000Z",
+        "title_en": "探访北京丽泽城市航站楼：2027年投用 解锁“轻装出行”",
+        "title_zh": "探访北京丽泽城市航站楼：2027年投用 解锁“轻装出行”",
+        "title_display": "探访北京丽泽城市航站楼：2027年投用 解锁“轻装出行”",
+        "summary_zh": "中新网北京12月15日电 (记者 陈杭 刘超)五线交汇、24分钟直达北京大兴国际机场、行李可提前托运……北京丽泽城市航站楼(简称丽泽航站楼)主体封顶在即，记者15日走进这座“扎”入地下的枢纽施工现场了解到，项目主体结构已完成99%，内部机电设备安装完成约80%。精装修样板段已完成",
+        "summary_display": "中新网北京12月15日电 (记者 陈杭 刘超)五线交汇、24分钟直达北京大兴国际机场、行李可提前托运……北京丽泽城市航站楼(简称丽泽航站楼)主体封顶在即，记者15日走进这座“扎”入地下的枢纽施工现场了解到，项目主体结构已完成99%，内部机电设备安装完成约80%。精装修样板段已完成",
+        "tags": [],
+        "score": 85.75,
+        "category": "finance",
+        "confidence_score": 91,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：探访北京丽泽城市航站楼：2027年投用 解锁“轻装出行”",
+          "信息来源：中新网财经（2026/12/15）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-cdd02b5d7a2a",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-15/10749363.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-15T14:12:54.000Z",
+        "title_en": "牛津智能发布估值智能体 探索估值智能化新路径",
+        "title_zh": "牛津智能发布估值智能体 探索估值智能化新路径",
+        "title_display": "牛津智能发布估值智能体 探索估值智能化新路径",
+        "summary_zh": "中新网杭州12月15日电 (钱晨菲)15日，浙江清华长三角研究院主办的2026创新合作伙伴大会在杭州举行，牛津智能估值智能体OxValue Agent正式发布。",
+        "summary_display": "中新网杭州12月15日电 (钱晨菲)15日，浙江清华长三角研究院主办的2026创新合作伙伴大会在杭州举行，牛津智能估值智能体OxValue Agent正式发布。",
+        "tags": [],
+        "score": 85.75,
+        "category": "finance",
+        "confidence_score": 91,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：牛津智能发布估值智能体 探索估值智能化新路径",
+          "信息来源：中新网财经（2026/12/15）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-a1796db26d46",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-15/10748898.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-15T05:24:45.000Z",
+        "title_en": "古特雷斯发表告别演说：全球冲突不断增多，怀着沉重心情离任",
+        "title_zh": "古特雷斯发表告别演说：全球冲突不断增多，怀着沉重心情离任",
+        "title_display": "古特雷斯发表告别演说：全球冲突不断增多，怀着沉重心情离任",
+        "summary_zh": "中新网12月15日电 综合报道，当地时间12月14日，即将卸任的联合国秘书长古特雷斯在联合国大会发表告别演说，对当前国际局势深表忧虑，并称“怀着沉重的心情”离开联合国。",
+        "summary_display": "中新网12月15日电 综合报道，当地时间12月14日，即将卸任的联合国秘书长古特雷斯在联合国大会发表告别演说，对当前国际局势深表忧虑，并称“怀着沉重的心情”离开联合国。",
+        "tags": [],
+        "score": 104.47,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、联合国、冲突。",
+        "highlights_zh": [
+          "核心主题：古特雷斯发表告别演说：全球冲突不断增多，怀着沉重心情离任",
+          "信息来源：中新网国际（2026/12/15）",
+          "入选说明：命中栏目关键词：国际、联合国、冲突。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-9146f6053de7",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-15/10749326.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-15T13:10:59.000Z",
+        "title_en": "国际观察：日本“新型军国主义”正在亮出更多吃人獠牙",
+        "title_zh": "国际观察：日本“新型军国主义”正在亮出更多吃人獠牙",
+        "title_display": "国际观察：日本“新型军国主义”正在亮出更多吃人獠牙",
+        "summary_zh": "12月11日，日本防卫省正式将“25式高速滑翔弹”部署在北海道的上富良野基地。这是日本国内第二处部署该型远程高超音速导弹的地点。今年3月，日本已在静冈县富士基地部署“25式高速滑翔弹”，并计划于本财年内在宫崎县虾野基地也部署该型导弹。",
+        "summary_display": "12月11日，日本防卫省正式将“25式高速滑翔弹”部署在北海道的上富良野基地。这是日本国内第二处部署该型远程高超音速导弹的地点。今年3月，日本已在静冈县富士基地部署“25式高速滑翔弹”，并计划于本财年内在宫崎县虾野基地也部署该型导弹。",
+        "tags": [],
+        "score": 101.13,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、日本。",
+        "highlights_zh": [
+          "核心主题：国际观察：日本“新型军国主义”正在亮出更多吃人獠牙",
+          "信息来源：中新网国际（2026/12/15）",
+          "入选说明：命中栏目关键词：国际、日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-07ca841d2c90",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-15/10749324.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-15T13:08:26.000Z",
+        "title_en": "国际观察：东京审判对南京大屠杀的司法定论不容模糊",
+        "title_zh": "国际观察：东京审判对南京大屠杀的司法定论不容模糊",
+        "title_display": "国际观察：东京审判对南京大屠杀的司法定论不容模糊",
+        "summary_zh": "历史事实不会因时间流逝而改变，经国际司法程序确认的历史结论更不应在公共叙事中被任意淡化。2026年11月，日本长崎市公布长崎原爆资料馆展陈更新定稿，虽然保留日军杀害平民和战俘的事实描述，但将“南京大虐杀”改为“南京事件”。长崎原爆资料馆由长崎市政府设立和管理，其展陈调整反映出地方",
+        "summary_display": "历史事实不会因时间流逝而改变，经国际司法程序确认的历史结论更不应在公共叙事中被任意淡化。2026年11月，日本长崎市公布长崎原爆资料馆展陈更新定稿，虽然保留日军杀害平民和战俘的事实描述，但将“南京大虐杀”改为“南京事件”。长崎原爆资料馆由长崎市政府设立和管理，其展陈调整反映出地方",
+        "tags": [],
+        "score": 101.11,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、日本。",
+        "highlights_zh": [
+          "核心主题：国际观察：东京审判对南京大屠杀的司法定论不容模糊",
+          "信息来源：中新网国际（2026/12/15）",
+          "入选说明：命中栏目关键词：国际、日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-8e27f1e4c192",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-15/10749120.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-15T10:44:39.000Z",
+        "title_en": "沙特推进美制F-35战机采购 或成中东第二个引进国",
+        "title_zh": "沙特推进美制F-35战机采购 或成中东第二个引进国",
+        "title_display": "沙特推进美制F-35战机采购 或成中东第二个引进国",
+        "summary_zh": "中新网北京12月15日电 综合消息：据沙特阿拉伯《欧卡兹报》当地时间15日报道，沙特已同美国就采购至多48架F-35战斗机达成一致，军售金额或达243亿美元。若交易完成，沙特将成为继以色列之后中东地区第二个引进国。",
+        "summary_display": "中新网北京12月15日电 综合消息：据沙特阿拉伯《欧卡兹报》当地时间15日报道，沙特已同美国就采购至多48架F-35战斗机达成一致，军售金额或达243亿美元。若交易完成，沙特将成为继以色列之后中东地区第二个引进国。",
+        "tags": [],
+        "score": 99.67,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、中东。",
+        "highlights_zh": [
+          "核心主题：沙特推进美制F-35战机采购 或成中东第二个引进国",
+          "信息来源：中新网国际（2026/12/15）",
+          "入选说明：命中栏目关键词：美国、中东。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-94fcdde8b899",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-15/10749000.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-15T07:57:59.000Z",
+        "title_en": "俄罗斯学者：让“全球南方”成为全球经济治理的重要力量",
+        "title_zh": "俄罗斯学者：让“全球南方”成为全球经济治理的重要力量",
+        "title_display": "俄罗斯学者：让“全球南方”成为全球经济治理的重要力量",
+        "summary_zh": "人民网北京12月15日电 (记者邓洁)12月14日至15日，二十国集团(G20)领导人第二十一次峰会在美国迈阿密举行。莫斯科国立国际关系学院国际问题研究所首席研究员丹尼斯·库兹涅佐夫接受人民网记者采访表示，俄罗斯和中国在G20、金砖国家等多边平台密切协调立场，有助于加强多边主义，",
+        "summary_display": "人民网北京12月15日电 (记者邓洁)12月14日至15日，二十国集团(G20)领导人第二十一次峰会在美国迈阿密举行。莫斯科国立国际关系学院国际问题研究所首席研究员丹尼斯·库兹涅佐夫接受人民网记者采访表示，俄罗斯和中国在G20、金砖国家等多边平台密切协调立场，有助于加强多边主义，",
+        "tags": [],
+        "score": 98,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、美国。",
+        "highlights_zh": [
+          "核心主题：俄罗斯学者：让“全球南方”成为全球经济治理的重要力量",
+          "信息来源：中新网国际（2026/12/15）",
+          "入选说明：命中栏目关键词：国际、美国。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-95368c31ccad",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/ojduPqwIxM1HjQeBp1i9",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-15T19:20:00.000Z",
+        "title_en": "淘天 SRE Agent：长程任务后训练实践｜AICon北京",
+        "title_zh": "淘天 SRE Agent：长程任务后训练实践｜AICon北京",
+        "title_display": "淘天 SRE Agent：长程任务后训练实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：淘天 SRE Agent：长程任务后训练实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：淘天 SRE Agent：长程任务后训练实践｜AICon北京",
+        "tags": [],
+        "score": 96,
+        "category": "ai",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI、训练。",
+        "highlights_zh": [
+          "核心主题：淘天 SRE Agent：长程任务后训练实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/15）",
+          "入选说明：命中栏目关键词：AI、训练。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-ffe868ad3e9a",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-14T16:31:53.000Z",
+        "title_en": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+        "title_zh": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+        "title_display": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+        "summary_zh": "摘要信息较少，建议阅读原文：不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+        "summary_display": "摘要信息较少，建议阅读原文：不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+        "tags": [],
+        "score": 88.74,
+        "category": "ai",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：大模型、模型、多模态。",
+        "highlights_zh": [
+          "核心主题：不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+          "信息来源：InfoQ 中文（2026/12/14）",
+          "入选说明：命中栏目关键词：大模型、模型、多模态。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-ed4f2364e01d",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-15T23:15:52.000Z",
+        "title_en": "把 AI 塞进原有的研发流程，就能提效吗？",
+        "title_zh": "把 AI 塞进原有的研发流程，就能提效吗？",
+        "title_display": "把 AI 塞进原有的研发流程，就能提效吗？",
+        "summary_zh": "摘要信息较少，建议阅读原文：把 AI 塞进原有的研发流程，就能提效吗？",
+        "summary_display": "摘要信息较少，建议阅读原文：把 AI 塞进原有的研发流程，就能提效吗？",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：把 AI 塞进原有的研发流程，就能提效吗？",
+          "信息来源：InfoQ 中文（2026/12/15）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-f6639d4cfd3d",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-15T20:30:22.000Z",
+        "title_en": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+        "title_zh": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+        "title_display": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+        "summary_display": "摘要信息较少，建议阅读原文：AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+          "信息来源：InfoQ 中文（2026/12/15）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-9a732b6ef2d5",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-15T20:24:50.000Z",
+        "title_en": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+        "title_zh": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+        "title_display": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+        "summary_zh": "摘要信息较少，建议阅读原文：OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+        "summary_display": "摘要信息较少，建议阅读原文：OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+          "信息来源：InfoQ 中文（2026/12/15）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-5e4586550fe8",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-15/10749263.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-15T12:08:55.000Z",
+        "title_en": "智能融雪装置护航武汉铁路运输安全通畅",
+        "title_zh": "智能融雪装置护航武汉铁路运输安全通畅",
+        "title_display": "智能融雪装置护航武汉铁路运输安全通畅",
+        "summary_zh": "中新网武汉12月15日电 (郭可心 徐玥 王梦媛)武汉15日迎来今冬首场大范围雨雪冰冻天气，降温导致辖区铁路线路极易出现道岔积雪、设备结冰等安全隐患，给铁路运输安全畅通带来严峻考验。面对首轮冰冻雨雪“大考”，中国铁路武汉局集团有限公司武汉电务段全域启动315组道岔智能融雪装置，以",
+        "summary_display": "中新网武汉12月15日电 (郭可心 徐玥 王梦媛)武汉15日迎来今冬首场大范围雨雪冰冻天气，降温导致辖区铁路线路极易出现道岔积雪、设备结冰等安全隐患，给铁路运输安全畅通带来严峻考验。面对首轮冰冻雨雪“大考”，中国铁路武汉局集团有限公司武汉电务段全域启动315组道岔智能融雪装置，以",
+        "tags": [],
+        "score": 100.51,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气、铁路。",
+        "highlights_zh": [
+          "核心主题：智能融雪装置护航武汉铁路运输安全通畅",
+          "信息来源：中新网社会（2026/12/15）",
+          "入选说明：命中栏目关键词：天气、铁路。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-b7f31c6a67eb",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-15/10749377.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-15T14:35:05.000Z",
+        "title_en": "杭州公安深化高效能治理 截至11月底刑事警情同比下降4.35%",
+        "title_zh": "杭州公安深化高效能治理 截至11月底刑事警情同比下降4.35%",
+        "title_display": "杭州公安深化高效能治理 截至11月底刑事警情同比下降4.35%",
+        "summary_zh": "中新网杭州12月15日电 (钱晨菲)15日，杭州市政府新闻办举行杭州公安“深化高效能治理 建设更高水平平安杭州”新闻发布会。截至11月底，该市刑事警情、治安警情同比分别下降4.35%、8.72%，社会治安形势持续向好。",
+        "summary_display": "中新网杭州12月15日电 (钱晨菲)15日，杭州市政府新闻办举行杭州公安“深化高效能治理 建设更高水平平安杭州”新闻发布会。截至11月底，该市刑事警情、治安警情同比分别下降4.35%、8.72%，社会治安形势持续向好。",
+        "tags": [],
+        "score": 93.97,
+        "category": "society",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：社会。",
+        "highlights_zh": [
+          "核心主题：杭州公安深化高效能治理 截至11月底刑事警情同比下降4.35%",
+          "信息来源：中新网社会（2026/12/15）",
+          "入选说明：命中栏目关键词：社会。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ce464a683a5b",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-15/10749351.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-15T14:13:22.000Z",
+        "title_en": "医保诈骗频现“新花样” 浙江检察机关今年挽损1858万元",
+        "title_zh": "医保诈骗频现“新花样” 浙江检察机关今年挽损1858万元",
+        "title_display": "医保诈骗频现“新花样” 浙江检察机关今年挽损1858万元",
+        "summary_zh": "中新网绍兴12月15日电(郭其钰)12月15日，在浙江绍兴召开的“检护民生”检察开放日暨新闻发布会上，浙江省人民检察院副检察长孙颖介绍，今年浙江省人民检察院开展医保基金监管、中医理疗违规专项整治，提起公诉378人，挽回医保基金损失1858万元。",
+        "summary_display": "中新网绍兴12月15日电(郭其钰)12月15日，在浙江绍兴召开的“检护民生”检察开放日暨新闻发布会上，浙江省人民检察院副检察长孙颖介绍，今年浙江省人民检察院开展医保基金监管、中医理疗违规专项整治，提起公诉378人，挽回医保基金损失1858万元。",
+        "tags": [],
+        "score": 93.76,
+        "category": "society",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：民生。",
+        "highlights_zh": [
+          "核心主题：医保诈骗频现“新花样” 浙江检察机关今年挽损1858万元",
+          "信息来源：中新网社会（2026/12/15）",
+          "入选说明：命中栏目关键词：民生。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-65d46992b872",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-15/10749325.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-15T13:25:51.000Z",
+        "title_en": "未 “冰” 绸缪 广东仁新高速开展抗低温冰冻实战演练",
+        "title_zh": "未 “冰” 绸缪 广东仁新高速开展抗低温冰冻实战演练",
+        "title_display": "未 “冰” 绸缪 广东仁新高速开展抗低温冰冻实战演练",
+        "summary_zh": "中新网广州12月15日电 (记者 蔡敏婕)12月以来，强冷空气接连南下，南粤多地最低气温跌至个位数，高速公路防冰进入关键期。2026年广东省高速公路抗低温冰冻实战应急演练15日在仁新高速上演。",
+        "summary_display": "中新网广州12月15日电 (记者 蔡敏婕)12月以来，强冷空气接连南下，南粤多地最低气温跌至个位数，高速公路防冰进入关键期。2026年广东省高速公路抗低温冰冻实战应急演练15日在仁新高速上演。",
+        "tags": [],
+        "score": 93.28,
+        "category": "society",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：应急。",
+        "highlights_zh": [
+          "核心主题：未 “冰” 绸缪 广东仁新高速开展抗低温冰冻实战演练",
+          "信息来源：中新网社会（2026/12/15）",
+          "入选说明：命中栏目关键词：应急。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-19142ccbd793",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-15/10749290.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-15T12:57:28.000Z",
+        "title_en": "空间价值与功能活力并重 北京西城推动城市有机更新",
+        "title_zh": "空间价值与功能活力并重 北京西城推动城市有机更新",
+        "title_display": "空间价值与功能活力并重 北京西城推动城市有机更新",
+        "summary_zh": "中新网北京12月15日电 (记者 徐婧)西单连廊全线贯通，护城河、莲花河滨水夜景示范带精彩亮相……2026年，北京西城一批城市更新代表性示范项目落地见效。",
+        "summary_display": "中新网北京12月15日电 (记者 徐婧)西单连廊全线贯通，护城河、莲花河滨水夜景示范带精彩亮相……2026年，北京西城一批城市更新代表性示范项目落地见效。",
+        "tags": [],
+        "score": 93,
+        "category": "society",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：城市。",
+        "highlights_zh": [
+          "核心主题：空间价值与功能活力并重 北京西城推动城市有机更新",
+          "信息来源：中新网社会（2026/12/15）",
+          "入选说明：命中栏目关键词：城市。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-ed4f2364e01d",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-15T23:15:52.000Z",
+      "title_en": "把 AI 塞进原有的研发流程，就能提效吗？",
+      "title_zh": "把 AI 塞进原有的研发流程，就能提效吗？",
+      "title_display": "把 AI 塞进原有的研发流程，就能提效吗？",
+      "summary_zh": "摘要信息较少，建议阅读原文：把 AI 塞进原有的研发流程，就能提效吗？",
+      "summary_display": "摘要信息较少，建议阅读原文：把 AI 塞进原有的研发流程，就能提效吗？",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：把 AI 塞进原有的研发流程，就能提效吗？",
+        "关键内容：摘要信息较少，建议阅读原文：把 AI 塞进原有的研发流程，就能提效吗？",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-f6639d4cfd3d",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-15T20:30:22.000Z",
+      "title_en": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+      "title_zh": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+      "title_display": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+      "summary_zh": "摘要信息较少，建议阅读原文：AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+      "summary_display": "摘要信息较少，建议阅读原文：AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+        "关键内容：摘要信息较少，建议阅读原文：AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-9a732b6ef2d5",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-15T20:24:50.000Z",
+      "title_en": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+      "title_zh": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+      "title_display": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+      "summary_zh": "摘要信息较少，建议阅读原文：OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+      "summary_display": "摘要信息较少，建议阅读原文：OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+        "关键内容：摘要信息较少，建议阅读原文：OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-091f3ad4dd46",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-15T19:54:54.000Z",
+      "title_en": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+      "title_zh": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+      "title_display": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+      "summary_zh": "摘要信息较少，建议阅读原文：Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+      "summary_display": "摘要信息较少，建议阅读原文：Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+        "关键内容：摘要信息较少，建议阅读原文：Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-446acd8671fa",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-15T19:30:00.000Z",
+      "title_en": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+      "title_zh": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+      "title_display": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+      "summary_zh": "摘要信息较少，建议阅读原文：从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+      "summary_display": "摘要信息较少，建议阅读原文：从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+        "关键内容：摘要信息较少，建议阅读原文：从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 12,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 2,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
