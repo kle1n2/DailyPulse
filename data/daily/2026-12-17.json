@@ -1,0 +1,1094 @@
+{
+  "version": "1.0",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T04:19:11.070Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-f6ebb9c8ce80",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-17T12:00:00.000Z",
+        "title_en": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+        "title_zh": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+        "title_display": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+        "summary_zh": "摘要信息较少，建议阅读原文：训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+        "summary_display": "摘要信息较少，建议阅读原文：训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+        "tags": [],
+        "score": 136,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：开源。",
+        "highlights_zh": [
+          "核心主题：训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+          "信息来源：InfoQ 中文（2026/12/17）",
+          "入选说明：命中栏目关键词：开源。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-173a94bae3ae",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-17T10:36:04.000Z",
+        "title_en": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+        "title_zh": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+        "title_display": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+        "summary_zh": "摘要信息较少，建议阅读原文：24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+        "summary_display": "摘要信息较少，建议阅读原文：24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+        "tags": [],
+        "score": 131,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：软件。",
+        "highlights_zh": [
+          "核心主题：24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+          "信息来源：InfoQ 中文（2026/12/17）",
+          "入选说明：命中栏目关键词：软件。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-671abd4304e4",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-17T10:00:00.000Z",
+        "title_en": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
+        "title_zh": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
+        "title_display": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
+        "tags": [],
+        "score": 119,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：系统。",
+        "highlights_zh": [
+          "核心主题：TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/17）",
+          "入选说明：命中栏目关键词：系统。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-83c66afbc151",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-16T14:17:37.000Z",
+        "title_en": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+        "title_zh": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+        "title_display": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+        "summary_zh": "摘要信息较少，建议阅读原文：从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+        "summary_display": "摘要信息较少，建议阅读原文：从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+        "tags": [],
+        "score": 117.58,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：软件、系统。",
+        "highlights_zh": [
+          "核心主题：从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+          "信息来源：InfoQ 中文（2026/12/16）",
+          "入选说明：命中栏目关键词：软件、系统。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-7ed52fd61107",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1702057",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-17T00:00:36.000Z",
+        "title_en": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
+        "title_zh": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
+        "title_display": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
+        "summary_zh": "· 新国标充电宝卖到四五百元、民航局回应将预留过渡期 · 蔡浩宇创业后的首款 AI 游戏《群星低语》将停服，玩家可申请全额退款 · 百度回应文心智能体平台停运：相关能力已并入「百度一镜」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "· 新国标充电宝卖到四五百元、民航局回应将预留过渡期 · 蔡浩宇创业后的首款 AI 游戏《群星低语》将停服，玩家可申请全额退款 · 百度回应文心智能体平台停运：相关能力已并入「百度一镜」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "早报",
+          "Apple Vision Pro",
+          "OpenAI",
+          "Seedance",
+          "Vision Pro"
+        ],
+        "score": 116.41,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：平台。",
+        "highlights_zh": [
+          "核心主题：早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
+          "信息来源：爱范儿（2026/12/17）",
+          "入选说明：命中栏目关键词：平台。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-dbe5c968b6f9",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-17/10750115.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-17T01:29:40.000Z",
+        "title_en": "A股开盘：超3300只个股飘红，三大指数集体高开",
+        "title_zh": "A股开盘：超3300只个股飘红，三大指数集体高开",
+        "title_display": "A股开盘：超3300只个股飘红，三大指数集体高开",
+        "summary_zh": "A股开盘：超3300只个股飘红，三大指数集体高开；通信设备、海运、半导体、电脑硬件上涨；餐饮旅游、贵金属、酒类、教育下跌",
+        "summary_display": "A股开盘：超3300只个股飘红，三大指数集体高开；通信设备、海运、半导体、电脑硬件上涨；餐饮旅游、贵金属、酒类、教育下跌",
+        "tags": [],
+        "score": 102.31,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股。",
+        "highlights_zh": [
+          "核心主题：A股开盘：超3300只个股飘红，三大指数集体高开",
+          "信息来源：中新网财经（2026/12/17）",
+          "入选说明：命中栏目关键词：股、A股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-b1dc64fecd45",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-17/10750146.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-17T02:25:01.000Z",
+        "title_en": "中国人寿获“金标杆·新金融竞争力”“21世纪金融竞争力优秀案例”等多项荣誉",
+        "title_zh": "中国人寿获“金标杆·新金融竞争力”“21世纪金融竞争力优秀案例”等多项荣誉",
+        "title_display": "中国人寿获“金标杆·新金融竞争力”“21世纪金融竞争力优秀案例”等多项荣誉",
+        "summary_zh": "近日，中国人寿保险股份有限公司(以下简称“中国人寿”，股票代码：601628.SH，2628.HK)斩获多项荣誉。在南方周末新金融大会发布的“金标杆·新金融竞争力测评”中，该公司位列“新金融力量寿险TOP5”，寿险数智理赔新范式荣获“年度新金融创新案例”；在《21世纪经济报道》发",
+        "summary_display": "近日，中国人寿保险股份有限公司(以下简称“中国人寿”，股票代码：601628.SH，2628.HK)斩获多项荣誉。在南方周末新金融大会发布的“金标杆·新金融竞争力测评”中，该公司位列“新金融力量寿险TOP5”，寿险数智理赔新范式荣获“年度新金融创新案例”；在《21世纪经济报道》发",
+        "tags": [],
+        "score": 94.86,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股。",
+        "highlights_zh": [
+          "核心主题：中国人寿获“金标杆·新金融竞争力”“21世纪金融竞争力优秀案例”等多项荣誉",
+          "信息来源：中新网财经（2026/12/17）",
+          "入选说明：命中栏目关键词：股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-0a34169e11a6",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-17/10750144.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-17T02:24:55.000Z",
+        "title_en": "护航企业出海 联通内外市场：交通银行锻造跨境金融新优势",
+        "title_zh": "护航企业出海 联通内外市场：交通银行锻造跨境金融新优势",
+        "title_display": "护航企业出海 联通内外市场：交通银行锻造跨境金融新优势",
+        "summary_zh": "刚刚闭幕的中央经济工作会议明确提出，推进百年变局下高水平对外开放，深入实施贸易投资一体化战略，健全海外综合服务体系，稳步推进人民币国际化，高质量共建“一带一路”，为下一阶段对外开放工作划定了清晰方向。随着中国企业从“商品出口”向“全球产业链布局”升级，跨境经营早已不止于一笔订单的",
+        "summary_display": "刚刚闭幕的中央经济工作会议明确提出，推进百年变局下高水平对外开放，深入实施贸易投资一体化战略，健全海外综合服务体系，稳步推进人民币国际化，高质量共建“一带一路”，为下一阶段对外开放工作划定了清晰方向。随着中国企业从“商品出口”向“全球产业链布局”升级，跨境经营早已不止于一笔订单的",
+        "tags": [],
+        "score": 94.86,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：护航企业出海 联通内外市场：交通银行锻造跨境金融新优势",
+          "信息来源：中新网财经（2026/12/17）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-41a2fd8cd12e",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-17/10750135.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-17T02:12:04.000Z",
+        "title_en": "12月17日央行开展2625亿元隔夜逆回购操作",
+        "title_zh": "12月17日央行开展2625亿元隔夜逆回购操作",
+        "title_display": "12月17日央行开展2625亿元隔夜逆回购操作",
+        "summary_zh": "中新网12月17日电 据中国人民银行网站消息，2026年12月17日中国人民银行以固定利率、数量招标方式开展了2625亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+        "summary_display": "中新网12月17日电 据中国人民银行网站消息，2026年12月17日中国人民银行以固定利率、数量招标方式开展了2625亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+        "tags": [],
+        "score": 94.73,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：12月17日央行开展2625亿元隔夜逆回购操作",
+          "信息来源：中新网财经（2026/12/17）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-e284cdcec08e",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-17/10750106.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-17T01:30:50.000Z",
+        "title_en": "12月17日人民币对美元中间价报6.7087 下调26个基点",
+        "title_zh": "12月17日人民币对美元中间价报6.7087 下调26个基点",
+        "title_display": "12月17日人民币对美元中间价报6.7087 下调26个基点",
+        "summary_zh": "中新网12月17日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月17日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7087元，下调26个基点。",
+        "summary_display": "中新网12月17日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月17日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7087元，下调26个基点。",
+        "tags": [],
+        "score": 94.32,
+        "category": "finance",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：12月17日人民币对美元中间价报6.7087 下调26个基点",
+          "信息来源：中新网财经（2026/12/17）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-aa85000047b1",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-16/10750007.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-16T13:14:29.000Z",
+        "title_en": "高市早苗G20峰会争议不断：6个鞠躬被批作秀，仪态失当遭日本网友吐槽",
+        "title_zh": "高市早苗G20峰会争议不断：6个鞠躬被批作秀，仪态失当遭日本网友吐槽",
+        "title_display": "高市早苗G20峰会争议不断：6个鞠躬被批作秀，仪态失当遭日本网友吐槽",
+        "summary_zh": "当地时间15日，二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密闭幕，但日本首相高市早苗在会议期间的一些举动，却在日本舆论场引发对其“低存在感”和外交能力的担忧。",
+        "summary_display": "当地时间15日，二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密闭幕，但日本首相高市早苗在会议期间的一些举动，却在日本舆论场引发对其“低存在感”和外交能力的担忧。",
+        "tags": [],
+        "score": 102.95,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、日本、外交。",
+        "highlights_zh": [
+          "核心主题：高市早苗G20峰会争议不断：6个鞠躬被批作秀，仪态失当遭日本网友吐槽",
+          "信息来源：中新网国际（2026/12/16）",
+          "入选说明：命中栏目关键词：美国、日本、外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-7db5298eb4bf",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-17/10750159.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-17T03:18:50.000Z",
+        "title_en": "日本学者：日政府企图修订“无核三原则”错误且危险",
+        "title_zh": "日本学者：日政府企图修订“无核三原则”错误且危险",
+        "title_display": "日本学者：日政府企图修订“无核三原则”错误且危险",
+        "summary_zh": "摘要信息较少，建议阅读原文：日本学者：日政府企图修订“无核三原则”错误且危险",
+        "summary_display": "摘要信息较少，建议阅读原文：日本学者：日政府企图修订“无核三原则”错误且危险",
+        "tags": [],
+        "score": 95.4,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：日本学者：日政府企图修订“无核三原则”错误且危险",
+          "信息来源：中新网国际（2026/12/17）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-e0092d1952ee",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-17/10750196.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-17T03:11:09.000Z",
+        "title_en": "日本大阪发生多车相撞事故 致11人受伤",
+        "title_zh": "日本大阪发生多车相撞事故 致11人受伤",
+        "title_display": "日本大阪发生多车相撞事故 致11人受伤",
+        "summary_zh": "中新网12月17日电 据日本广播协会(NHK)报道，当地时间17日凌晨，日本大阪市浪速区发生一起涉及7辆汽车的交通事故，造成11人受伤。",
+        "summary_display": "中新网12月17日电 据日本广播协会(NHK)报道，当地时间17日凌晨，日本大阪市浪速区发生一起涉及7辆汽车的交通事故，造成11人受伤。",
+        "tags": [],
+        "score": 95.32,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：日本大阪发生多车相撞事故 致11人受伤",
+          "信息来源：中新网国际（2026/12/17）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-dabaaca7b11a",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-17/10750165.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-17T02:55:38.000Z",
+        "title_en": "日本执政联盟就“无核三原则”磋商仍存分歧",
+        "title_zh": "日本执政联盟就“无核三原则”磋商仍存分歧",
+        "title_display": "日本执政联盟就“无核三原则”磋商仍存分歧",
+        "summary_zh": "摘要信息较少，建议阅读原文：日本执政联盟就“无核三原则”磋商仍存分歧",
+        "summary_display": "摘要信息较少，建议阅读原文：日本执政联盟就“无核三原则”磋商仍存分歧",
+        "tags": [],
+        "score": 95.16,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：日本执政联盟就“无核三原则”磋商仍存分歧",
+          "信息来源：中新网国际（2026/12/17）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-8a80beb220fe",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-17/10750158.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-17T02:52:34.000Z",
+        "title_en": "日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕",
+        "title_zh": "日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕",
+        "title_display": "日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕",
+        "summary_zh": "摘要信息较少，建议阅读原文：日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕",
+        "summary_display": "摘要信息较少，建议阅读原文：日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕",
+        "tags": [],
+        "score": 95.13,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕",
+          "信息来源：中新网国际（2026/12/17）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-0e06376679ee",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-16T14:00:00.000Z",
+        "title_en": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+        "title_zh": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+        "title_display": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+        "summary_zh": "摘要信息较少，建议阅读原文：System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+        "summary_display": "摘要信息较少，建议阅读原文：System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+        "tags": [],
+        "score": 95.41,
+        "category": "ai",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI、模型、训练。",
+        "highlights_zh": [
+          "核心主题：System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+          "信息来源：InfoQ 中文（2026/12/16）",
+          "入选说明：命中栏目关键词：AI、模型、训练。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-5d07eec09cfe",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-17T10:26:06.000Z",
+        "title_en": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+        "title_zh": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+        "title_display": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+        "summary_zh": "摘要信息较少，建议阅读原文：OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+        "summary_display": "摘要信息较少，建议阅读原文：OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+          "信息来源：InfoQ 中文（2026/12/17）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-eace238a38f2",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-17T10:10:02.000Z",
+        "title_en": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+        "title_zh": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+        "title_display": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+        "summary_zh": "摘要信息较少，建议阅读原文：4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+        "summary_display": "摘要信息较少，建议阅读原文：4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：智能体。",
+        "highlights_zh": [
+          "核心主题：4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+          "信息来源：InfoQ 中文（2026/12/17）",
+          "入选说明：命中栏目关键词：智能体。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-7920d86129f0",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-17T10:00:00.000Z",
+        "title_en": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
+        "title_zh": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
+        "title_display": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
+        "summary_display": "摘要信息较少，建议阅读原文：AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
+          "信息来源：InfoQ 中文（2026/12/17）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-42f0140e49d7",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-17T11:56:28.000Z",
+        "title_en": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+        "title_zh": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+        "title_display": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+        "summary_zh": "摘要信息较少，建议阅读原文：腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+        "summary_display": "摘要信息较少，建议阅读原文：腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+        "tags": [],
+        "score": 80,
+        "category": "ai",
+        "confidence_score": 89,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+          "信息来源：InfoQ 中文（2026/12/17）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-b0c585a3e3db",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-17/10750172.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-17T03:00:59.000Z",
+        "title_en": "外籍研修学员探访浙江企业 科技创新赋能民生改善",
+        "title_zh": "外籍研修学员探访浙江企业 科技创新赋能民生改善",
+        "title_display": "外籍研修学员探访浙江企业 科技创新赋能民生改善",
+        "summary_zh": "中新网杭州12月17日电(鲍梦妮)12月15至16日，由中国外交部主办的第三期经济、社会及文化权利人才研修班走进浙江金华、杭州，通过考察多家企业，了解中国发展的创新活力。",
+        "summary_display": "中新网杭州12月17日电(鲍梦妮)12月15至16日，由中国外交部主办的第三期经济、社会及文化权利人才研修班走进浙江金华、杭州，通过考察多家企业，了解中国发展的创新活力。",
+        "tags": [],
+        "score": 103.22,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：社会、民生。",
+        "highlights_zh": [
+          "核心主题：外籍研修学员探访浙江企业 科技创新赋能民生改善",
+          "信息来源：中新网社会（2026/12/17）",
+          "入选说明：命中栏目关键词：社会、民生。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-3b67aa718708",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-17/10750130.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-17T01:57:41.000Z",
+        "title_en": "中央气象台发布低温蓝色预警 今起将迎新一轮雨雪冰冻天气",
+        "title_zh": "中央气象台发布低温蓝色预警 今起将迎新一轮雨雪冰冻天气",
+        "title_display": "中央气象台发布低温蓝色预警 今起将迎新一轮雨雪冰冻天气",
+        "summary_zh": "中央气象台今早(17日)继续发布低温蓝色预警：受连续雨雪和冷空气的共同影响，预计今天8时到20日8时，贵州中北部、重庆南部和东部、云南北部、广西北部、江西西北部、安徽西南部、河南南部、青海中东部、宁夏、陕西、内蒙古中西部、山西西北部等地的日平均气温较历史同期偏低5℃以上。",
+        "summary_display": "中央气象台今早(17日)继续发布低温蓝色预警：受连续雨雪和冷空气的共同影响，预计今天8时到20日8时，贵州中北部、重庆南部和东部、云南北部、广西北部、江西西北部、安徽西南部、河南南部、青海中东部、宁夏、陕西、内蒙古中西部、山西西北部等地的日平均气温较历史同期偏低5℃以上。",
+        "tags": [],
+        "score": 94.59,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气。",
+        "highlights_zh": [
+          "核心主题：中央气象台发布低温蓝色预警 今起将迎新一轮雨雪冰冻天气",
+          "信息来源：中新网社会（2026/12/17）",
+          "入选说明：命中栏目关键词：天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-e9f5dc4bd0cb",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-17/10750100.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-17T01:11:55.000Z",
+        "title_en": "低温预警继续生效 17日夜间起黄河以南雨雪再度增强",
+        "title_zh": "低温预警继续生效 17日夜间起黄河以南雨雪再度增强",
+        "title_display": "低温预警继续生效 17日夜间起黄河以南雨雪再度增强",
+        "summary_zh": "中新网12月17日电 据中央气象台网站消息，昨日(16日)，南方雨雪中心转移至江南中南部、华南一带，江西中南部、湖南南部、福建西部、广东北部、广西中部、海南岛东部等地出现大雨或暴雨，局地大暴雨；湖北、安徽等长江沿线地区降雪强度较前两日明显减弱，但气温仍然持续低迷，湖北武汉、江苏南",
+        "summary_display": "中新网12月17日电 据中央气象台网站消息，昨日(16日)，南方雨雪中心转移至江南中南部、华南一带，江西中南部、湖南南部、福建西部、广东北部、广西中部、海南岛东部等地出现大雨或暴雨，局地大暴雨；湖北、安徽等长江沿线地区降雪强度较前两日明显减弱，但气温仍然持续低迷，湖北武汉、江苏南",
+        "tags": [],
+        "score": 94.13,
+        "category": "society",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：暴雨。",
+        "highlights_zh": [
+          "核心主题：低温预警继续生效 17日夜间起黄河以南雨雪再度增强",
+          "信息来源：中新网社会（2026/12/17）",
+          "入选说明：命中栏目关键词：暴雨。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-9e6b5711d962",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-17/10750094.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-17T00:19:48.000Z",
+        "title_en": "中央气象台：17至19日黄河以南将有新一轮雨雪冰冻天气",
+        "title_zh": "中央气象台：17至19日黄河以南将有新一轮雨雪冰冻天气",
+        "title_display": "中央气象台：17至19日黄河以南将有新一轮雨雪冰冻天气",
+        "summary_zh": "中新网12月17日电 据中央气象台网站消息，昨日，江苏、安徽、湖北、湖南等地出现中到大雪或雨夹雪，广东、广西、海南等地出现较强降雨。预计17日至19日，黄河以南地区将出现大范围雨雪冰冻天气，安徽、湖北、湖南等局地有大暴雪或特大暴雪，湖北、湖南、贵州等地有冻雨或冰粒，江南、华南局地",
+        "summary_display": "中新网12月17日电 据中央气象台网站消息，昨日，江苏、安徽、湖北、湖南等地出现中到大雪或雨夹雪，广东、广西、海南等地出现较强降雨。预计17日至19日，黄河以南地区将出现大范围雨雪冰冻天气，安徽、湖北、湖南等局地有大暴雪或特大暴雪，湖北、湖南、贵州等地有冻雨或冰粒，江南、华南局地",
+        "tags": [],
+        "score": 93.61,
+        "category": "society",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气。",
+        "highlights_zh": [
+          "核心主题：中央气象台：17至19日黄河以南将有新一轮雨雪冰冻天气",
+          "信息来源：中新网社会（2026/12/17）",
+          "入选说明：命中栏目关键词：天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-99196aa1589a",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-17/10750176.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-17T03:02:27.000Z",
+        "title_en": "文艺赋能防灾科普 广西“刘三姐+防震减灾”走进千家万户",
+        "title_zh": "文艺赋能防灾科普 广西“刘三姐+防震减灾”走进千家万户",
+        "title_display": "文艺赋能防灾科普 广西“刘三姐+防震减灾”走进千家万户",
+        "summary_zh": "中新网南宁12月17日电(罗夏 罗伟丹)广西“刘三姐+防震减灾”科普志愿服务活动15日走进南宁市第三中学初中部青秀校区。这是广西壮族自治区地震局2026年十项为民办实事重点工作之一，本场活动也标志着全年科普巡演圆满走完第30站。",
+        "summary_display": "中新网南宁12月17日电(罗夏 罗伟丹)广西“刘三姐+防震减灾”科普志愿服务活动15日走进南宁市第三中学初中部青秀校区。这是广西壮族自治区地震局2026年十项为民办实事重点工作之一，本场活动也标志着全年科普巡演圆满走完第30站。",
+        "tags": [],
+        "score": 87.23,
+        "category": "society",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：文艺赋能防灾科普 广西“刘三姐+防震减灾”走进千家万户",
+          "信息来源：中新网社会（2026/12/17）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-f6ebb9c8ce80",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-17T12:00:00.000Z",
+      "title_en": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+      "title_zh": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+      "title_display": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+      "summary_zh": "摘要信息较少，建议阅读原文：训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+      "summary_display": "摘要信息较少，建议阅读原文：训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+        "关键内容：摘要信息较少，建议阅读原文：训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-42f0140e49d7",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-17T11:56:28.000Z",
+      "title_en": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+      "title_zh": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+      "title_display": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+      "summary_zh": "摘要信息较少，建议阅读原文：腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+      "summary_display": "摘要信息较少，建议阅读原文：腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+        "关键内容：摘要信息较少，建议阅读原文：腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-70f95dc3133e",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-17T11:00:00.000Z",
+      "title_en": "亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API",
+      "title_zh": "亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API",
+      "title_display": "亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API",
+      "summary_zh": "摘要信息较少，建议阅读原文：亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API",
+      "summary_display": "摘要信息较少，建议阅读原文：亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API",
+        "关键内容：摘要信息较少，建议阅读原文：亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-173a94bae3ae",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-17T10:36:04.000Z",
+      "title_en": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+      "title_zh": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+      "title_display": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+      "summary_zh": "摘要信息较少，建议阅读原文：24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+      "summary_display": "摘要信息较少，建议阅读原文：24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+        "关键内容：摘要信息较少，建议阅读原文：24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-5d07eec09cfe",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-17T10:26:06.000Z",
+      "title_en": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+      "title_zh": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+      "title_display": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+      "summary_zh": "摘要信息较少，建议阅读原文：OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+      "summary_display": "摘要信息较少，建议阅读原文：OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+        "关键内容：摘要信息较少，建议阅读原文：OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 17,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 4,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 3,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
