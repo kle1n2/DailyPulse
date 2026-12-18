@@ -1,0 +1,1099 @@
+{
+  "version": "1.0",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T03:39:09.926Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-9cd45dbc6211",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/517805.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2026-12-17T10:54:26.000Z",
+        "title_en": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+        "title_zh": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+        "title_display": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+        "summary_zh": "摘要信息较少，建议阅读原文：DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+        "summary_display": "摘要信息较少，建议阅读原文：DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+        "tags": [
+          "资讯",
+          "无问芯穹"
+        ],
+        "score": 137.95,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：芯片、开源、代码。",
+        "highlights_zh": [
+          "核心主题：DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+          "信息来源：量子位（2026/12/17）",
+          "入选说明：命中栏目关键词：芯片、开源、代码。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-f6ebb9c8ce80",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-17T12:00:00.000Z",
+        "title_en": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+        "title_zh": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+        "title_display": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+        "summary_zh": "摘要信息较少，建议阅读原文：训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+        "summary_display": "摘要信息较少，建议阅读原文：训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+        "tags": [],
+        "score": 126.61,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：开源。",
+        "highlights_zh": [
+          "核心主题：训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+          "信息来源：InfoQ 中文（2026/12/17）",
+          "入选说明：命中栏目关键词：开源。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-173a94bae3ae",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-17T10:36:04.000Z",
+        "title_en": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+        "title_zh": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+        "title_display": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+        "summary_zh": "摘要信息较少，建议阅读原文：24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+        "summary_display": "摘要信息较少，建议阅读原文：24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+        "tags": [],
+        "score": 120.77,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：软件。",
+        "highlights_zh": [
+          "核心主题：24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+          "信息来源：InfoQ 中文（2026/12/17）",
+          "入选说明：命中栏目关键词：软件。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-277840d729f9",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1702325",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-18T00:30:11.000Z",
+        "title_en": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+        "title_zh": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+        "title_display": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+        "summary_zh": "· 《GTA VI》成为美国历史上首发规模最大的游戏 · 保时捷 CEO：911 永远不会推出纯电版 · 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "· 《GTA VI》成为美国历史上首发规模最大的游戏 · 保时捷 CEO：911 永远不会推出纯电版 · 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "早报",
+          "HappyWan",
+          "保时捷 911"
+        ],
+        "score": 117.11,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+          "信息来源：爱范儿（2026/12/18）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-a1337f453627",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-17T23:39:47.000Z",
+        "title_en": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+        "title_zh": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+        "title_display": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+        "summary_zh": "摘要信息较少，建议阅读原文：谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+        "summary_display": "摘要信息较少，建议阅读原文：谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+        "tags": [],
+        "score": 116.61,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+          "信息来源：InfoQ 中文（2026/12/17）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-d25ee9adae18",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-18/10750800.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-18T01:48:43.000Z",
+        "title_en": "A股开盘：超4600只个股飘红，三大指数集体高开",
+        "title_zh": "A股开盘：超4600只个股飘红，三大指数集体高开",
+        "title_display": "A股开盘：超4600只个股飘红，三大指数集体高开",
+        "summary_zh": "A股开盘：超4600只个股飘红，三大指数集体高开；通信设备、半导体、电子元器件上涨；餐饮旅游、煤炭、银行等下跌",
+        "summary_display": "A股开盘：超4600只个股飘红，三大指数集体高开；通信设备、半导体、电子元器件上涨；餐饮旅游、煤炭、银行等下跌",
+        "tags": [],
+        "score": 110.9,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股、银行。",
+        "highlights_zh": [
+          "核心主题：A股开盘：超4600只个股飘红，三大指数集体高开",
+          "信息来源：中新网财经（2026/12/18）",
+          "入选说明：命中栏目关键词：股、A股、银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-45672e4ca25b",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-18/10750789.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-18T01:45:19.000Z",
+        "title_en": "12月18日央行开展2465亿元隔夜逆回购操作",
+        "title_zh": "12月18日央行开展2465亿元隔夜逆回购操作",
+        "title_display": "12月18日央行开展2465亿元隔夜逆回购操作",
+        "summary_zh": "中新网12月18日电 据中国人民银行网站消息，2026年12月18日中国人民银行以固定利率、数量招标方式开展了2465亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+        "summary_display": "中新网12月18日电 据中国人民银行网站消息，2026年12月18日中国人民银行以固定利率、数量招标方式开展了2465亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+        "tags": [],
+        "score": 94.86,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：12月18日央行开展2465亿元隔夜逆回购操作",
+          "信息来源：中新网财经（2026/12/18）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-da8bc243d780",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-18/10750787.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-18T01:45:11.000Z",
+        "title_en": "12月18日人民币对美元中间价报6.7060 上调27个基点",
+        "title_zh": "12月18日人民币对美元中间价报6.7060 上调27个基点",
+        "title_display": "12月18日人民币对美元中间价报6.7060 上调27个基点",
+        "summary_zh": "中新网12月18日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月18日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7060元，上调27个基点。",
+        "summary_display": "中新网12月18日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月18日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7060元，上调27个基点。",
+        "tags": [],
+        "score": 94.86,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：12月18日人民币对美元中间价报6.7060 上调27个基点",
+          "信息来源：中新网财经（2026/12/18）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-181cceea314c",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-18/10750870.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-18T03:25:47.000Z",
+        "title_en": "位列OTC第一规模梯度 国药太极持续完善中成药产品矩阵",
+        "title_zh": "位列OTC第一规模梯度 国药太极持续完善中成药产品矩阵",
+        "title_display": "位列OTC第一规模梯度 国药太极持续完善中成药产品矩阵",
+        "summary_zh": "近日，中国非处方药物协会发布《非处方药企业及产品品牌2026年度调研报告》，报告基于企业自愿申报的2025年度经营数据汇总分析，客观反映国内OTC行业企业与产品发展现状。国药太极位列报告企业第一规模梯度，综合竞争实力得到行业客观印证。",
+        "summary_display": "近日，中国非处方药物协会发布《非处方药企业及产品品牌2026年度调研报告》，报告基于企业自愿申报的2025年度经营数据汇总分析，客观反映国内OTC行业企业与产品发展现状。国药太极位列报告企业第一规模梯度，综合竞争实力得到行业客观印证。",
+        "tags": [],
+        "score": 87.87,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：位列OTC第一规模梯度 国药太极持续完善中成药产品矩阵",
+          "信息来源：中新网财经（2026/12/18）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-dcba10bcb74d",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-18/10750869.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-18T03:23:58.000Z",
+        "title_en": "国台新生态营销年会观察：在行业调整中重建增长基础",
+        "title_zh": "国台新生态营销年会观察：在行业调整中重建增长基础",
+        "title_display": "国台新生态营销年会观察：在行业调整中重建增长基础",
+        "summary_zh": "12月15日，2027年国台新生态营销年会在郑州召开，行业协会领导，国台全国核心经销商、分销商代表、消费者代表、电商平台客户、直播电商达人、媒体嘉宾等上千人参会。据悉，2026年国台围绕渠道减负、产品聚焦、消费者运营做了大量基础工作；2027年国台将全面转型为创新型企业，推进数字",
+        "summary_display": "12月15日，2027年国台新生态营销年会在郑州召开，行业协会领导，国台全国核心经销商、分销商代表、消费者代表、电商平台客户、直播电商达人、媒体嘉宾等上千人参会。据悉，2026年国台围绕渠道减负、产品聚焦、消费者运营做了大量基础工作；2027年国台将全面转型为创新型企业，推进数字",
+        "tags": [],
+        "score": 87.85,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：国台新生态营销年会观察：在行业调整中重建增长基础",
+          "信息来源：中新网财经（2026/12/18）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-ed4f7803b4bf",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-18/10750763.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-18T01:05:19.000Z",
+        "title_en": "俄外交部：日方须以实际行动重新审视对俄政策",
+        "title_zh": "俄外交部：日方须以实际行动重新审视对俄政策",
+        "title_display": "俄外交部：日方须以实际行动重新审视对俄政策",
+        "summary_zh": "中新社莫斯科12月17日电 俄罗斯外交部发言人扎哈罗娃17日就日本驻俄大使武藤显的相关言论回答媒体提问时表示，只有日方以具体行动证明其重新审视了当前对俄不友好政策，恢复两国全面政治对话与经济往来的道路才可能开启。",
+        "summary_display": "中新社莫斯科12月17日电 俄罗斯外交部发言人扎哈罗娃17日就日本驻俄大使武藤显的相关言论回答媒体提问时表示，只有日方以具体行动证明其重新审视了当前对俄不友好政策，恢复两国全面政治对话与经济往来的道路才可能开启。",
+        "tags": [],
+        "score": 102.46,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本、外交。",
+        "highlights_zh": [
+          "核心主题：俄外交部：日方须以实际行动重新审视对俄政策",
+          "信息来源：中新网国际（2026/12/18）",
+          "入选说明：命中栏目关键词：日本、外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-913d804e7f5d",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-18/10750871.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-18T03:27:35.000Z",
+        "title_en": "伊朗外长：伊美仍保持信息交换 但尚无实质性谈判",
+        "title_zh": "伊朗外长：伊美仍保持信息交换 但尚无实质性谈判",
+        "title_display": "伊朗外长：伊美仍保持信息交换 但尚无实质性谈判",
+        "summary_zh": "中新社北京12月18日电 德黑兰消息：伊朗外长阿拉格齐17日接受伊朗媒体采访时称，伊朗与美国保持信息交换，但目前不存在任何实质性的谈判进程。",
+        "summary_display": "中新社北京12月18日电 德黑兰消息：伊朗外长阿拉格齐17日接受伊朗媒体采访时称，伊朗与美国保持信息交换，但目前不存在任何实质性的谈判进程。",
+        "tags": [],
+        "score": 95.88,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：伊朗外长：伊美仍保持信息交换 但尚无实质性谈判",
+          "信息来源：中新网国际（2026/12/18）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-d2be8a6f5646",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-18/10750868.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-18T03:15:50.000Z",
+        "title_en": "日本11月核心CPI同比上涨2.6% 为一年来最大涨幅",
+        "title_zh": "日本11月核心CPI同比上涨2.6% 为一年来最大涨幅",
+        "title_display": "日本11月核心CPI同比上涨2.6% 为一年来最大涨幅",
+        "summary_zh": "中新网12月18日电 综合外媒报道，日本政府18日公布的数据显示，日本11月核心消费者价格指数(CPI)同比上涨2.6%，为一年来最大涨幅。",
+        "summary_display": "中新网12月18日电 综合外媒报道，日本政府18日公布的数据显示，日本11月核心消费者价格指数(CPI)同比上涨2.6%，为一年来最大涨幅。",
+        "tags": [],
+        "score": 95.77,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：日本11月核心CPI同比上涨2.6% 为一年来最大涨幅",
+          "信息来源：中新网国际（2026/12/18）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-13867df8fe7d",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-18/10750805.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-18T01:51:03.000Z",
+        "title_en": "安理会致敬即将卸任的联合国秘书长古特雷斯",
+        "title_zh": "安理会致敬即将卸任的联合国秘书长古特雷斯",
+        "title_display": "安理会致敬即将卸任的联合国秘书长古特雷斯",
+        "summary_zh": "中新网12月18日电 综合报道，联合国安理会17日通过一项决议，向即将卸任的联合国秘书长古特雷斯致敬。",
+        "summary_display": "中新网12月18日电 综合报道，联合国安理会17日通过一项决议，向即将卸任的联合国秘书长古特雷斯致敬。",
+        "tags": [],
+        "score": 94.92,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：联合国。",
+        "highlights_zh": [
+          "核心主题：安理会致敬即将卸任的联合国秘书长古特雷斯",
+          "信息来源：中新网国际（2026/12/18）",
+          "入选说明：命中栏目关键词：联合国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-c2e752a93719",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-18/10750740.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-18T01:09:53.000Z",
+        "title_en": "美参众两院推翻特朗普对公开更多爱泼斯坦案文件法案的否决",
+        "title_zh": "美参众两院推翻特朗普对公开更多爱泼斯坦案文件法案的否决",
+        "title_display": "美参众两院推翻特朗普对公开更多爱泼斯坦案文件法案的否决",
+        "summary_zh": "中新社华盛顿12月17日电 (记者 沙晗汀)美国国会参议院和众议院当地时间17日均投票推翻美国总统特朗普对公开更多爱泼斯坦案文件法案的否决，这意味着该法案将成为法律。",
+        "summary_display": "中新社华盛顿12月17日电 (记者 沙晗汀)美国国会参议院和众议院当地时间17日均投票推翻美国总统特朗普对公开更多爱泼斯坦案文件法案的否决，这意味着该法案将成为法律。",
+        "tags": [],
+        "score": 94.51,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：美参众两院推翻特朗普对公开更多爱泼斯坦案文件法案的否决",
+          "信息来源：中新网国际（2026/12/18）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-57a910e1698e",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-17T20:16:22.000Z",
+        "title_en": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+        "title_zh": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+        "title_display": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+        "summary_zh": "摘要信息较少，建议阅读原文：豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+        "summary_display": "摘要信息较少，建议阅读原文：豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+        "tags": [],
+        "score": 91.57,
+        "category": "ai",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI、多模态。",
+        "highlights_zh": [
+          "核心主题：豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+          "信息来源：InfoQ 中文（2026/12/17）",
+          "入选说明：命中栏目关键词：AI、多模态。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-aa6612370b59",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-18T11:00:00.000Z",
+        "title_en": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+        "title_zh": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+        "title_display": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+        "summary_zh": "摘要信息较少，建议阅读原文：Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+        "summary_display": "摘要信息较少，建议阅读原文：Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：模型。",
+        "highlights_zh": [
+          "核心主题：Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+          "信息来源：InfoQ 中文（2026/12/18）",
+          "入选说明：命中栏目关键词：模型。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-fb90db9c51a8",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/517829.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-17T11:50:19.000Z",
+        "title_en": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+        "title_zh": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+        "title_display": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+        "summary_zh": "摘要信息较少，建议阅读原文：推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+        "summary_display": "摘要信息较少，建议阅读原文：推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+        "tags": [
+          "资讯",
+          "具身智能",
+          "擎羽科技"
+        ],
+        "score": 86.51,
+        "category": "ai",
+        "confidence_score": 96,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：模型、推理。",
+        "highlights_zh": [
+          "核心主题：推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+          "信息来源：量子位（2026/12/17）",
+          "入选说明：命中栏目关键词：模型、推理。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-095cc4b74dae",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-17T23:48:09.000Z",
+        "title_en": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+        "title_zh": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+        "title_display": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+        "summary_zh": "摘要信息较少，建议阅读原文：Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+        "summary_display": "摘要信息较少，建议阅读原文：Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+        "tags": [],
+        "score": 85.69,
+        "category": "ai",
+        "confidence_score": 95,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：模型。",
+        "highlights_zh": [
+          "核心主题：Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+          "信息来源：InfoQ 中文（2026/12/17）",
+          "入选说明：命中栏目关键词：模型。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-d5db9ce291ca",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-17T20:23:18.000Z",
+        "title_en": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+        "title_zh": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+        "title_display": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+        "summary_zh": "摘要信息较少，建议阅读原文：从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+        "summary_display": "摘要信息较少，建议阅读原文：从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+        "tags": [],
+        "score": 83.64,
+        "category": "ai",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+          "信息来源：InfoQ 中文（2026/12/17）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-23a566892610",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-18/10750754.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-17T23:36:14.000Z",
+        "title_en": "骑手“不超速就超时”，咋解？",
+        "title_zh": "骑手“不超速就超时”，咋解？",
+        "title_display": "骑手“不超速就超时”，咋解？",
+        "summary_zh": "外卖骑手是不惧风雪为顾客送上一餐热饭的人，他们穿梭街巷、奔走配送，在城市运转中越来越不可或缺。然而，街头路口，人们有时也会看到外卖骑手超速、闯红灯等不遵守交通规则的行为，甚至出现交通事故，给外卖骑手自身和行人的生命财产安全造成威胁。",
+        "summary_display": "外卖骑手是不惧风雪为顾客送上一餐热饭的人，他们穿梭街巷、奔走配送，在城市运转中越来越不可或缺。然而，街头路口，人们有时也会看到外卖骑手超速、闯红灯等不遵守交通规则的行为，甚至出现交通事故，给外卖骑手自身和行人的生命财产安全造成威胁。",
+        "tags": [],
+        "score": 101.57,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、城市。",
+        "highlights_zh": [
+          "核心主题：骑手“不超速就超时”，咋解？",
+          "信息来源：中新网社会（2026/12/17）",
+          "入选说明：命中栏目关键词：交通、城市。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-c310c4791576",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-17/10750705.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-17T13:55:10.000Z",
+        "title_en": "北京朝阳聚力建设“国际潮玩之都” 持续完善文化出海服务体系",
+        "title_zh": "北京朝阳聚力建设“国际潮玩之都” 持续完善文化出海服务体系",
+        "title_display": "北京朝阳聚力建设“国际潮玩之都” 持续完善文化出海服务体系",
+        "summary_zh": "中新网北京12月17日电 (记者 杜燕)北京市朝阳区文化产业持续增长，截至目前，北京市朝阳区规模以上文化企业数量达2090家，居全市首位。2027年，将加快泡泡玛特城市乐园二期、全球IP首发中心建设，聚力建设“国际潮玩之都”；建强文化出海公共服务平台，推动企业从项目单点出海向产业",
+        "summary_display": "中新网北京12月17日电 (记者 杜燕)北京市朝阳区文化产业持续增长，截至目前，北京市朝阳区规模以上文化企业数量达2090家，居全市首位。2027年，将加快泡泡玛特城市乐园二期、全球IP首发中心建设，聚力建设“国际潮玩之都”；建强文化出海公共服务平台，推动企业从项目单点出海向产业",
+        "tags": [],
+        "score": 95.76,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：城市、公共。",
+        "highlights_zh": [
+          "核心主题：北京朝阳聚力建设“国际潮玩之都” 持续完善文化出海服务体系",
+          "信息来源：中新网社会（2026/12/17）",
+          "入选说明：命中栏目关键词：城市、公共。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-3900a37f3845",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-18/10750778.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-18T01:12:25.000Z",
+        "title_en": "中央气象台发布暴雪和冰冻预警 今明两天鄂湘皖有强降雪",
+        "title_zh": "中央气象台发布暴雪和冰冻预警 今明两天鄂湘皖有强降雪",
+        "title_display": "中央气象台发布暴雪和冰冻预警 今明两天鄂湘皖有强降雪",
+        "summary_zh": "中新网12月18日电 据中央气象台网站消息，昨天(17日)，全国大部地区雨雪强度不大，降雪主要出现在甘肃、宁夏、陕西、东北地区东部及长江中下游沿江一带，安徽南部、湖北东部、湖南南部、江西、广东北部等地出现大雨，局地暴雨。",
+        "summary_display": "中新网12月18日电 据中央气象台网站消息，昨天(17日)，全国大部地区雨雪强度不大，降雪主要出现在甘肃、宁夏、陕西、东北地区东部及长江中下游沿江一带，安徽南部、湖北东部、湖南南部、江西、广东北部等地出现大雨，局地暴雨。",
+        "tags": [],
+        "score": 94.53,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：暴雨。",
+        "highlights_zh": [
+          "核心主题：中央气象台发布暴雪和冰冻预警 今明两天鄂湘皖有强降雪",
+          "信息来源：中新网社会（2026/12/18）",
+          "入选说明：命中栏目关键词：暴雨。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-48f39009beca",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-18/10750764.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-18T01:12:15.000Z",
+        "title_en": "18至19日黄河以南将有新一轮雨雪冰冻天气 全国大部地区气温持续偏低",
+        "title_zh": "18至19日黄河以南将有新一轮雨雪冰冻天气 全国大部地区气温持续偏低",
+        "title_display": "18至19日黄河以南将有新一轮雨雪冰冻天气 全国大部地区气温持续偏低",
+        "summary_zh": "中新网12月18日电 据中央气象台网站消息，昨日，西北地区、安徽、江西、湖北等地出现降雪或雨夹雪，安徽、湖北、湖南、江西、广东等地出现大雨。预计18日至19日，黄河以南地区将出现大范围雨雪冰冻天气，贵州、湖南、湖北、江西、安徽、浙江等局地有大暴雪，湖南、贵州等地有冻雨或冰粒，江南",
+        "summary_display": "中新网12月18日电 据中央气象台网站消息，昨日，西北地区、安徽、江西、湖北等地出现降雪或雨夹雪，安徽、湖北、湖南、江西、广东等地出现大雨。预计18日至19日，黄河以南地区将出现大范围雨雪冰冻天气，贵州、湖南、湖北、江西、安徽、浙江等局地有大暴雪，湖南、贵州等地有冻雨或冰粒，江南",
+        "tags": [],
+        "score": 94.53,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气。",
+        "highlights_zh": [
+          "核心主题：18至19日黄河以南将有新一轮雨雪冰冻天气 全国大部地区气温持续偏低",
+          "信息来源：中新网社会（2026/12/18）",
+          "入选说明：命中栏目关键词：天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-b35a683889a6",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-18/10750767.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-18T00:25:03.000Z",
+        "title_en": "基层医疗，如何让基层群众有“医”靠？",
+        "title_zh": "基层医疗，如何让基层群众有“医”靠？",
+        "title_display": "基层医疗，如何让基层群众有“医”靠？",
+        "summary_zh": "近日，国家卫生健康委、国家发展改革委等7个部门联合印发了《基层卫生健康发展“十五五”规划》。",
+        "summary_display": "近日，国家卫生健康委、国家发展改革委等7个部门联合印发了《基层卫生健康发展“十五五”规划》。",
+        "tags": [],
+        "score": 94.06,
+        "category": "society",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：医疗。",
+        "highlights_zh": [
+          "核心主题：基层医疗，如何让基层群众有“医”靠？",
+          "信息来源：中新网社会（2026/12/18）",
+          "入选说明：命中栏目关键词：医疗。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-aa6612370b59",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-18T11:00:00.000Z",
+      "title_en": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+      "title_zh": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+      "title_display": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+      "summary_zh": "摘要信息较少，建议阅读原文：Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+      "summary_display": "摘要信息较少，建议阅读原文：Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+        "关键内容：摘要信息较少，建议阅读原文：Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-3f5b206a25e4",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/5iZKUCNroi0pSY4u0HXa",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-18T10:00:00.000Z",
+      "title_en": "Laravel for Rust 开放公测：引入异步运行时与编译期安全保障",
+      "title_zh": "Laravel for Rust 开放公测：引入异步运行时与编译期安全保障",
+      "title_display": "Laravel for Rust 开放公测：引入异步运行时与编译期安全保障",
+      "summary_zh": "摘要信息较少，建议阅读原文：Laravel for Rust 开放公测：引入异步运行时与编译期安全保障",
+      "summary_display": "摘要信息较少，建议阅读原文：Laravel for Rust 开放公测：引入异步运行时与编译期安全保障",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Laravel for Rust 开放公测：引入异步运行时与编译期安全保障",
+        "关键内容：摘要信息较少，建议阅读原文：Laravel for Rust 开放公测：引入异步运行时与编译期安全保障",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-d9090c210037",
+      "type": "paper",
+      "source_name": "爱范儿",
+      "source_url": "https://www.ifanr.com/1701933",
+      "source_tier": "tech_media",
+      "source_group": "ifanr",
+      "allowed_categories": [],
+      "published_at": "2026-12-18T03:07:10.000Z",
+      "title_en": "2026 年度单词：AI 时代，我们更需要「能动性」",
+      "title_zh": "2026 年度单词：AI 时代，我们更需要「能动性」",
+      "title_display": "2026 年度单词：AI 时代，我们更需要「能动性」",
+      "summary_zh": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_display": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "tags": [
+        "AIGC",
+        "生活"
+      ],
+      "score": 95.68,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：2026 年度单词：AI 时代，我们更需要「能动性」",
+        "关键内容：#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": []
+    },
+    {
+      "id": "paper-822accdca7e0",
+      "type": "paper",
+      "source_name": "爱范儿",
+      "source_url": "https://www.ifanr.com/1702137",
+      "source_tier": "tech_media",
+      "source_group": "ifanr",
+      "allowed_categories": [],
+      "published_at": "2026-12-18T03:00:11.000Z",
+      "title_en": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+      "title_zh": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+      "title_display": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+      "summary_zh": "一个既懂你审美，又懂你需求的 AI 工作台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_display": "一个既懂你审美，又懂你需求的 AI 工作台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "tags": [
+        "AIGC",
+        "AI",
+        "页问",
+        "页问 Tabbit 2.0"
+      ],
+      "score": 95.61,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+        "关键内容：一个既懂你审美，又懂你需求的 AI 工作台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": []
+    },
+    {
+      "id": "paper-277840d729f9",
+      "type": "paper",
+      "source_name": "爱范儿",
+      "source_url": "https://www.ifanr.com/1702325",
+      "source_tier": "tech_media",
+      "source_group": "ifanr",
+      "allowed_categories": [],
+      "published_at": "2026-12-18T00:30:11.000Z",
+      "title_en": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+      "title_zh": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+      "title_display": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+      "summary_zh": "· 《GTA VI》成为美国历史上首发规模最大的游戏 · 保时捷 CEO：911 永远不会推出纯电版 · 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_display": "· 《GTA VI》成为美国历史上首发规模最大的游戏 · 保时捷 CEO：911 永远不会推出纯电版 · 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "tags": [
+        "早报",
+        "HappyWan",
+        "保时捷 911"
+      ],
+      "score": 94.11,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+        "关键内容：· 《GTA VI》成为美国历史上首发规模最大的游戏 · 保时捷 CEO：911 永远不会推出纯电版 · 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": []
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 11,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 4,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 2,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
