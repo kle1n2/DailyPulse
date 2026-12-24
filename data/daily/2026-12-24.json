@@ -1,0 +1,1102 @@
+{
+  "version": "1.0",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T04:35:39.911Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-515b8cece62b",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/Sau6ARSdB3HhOWe5jEzE",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-23T15:42:21.000Z",
+        "title_en": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+        "title_zh": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+        "title_display": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+        "summary_zh": "摘要信息较少，建议阅读原文：大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+        "summary_display": "摘要信息较少，建议阅读原文：大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+        "tags": [],
+        "score": 145.27,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+          "信息来源：InfoQ 中文（2026/12/23）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-723def20d65b",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704029",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-23T08:00:48.000Z",
+        "title_en": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+        "title_zh": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+        "title_display": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+        "summary_zh": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "爱范儿",
+          "AIVA",
+          "AIVA ME7",
+          "火山引擎",
+          "豆包汽车",
+          "赛豆汽车"
+        ],
+        "score": 123.65,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：AIVA ME7：当周更的大模型，遇上急不得的造车",
+          "信息来源：爱范儿（2026/12/23）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-a8e6c86124bd",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1703823",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-23T01:31:55.000Z",
+        "title_en": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
+        "title_zh": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
+        "title_display": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
+        "summary_zh": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "董车会",
+          "AVIA ME7",
+          "豆包",
+          "豆包大模型",
+          "赛豆科技"
+        ],
+        "score": 119.76,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
+          "信息来源：爱范儿（2026/12/23）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-0a2ed2e769fe",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/gVI3R84XyoOflhtsJRkb",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-24T11:00:00.000Z",
+        "title_en": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+        "title_zh": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+        "title_display": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+        "summary_zh": "摘要信息较少，建议阅读原文：等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+        "summary_display": "摘要信息较少，建议阅读原文：等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+        "tags": [],
+        "score": 119,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+          "信息来源：InfoQ 中文（2026/12/24）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-487459c5846a",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/Vl5qzju3IdoC4xpRuKpG",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-24T08:00:00.000Z",
+        "title_en": "「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华",
+        "title_zh": "「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华",
+        "title_display": "「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华",
+        "summary_zh": "摘要信息较少，建议阅读原文：「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华",
+        "summary_display": "摘要信息较少，建议阅读原文：「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华",
+        "tags": [],
+        "score": 119,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华",
+          "信息来源：InfoQ 中文（2026/12/24）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-1a2e8999e82c",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754017.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-24T03:39:39.000Z",
+        "title_en": "A股午评：超2600只个股飘红，沪指微跌，深指、创业板指收涨",
+        "title_zh": "A股午评：超2600只个股飘红，沪指微跌，深指、创业板指收涨",
+        "title_display": "A股午评：超2600只个股飘红，沪指微跌，深指、创业板指收涨",
+        "summary_zh": "A股午评：超2600只个股飘红，沪指微跌，深指、创业板指收涨；AI、人形机器人概念股爆发，汽车大涨；通信设备冲高回落，煤炭、白酒下跌",
+        "summary_display": "A股午评：超2600只个股飘红，沪指微跌，深指、创业板指收涨；AI、人形机器人概念股爆发，汽车大涨；通信设备冲高回落，煤炭、白酒下跌",
+        "tags": [],
+        "score": 103.44,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股。",
+        "highlights_zh": [
+          "核心主题：A股午评：超2600只个股飘红，沪指微跌，深指、创业板指收涨",
+          "信息来源：中新网财经（2026/12/24）",
+          "入选说明：命中栏目关键词：股、A股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-3dbfb3dae60c",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10753941.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-24T01:47:52.000Z",
+        "title_en": "A股开盘：超3200只个股飘红，沪指微跌，深指、创业板指高开",
+        "title_zh": "A股开盘：超3200只个股飘红，沪指微跌，深指、创业板指高开",
+        "title_display": "A股开盘：超3200只个股飘红，沪指微跌，深指、创业板指高开",
+        "summary_zh": "A股开盘：超3200只个股飘红，沪指微跌，深指、创业板指高开；通信设备、半导体、贵金属上涨；教育、油气下跌",
+        "summary_display": "A股开盘：超3200只个股飘红，沪指微跌，深指、创业板指高开；通信设备、半导体、贵金属上涨；教育、油气下跌",
+        "tags": [],
+        "score": 102.32,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股。",
+        "highlights_zh": [
+          "核心主题：A股开盘：超3200只个股飘红，沪指微跌，深指、创业板指高开",
+          "信息来源：中新网财经（2026/12/24）",
+          "入选说明：命中栏目关键词：股、A股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-cf065cb6abb7",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10753927.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-24T01:37:50.000Z",
+        "title_en": "12月24日央行开展585亿元隔夜逆回购操作",
+        "title_zh": "12月24日央行开展585亿元隔夜逆回购操作",
+        "title_display": "12月24日央行开展585亿元隔夜逆回购操作",
+        "summary_zh": "中新网12月24日电 据中国人民银行网站消息，2026年12月24日中国人民银行以固定利率、数量招标方式开展了585亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+        "summary_display": "中新网12月24日电 据中国人民银行网站消息，2026年12月24日中国人民银行以固定利率、数量招标方式开展了585亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+        "tags": [],
+        "score": 94.22,
+        "category": "finance",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：12月24日央行开展585亿元隔夜逆回购操作",
+          "信息来源：中新网财经（2026/12/24）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-8dadf9063b96",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10753909.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-24T01:36:14.000Z",
+        "title_en": "12月24日人民币对美元中间价报6.7040 上调41个基点",
+        "title_zh": "12月24日人民币对美元中间价报6.7040 上调41个基点",
+        "title_display": "12月24日人民币对美元中间价报6.7040 上调41个基点",
+        "summary_zh": "中新网12月24日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月24日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7040元，上调41个基点。",
+        "summary_display": "中新网12月24日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月24日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7040元，上调41个基点。",
+        "tags": [],
+        "score": 94.21,
+        "category": "finance",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：12月24日人民币对美元中间价报6.7040 上调41个基点",
+          "信息来源：中新网财经（2026/12/24）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-a2c36e068d51",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754026.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-24T03:56:38.000Z",
+        "title_en": "1.6万亿增量市场来了 这6个城市先行落地",
+        "title_zh": "1.6万亿增量市场来了 这6个城市先行落地",
+        "title_display": "1.6万亿增量市场来了 这6个城市先行落地",
+        "summary_zh": "近日，国家发展改革委公布136项标志性重大应用场景项目清单，“数字家庭全产业链培育和开放场景”位列其中。建设项目为期三年，将在深圳、青岛、宁波、合肥、东莞、金华6个城市先行落地。",
+        "summary_display": "近日，国家发展改革委公布136项标志性重大应用场景项目清单，“数字家庭全产业链培育和开放场景”位列其中。建设项目为期三年，将在深圳、青岛、宁波、合肥、东莞、金华6个城市先行落地。",
+        "tags": [],
+        "score": 87.61,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：1.6万亿增量市场来了 这6个城市先行落地",
+          "信息来源：中新网财经（2026/12/24）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-53b101b51957",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-24/10753885.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-24T00:34:36.000Z",
+        "title_en": "1.2亿日元当街被抢走！日本连发街头“大劫案”",
+        "title_zh": "1.2亿日元当街被抢走！日本连发街头“大劫案”",
+        "title_display": "1.2亿日元当街被抢走！日本连发街头“大劫案”",
+        "summary_zh": "1.2亿日元当街被抢走！相隔不到两天，距离不过约500米，日本连发街头“大劫案”｜国际早察",
+        "summary_display": "1.2亿日元当街被抢走！相隔不到两天，距离不过约500米，日本连发街头“大劫案”｜国际早察",
+        "tags": [],
+        "score": 101.59,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、日本。",
+        "highlights_zh": [
+          "核心主题：1.2亿日元当街被抢走！日本连发街头“大劫案”",
+          "信息来源：中新网国际（2026/12/24）",
+          "入选说明：命中栏目关键词：国际、日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-6e922a69e97e",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-24/10753911.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-24T01:53:35.000Z",
+        "title_en": "日本学者：日政府“再军事化”影响向多个领域扩散",
+        "title_zh": "日本学者：日政府“再军事化”影响向多个领域扩散",
+        "title_display": "日本学者：日政府“再军事化”影响向多个领域扩散",
+        "summary_zh": "摘要信息较少，建议阅读原文：日本学者：日政府“再军事化”影响向多个领域扩散",
+        "summary_display": "摘要信息较少，建议阅读原文：日本学者：日政府“再军事化”影响向多个领域扩散",
+        "tags": [],
+        "score": 94.38,
+        "category": "world",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：日本学者：日政府“再军事化”影响向多个领域扩散",
+          "信息来源：中新网国际（2026/12/24）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-34ada4cd729a",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-24/10753902.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-24T01:47:14.000Z",
+        "title_en": "日本反核团体要求政府立即撤回新版“安保三文件”",
+        "title_zh": "日本反核团体要求政府立即撤回新版“安保三文件”",
+        "title_display": "日本反核团体要求政府立即撤回新版“安保三文件”",
+        "summary_zh": "摘要信息较少，建议阅读原文：日本反核团体要求政府立即撤回新版“安保三文件”",
+        "summary_display": "摘要信息较少，建议阅读原文：日本反核团体要求政府立即撤回新版“安保三文件”",
+        "tags": [],
+        "score": 94.32,
+        "category": "world",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：日本反核团体要求政府立即撤回新版“安保三文件”",
+          "信息来源：中新网国际（2026/12/24）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-922bde01d417",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-24/10753908.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-24T01:19:47.000Z",
+        "title_en": "日媒：持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+        "title_zh": "日媒：持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+        "title_display": "日媒：持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+        "summary_zh": "中新网12月24日电 据日本共同社报道，日本东京地方法院当地时间24日对日本自卫队官员村田晃大持刀侵闯中国驻日本大使馆案作出判决，判处村田18个月监禁。",
+        "summary_display": "中新网12月24日电 据日本共同社报道，日本东京地方法院当地时间24日对日本自卫队官员村田晃大持刀侵闯中国驻日本大使馆案作出判决，判处村田18个月监禁。",
+        "tags": [],
+        "score": 94.04,
+        "category": "world",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：日媒：持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+          "信息来源：中新网国际（2026/12/24）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-3de6783ca81b",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-24/10753899.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-24T01:10:36.000Z",
+        "title_en": "持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+        "title_zh": "持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+        "title_display": "持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+        "summary_zh": "新华社快讯：日本东京地方法院24日对日本自卫队官员村田晃大持刀侵闯中国驻日本大使馆案作出判决，判处村田18个月监禁。",
+        "summary_display": "新华社快讯：日本东京地方法院24日对日本自卫队官员村田晃大持刀侵闯中国驻日本大使馆案作出判决，判处村田18个月监禁。",
+        "tags": [],
+        "score": 93.95,
+        "category": "world",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+          "信息来源：中新网国际（2026/12/24）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-c603d3e8cc87",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/518952.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-23T05:21:23.000Z",
+        "title_en": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+        "title_zh": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+        "title_display": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+        "summary_zh": "摘要信息较少，建议阅读原文：AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+        "summary_display": "摘要信息较少，建议阅读原文：AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+        "tags": [
+          "资讯",
+          "AI4S",
+          "无界前沿",
+          "深势科技"
+        ],
+        "score": 90.06,
+        "category": "ai",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：模型、AGI。",
+        "highlights_zh": [
+          "核心主题：AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+          "信息来源：量子位（2026/12/23）",
+          "入选说明：命中栏目关键词：模型、AGI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-ff91301c5c12",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/TD1Ja5hxkUspAEWrRLIX",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-24T12:00:00.000Z",
+        "title_en": "AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+        "title_zh": "AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+        "title_display": "AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+        "summary_display": "摘要信息较少，建议阅读原文：AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+          "信息来源：InfoQ 中文（2026/12/24）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-c6d1a92433e1",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/IZ65ce9PmI7pFefRUebh",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-24T11:00:00.000Z",
+        "title_en": "AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
+        "title_zh": "AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
+        "title_display": "AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
+        "summary_display": "摘要信息较少，建议阅读原文：AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
+          "信息来源：InfoQ 中文（2026/12/24）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-b82c25948f9f",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/DfofolV2FLrIJRLGOqW8",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-24T10:00:00.000Z",
+        "title_en": "AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
+        "title_zh": "AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
+        "title_display": "AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
+        "summary_display": "摘要信息较少，建议阅读原文：AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
+          "信息来源：InfoQ 中文（2026/12/24）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-c33aeb0e5418",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/YAUuIQdtXST0KjXFB0Y7",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-24T09:00:00.000Z",
+        "title_en": "AI人才培养实效，听企业说｜从“不敢用”;到“用得动”：某跨境电商企业研发团队的AI破局之路",
+        "title_zh": "AI人才培养实效，听企业说｜从“不敢用”;到“用得动”：某跨境电商企业研发团队的AI破局之路",
+        "title_display": "AI人才培养实效，听企业说｜从“不敢用”;到“用得动”：某跨境电商企业研发团队的AI破局之路",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI人才培养实效，听企业说｜从“不敢用”;到“用得动”：某跨境电商企业研发团队的AI破局之路",
+        "summary_display": "摘要信息较少，建议阅读原文：AI人才培养实效，听企业说｜从“不敢用”;到“用得动”：某跨境电商企业研发团队的AI破局之路",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AI人才培养实效，听企业说｜从“不敢用”;到“用得动”：某跨境电商企业研发团队的AI破局之路",
+          "信息来源：InfoQ 中文（2026/12/24）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-a4bc300255fa",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-24/10754020.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-24T03:44:08.000Z",
+        "title_en": "安徽对安全生产工作明查暗访并“点名道姓”披露问题",
+        "title_zh": "安徽对安全生产工作明查暗访并“点名道姓”披露问题",
+        "title_display": "安徽对安全生产工作明查暗访并“点名道姓”披露问题",
+        "summary_zh": "中新网合肥12月24日电 (记者 张俊)“安徽对安全生产工作建立督察、督导、明查暗访‘三位一体’督察检查体系，‘点名道姓’披露问题。”安徽省应急管理厅厅长周天伟24日在该省政府新闻办举行的新闻发布会上介绍说。",
+        "summary_display": "中新网合肥12月24日电 (记者 张俊)“安徽对安全生产工作建立督察、督导、明查暗访‘三位一体’督察检查体系，‘点名道姓’披露问题。”安徽省应急管理厅厅长周天伟24日在该省政府新闻办举行的新闻发布会上介绍说。",
+        "tags": [],
+        "score": 95.48,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：应急。",
+        "highlights_zh": [
+          "核心主题：安徽对安全生产工作明查暗访并“点名道姓”披露问题",
+          "信息来源：中新网社会（2026/12/24）",
+          "入选说明：命中栏目关键词：应急。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ab9c3adc2adb",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-24/10754008.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-24T03:12:50.000Z",
+        "title_en": "甘肃会宁安置点持续做好精细化服务（在现场）",
+        "title_zh": "甘肃会宁安置点持续做好精细化服务（在现场）",
+        "title_display": "甘肃会宁安置点持续做好精细化服务（在现场）",
+        "summary_zh": "网络覆盖、医疗服务、物资保障——甘肃会宁安置点持续做好精细化服务(在现场)",
+        "summary_display": "网络覆盖、医疗服务、物资保障——甘肃会宁安置点持续做好精细化服务(在现场)",
+        "tags": [],
+        "score": 95.17,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：医疗。",
+        "highlights_zh": [
+          "核心主题：甘肃会宁安置点持续做好精细化服务（在现场）",
+          "信息来源：中新网社会（2026/12/24）",
+          "入选说明：命中栏目关键词：医疗。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-8bae651d2649",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-24/10753921.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-24T01:30:55.000Z",
+        "title_en": "生活按下倍速键 87.2%受访者深感要更加珍惜眼前人",
+        "title_zh": "生活按下倍速键 87.2%受访者深感要更加珍惜眼前人",
+        "title_display": "生活按下倍速键 87.2%受访者深感要更加珍惜眼前人",
+        "summary_zh": "岁月不居，时节如流。转眼，日历即将翻过2026年。感慨时间飞逝之余，不少人开始重新思考，未来生活应该怎样分配时间。日前，中国青年报社社会调查中心联合问卷网(wenjuan.com)，开展“时间去哪了”专题调查，有1302名受访者参与。87.2%的受访者表示，时间的倍速感让自己更加",
+        "summary_display": "岁月不居，时节如流。转眼，日历即将翻过2026年。感慨时间飞逝之余，不少人开始重新思考，未来生活应该怎样分配时间。日前，中国青年报社社会调查中心联合问卷网(wenjuan.com)，开展“时间去哪了”专题调查，有1302名受访者参与。87.2%的受访者表示，时间的倍速感让自己更加",
+        "tags": [],
+        "score": 94.15,
+        "category": "society",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：社会。",
+        "highlights_zh": [
+          "核心主题：生活按下倍速键 87.2%受访者深感要更加珍惜眼前人",
+          "信息来源：中新网社会（2026/12/24）",
+          "入选说明：命中栏目关键词：社会。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-c8be8780b3ee",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-24/10753884.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-24T00:29:29.000Z",
+        "title_en": "善待求职者也是长期投资",
+        "title_zh": "善待求职者也是长期投资",
+        "title_display": "善待求职者也是长期投资",
+        "summary_zh": "一位求职者感受到被尊重，随手一条短视频、几句感受，就能发酵成热点。人才选择一家企业、扎根一座城市，往往不是被一句口号打动。打动他们的，永远是触手可及的细节暖意。",
+        "summary_display": "一位求职者感受到被尊重，随手一条短视频、几句感受，就能发酵成热点。人才选择一家企业、扎根一座城市，往往不是被一句口号打动。打动他们的，永远是触手可及的细节暖意。",
+        "tags": [],
+        "score": 93.54,
+        "category": "society",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：城市。",
+        "highlights_zh": [
+          "核心主题：善待求职者也是长期投资",
+          "信息来源：中新网社会（2026/12/24）",
+          "入选说明：命中栏目关键词：城市。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-fefbc93fe1db",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-24/10753879.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-24T00:22:07.000Z",
+        "title_en": "山西新绛化工厂有二次爆炸风险 当地已转移千人 救援进行中",
+        "title_zh": "山西新绛化工厂有二次爆炸风险 当地已转移千人 救援进行中",
+        "title_display": "山西新绛化工厂有二次爆炸风险 当地已转移千人 救援进行中",
+        "summary_zh": "12月23日22时10分左右，山西省运城市新绛县德鑫化工有限公司发生爆炸。",
+        "summary_display": "12月23日22时10分左右，山西省运城市新绛县德鑫化工有限公司发生爆炸。",
+        "tags": [],
+        "score": 93.46,
+        "category": "society",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：城市。",
+        "highlights_zh": [
+          "核心主题：山西新绛化工厂有二次爆炸风险 当地已转移千人 救援进行中",
+          "信息来源：中新网社会（2026/12/24）",
+          "入选说明：命中栏目关键词：城市。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-8ff5bceb1cb9",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/video/zQZpduY2xkpAlXVqxCeO",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-24T12:03:50.000Z",
+      "title_en": "re:Invent｜《 2026 · Quick 新发布》",
+      "title_zh": "re:Invent｜《 2026 · Quick 新发布》",
+      "title_display": "re:Invent｜《 2026 · Quick 新发布》",
+      "summary_zh": "摘要信息较少，建议阅读原文：re:Invent｜《 2026 · Quick 新发布》",
+      "summary_display": "摘要信息较少，建议阅读原文：re:Invent｜《 2026 · Quick 新发布》",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：re:Invent｜《 2026 · Quick 新发布》",
+        "关键内容：摘要信息较少，建议阅读原文：re:Invent｜《 2026 · Quick 新发布》",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-ff91301c5c12",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/TD1Ja5hxkUspAEWrRLIX",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-24T12:00:00.000Z",
+      "title_en": "AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+      "title_zh": "AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+      "title_display": "AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+      "summary_zh": "摘要信息较少，建议阅读原文：AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+      "summary_display": "摘要信息较少，建议阅读原文：AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+        "关键内容：摘要信息较少，建议阅读原文：AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-7d654eafddfb",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/2uias3zoHNgK1eXlm9OB",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-24T12:00:00.000Z",
+      "title_en": "乘客是假的，支付是假的，生产环境却是真的：Lyft 支付压测实战",
+      "title_zh": "乘客是假的，支付是假的，生产环境却是真的：Lyft 支付压测实战",
+      "title_display": "乘客是假的，支付是假的，生产环境却是真的：Lyft 支付压测实战",
+      "summary_zh": "摘要信息较少，建议阅读原文：乘客是假的，支付是假的，生产环境却是真的：Lyft 支付压测实战",
+      "summary_display": "摘要信息较少，建议阅读原文：乘客是假的，支付是假的，生产环境却是真的：Lyft 支付压测实战",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：乘客是假的，支付是假的，生产环境却是真的：Lyft 支付压测实战",
+        "关键内容：摘要信息较少，建议阅读原文：乘客是假的，支付是假的，生产环境却是真的：Lyft 支付压测实战",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-73e6c69fbb4b",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/hljjhlVhYxQSfgjU95Gl",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-24T11:28:12.000Z",
+      "title_en": "2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放",
+      "title_zh": "2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放",
+      "title_display": "2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放",
+      "summary_zh": "摘要信息较少，建议阅读原文：2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放",
+      "summary_display": "摘要信息较少，建议阅读原文：2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放",
+        "关键内容：摘要信息较少，建议阅读原文：2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-0a2ed2e769fe",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/gVI3R84XyoOflhtsJRkb",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-24T11:00:00.000Z",
+      "title_en": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+      "title_zh": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+      "title_display": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+      "summary_zh": "摘要信息较少，建议阅读原文：等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+      "summary_display": "摘要信息较少，建议阅读原文：等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+        "关键内容：摘要信息较少，建议阅读原文：等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 15,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 3,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 2,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 4
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
