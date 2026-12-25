@@ -1,0 +1,1106 @@
+{
+  "version": "1.0",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T04:15:33.085Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-10476b3cfe80",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/519232.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2026-12-24T06:59:29.000Z",
+        "title_en": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+        "title_zh": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+        "title_display": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+        "summary_zh": "摘要信息较少，建议阅读原文：OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+        "summary_display": "摘要信息较少，建议阅读原文：OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+        "tags": [
+          "资讯",
+          "OpenAI",
+          "具身智能",
+          "具身模型",
+          "机器人",
+          "通用大模型"
+        ],
+        "score": 135.24,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+          "信息来源：量子位（2026/12/24）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-672633a7880b",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704501",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-25T00:38:11.000Z",
+        "title_en": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+        "title_zh": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+        "title_display": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+        "summary_zh": "· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 · 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文 · 追觅确认参加 CES 2027，但不设独立展台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），",
+        "summary_display": "· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 · 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文 · 追觅确认参加 CES 2027，但不设独立展台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），",
+        "tags": [
+          "早报",
+          "OpenAI",
+          "SpaceX",
+          "人形机器人",
+          "智能眼镜",
+          "消费电子"
+        ],
+        "score": 123.83,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：芯片。",
+        "highlights_zh": [
+          "核心主题：早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+          "信息来源：爱范儿（2026/12/25）",
+          "入选说明：命中栏目关键词：芯片。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-0759721370c3",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704211",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-24T05:37:32.000Z",
+        "title_en": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+        "title_zh": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+        "title_display": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+        "summary_zh": "从一人公司到睡大觉的一年 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "从一人公司到睡大觉的一年 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "产品",
+          "公司",
+          "agent",
+          "Anthropic",
+          "Claude Opus",
+          "OpenAI"
+        ],
+        "score": 122.42,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+          "信息来源：爱范儿（2026/12/24）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-4fc5a79e0da6",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-25T08:00:00.000Z",
+        "title_en": "产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
+        "title_zh": "产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
+        "title_display": "产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
+        "summary_zh": "摘要信息较少，建议阅读原文：产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
+        "summary_display": "摘要信息较少，建议阅读原文：产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
+        "tags": [],
+        "score": 114,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：系统。",
+        "highlights_zh": [
+          "核心主题：产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
+          "信息来源：InfoQ 中文（2026/12/25）",
+          "入选说明：命中栏目关键词：系统。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-723def20d65b",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704029",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-23T08:00:48.000Z",
+        "title_en": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+        "title_zh": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+        "title_display": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+        "summary_zh": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "爱范儿",
+          "AIVA",
+          "AIVA ME7",
+          "火山引擎",
+          "豆包汽车",
+          "赛豆汽车"
+        ],
+        "score": 112,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：AIVA ME7：当周更的大模型，遇上急不得的造车",
+          "信息来源：爱范儿（2026/12/23）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-261b46888422",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-25/10754670.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-25T03:53:51.000Z",
+        "title_en": "A股午评：冲高回落日，超4600只个股飘绿，三大指数集体收跌",
+        "title_zh": "A股午评：冲高回落日，超4600只个股飘绿，三大指数集体收跌",
+        "title_display": "A股午评：冲高回落日，超4600只个股飘绿，三大指数集体收跌",
+        "summary_zh": "A股午评：冲高回落日，超4600只个股飘绿，三大指数集体收跌；通信设备、半导体下跌；稀土概念爆发，保险、券商、银行上涨",
+        "summary_display": "A股午评：冲高回落日，超4600只个股飘绿，三大指数集体收跌；通信设备、半导体下跌；稀土概念爆发，保险、券商、银行上涨",
+        "tags": [],
+        "score": 111.78,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股、银行。",
+        "highlights_zh": [
+          "核心主题：A股午评：冲高回落日，超4600只个股飘绿，三大指数集体收跌",
+          "信息来源：中新网财经（2026/12/25）",
+          "入选说明：命中栏目关键词：股、A股、银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-60e616fb5fbc",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-25/10754633.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-25T03:13:00.000Z",
+        "title_en": "农业银行成功向特定对象发行A股股票",
+        "title_zh": "农业银行成功向特定对象发行A股股票",
+        "title_display": "农业银行成功向特定对象发行A股股票",
+        "summary_zh": "12月24日，农业银行成功向特定对象发行A股股票，发行对象为财政部、中国烟草总公司及其子公司江苏烟草、浙江烟草、湖北烟草、北京烟草和双维投资，募集资金总额为人民币1,600亿元，扣除相关发行费用后，全部用于补充农业银行核心一级资本。",
+        "summary_display": "12月24日，农业银行成功向特定对象发行A股股票，发行对象为财政部、中国烟草总公司及其子公司江苏烟草、浙江烟草、湖北烟草、北京烟草和双维投资，募集资金总额为人民币1,600亿元，扣除相关发行费用后，全部用于补充农业银行核心一级资本。",
+        "tags": [],
+        "score": 111.37,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股、银行。",
+        "highlights_zh": [
+          "核心主题：农业银行成功向特定对象发行A股股票",
+          "信息来源：中新网财经（2026/12/25）",
+          "入选说明：命中栏目关键词：股、A股、银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ddeaa3b86396",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-25/10754569.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-25T01:50:15.000Z",
+        "title_en": "A股三大指数集体火速翻红，超3400只个股下跌",
+        "title_zh": "A股三大指数集体火速翻红，超3400只个股下跌",
+        "title_display": "A股三大指数集体火速翻红，超3400只个股下跌",
+        "summary_zh": "25日，A股三大指数低开高走，集体翻红。截至发稿，沪指涨0.38%，深成指涨0.13%，创业板指涨0.18%。全市超3400只个股下跌。",
+        "summary_display": "25日，A股三大指数低开高走，集体翻红。截至发稿，沪指涨0.38%，深成指涨0.13%，创业板指涨0.18%。全市超3400只个股下跌。",
+        "tags": [],
+        "score": 102.55,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股。",
+        "highlights_zh": [
+          "核心主题：A股三大指数集体火速翻红，超3400只个股下跌",
+          "信息来源：中新网财经（2026/12/25）",
+          "入选说明：命中栏目关键词：股、A股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-a09e39b94089",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-25/10754565.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-25T01:43:43.000Z",
+        "title_en": "A股开盘：超2700只个股飘绿，三大指数集体低开",
+        "title_zh": "A股开盘：超2700只个股飘绿，三大指数集体低开",
+        "title_display": "A股开盘：超2700只个股飘绿，三大指数集体低开",
+        "summary_zh": "A股开盘：超2700只个股飘绿，三大指数集体低开；通信设备、半导体、贵金属下跌；汽车、航天军工飘红",
+        "summary_display": "A股开盘：超2700只个股飘绿，三大指数集体低开；通信设备、半导体、贵金属下跌；汽车、航天军工飘红",
+        "tags": [],
+        "score": 102.48,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股。",
+        "highlights_zh": [
+          "核心主题：A股开盘：超2700只个股飘绿，三大指数集体低开",
+          "信息来源：中新网财经（2026/12/25）",
+          "入选说明：命中栏目关键词：股、A股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-40a990de0fd1",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754454.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-24T14:44:17.000Z",
+        "title_en": "云南农商银行在昆明揭牌开业 资产规模超1.4万亿元",
+        "title_zh": "云南农商银行在昆明揭牌开业 资产规模超1.4万亿元",
+        "title_display": "云南农商银行在昆明揭牌开业 资产规模超1.4万亿元",
+        "summary_zh": "中新网昆明12月24日电 (时文枝)24日，云南农村商业银行股份有限公司(以下简称云南农商银行)揭牌开业活动在昆明举行。国家金融监督管理总局云南监管局、中国人民银行云南省分行和云南省市场监督管理局分别为该行颁发金融许可证、金融机构代码证和营业执照。",
+        "summary_display": "中新网昆明12月24日电 (时文枝)24日，云南农村商业银行股份有限公司(以下简称云南农商银行)揭牌开业活动在昆明举行。国家金融监督管理总局云南监管局、中国人民银行云南省分行和云南省市场监督管理局分别为该行颁发金融许可证、金融机构代码证和营业执照。",
+        "tags": [],
+        "score": 95.89,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、银行。",
+        "highlights_zh": [
+          "核心主题：云南农商银行在昆明揭牌开业 资产规模超1.4万亿元",
+          "信息来源：中新网财经（2026/12/24）",
+          "入选说明：命中栏目关键词：股、银行。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-9d778aa4c6e2",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-25/10754653.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-25T03:25:27.000Z",
+        "title_en": "美加宇航员未完成空间站故障模块更换任务",
+        "title_zh": "美加宇航员未完成空间站故障模块更换任务",
+        "title_display": "美加宇航员未完成空间站故障模块更换任务",
+        "summary_zh": "美国航空航天局24日表示，国际空间站两名宇航员当天进行了历时约6小时20分钟的太空行走，以更换空间站一个故障泵模块，但因拆卸过程中遇到设备卡滞，模块更换工作未能完成。",
+        "summary_display": "美国航空航天局24日表示，国际空间站两名宇航员当天进行了历时约6小时20分钟的太空行走，以更换空间站一个故障泵模块，但因拆卸过程中遇到设备卡滞，模块更换工作未能完成。",
+        "tags": [],
+        "score": 103.5,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、美国。",
+        "highlights_zh": [
+          "核心主题：美加宇航员未完成空间站故障模块更换任务",
+          "信息来源：中新网国际（2026/12/25）",
+          "入选说明：命中栏目关键词：国际、美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-65a2b98f8882",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-25/10754512.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-25T00:33:40.000Z",
+        "title_en": "俄罗斯回应日本制裁 宣布禁止16人入境",
+        "title_zh": "俄罗斯回应日本制裁 宣布禁止16人入境",
+        "title_display": "俄罗斯回应日本制裁 宣布禁止16人入境",
+        "summary_zh": "中新网12月25日电 综合俄媒报道，俄罗斯外交部24日宣布，俄方无限期禁止15名日企日籍高管和1名日企英国籍高管进入俄罗斯联邦境内，作为对日方对俄制裁的回应。",
+        "summary_display": "中新网12月25日电 综合俄媒报道，俄罗斯外交部24日宣布，俄方无限期禁止15名日企日籍高管和1名日企英国籍高管进入俄罗斯联邦境内，作为对日方对俄制裁的回应。",
+        "tags": [],
+        "score": 101.78,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本、外交。",
+        "highlights_zh": [
+          "核心主题：俄罗斯回应日本制裁 宣布禁止16人入境",
+          "信息来源：中新网国际（2026/12/25）",
+          "入选说明：命中栏目关键词：日本、外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-f69d212d6b59",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-25/10754504.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-25T00:21:39.000Z",
+        "title_en": "古巴称准备好应对美国任何可能的军事行动",
+        "title_zh": "古巴称准备好应对美国任何可能的军事行动",
+        "title_display": "古巴称准备好应对美国任何可能的军事行动",
+        "summary_zh": "当地时间24日，古巴驻联合国代表表示，古巴已准备好应对美国在该国领土上任何可能的军事行动。",
+        "summary_display": "当地时间24日，古巴驻联合国代表表示，古巴已准备好应对美国在该国领土上任何可能的军事行动。",
+        "tags": [],
+        "score": 101.66,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、联合国。",
+        "highlights_zh": [
+          "核心主题：古巴称准备好应对美国任何可能的军事行动",
+          "信息来源：中新网国际（2026/12/25）",
+          "入选说明：命中栏目关键词：美国、联合国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-0cda8e2dfe5e",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-25/10754655.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-25T03:27:07.000Z",
+        "title_en": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹",
+        "title_zh": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹",
+        "title_display": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹",
+        "summary_zh": "美国总统特朗普24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。",
+        "summary_display": "美国总统特朗普24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。",
+        "tags": [],
+        "score": 95.52,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：特朗普称将通过北约向乌克兰提供“爱国者”拦截弹",
+          "信息来源：中新网国际（2026/12/25）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-9379ca9dea66",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-25/10754637.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-25T03:21:07.000Z",
+        "title_en": "俄乌圣诞停火首日互指对方违规：乌方记录俄方超百次，俄方称乌方违规346次",
+        "title_zh": "俄乌圣诞停火首日互指对方违规：乌方记录俄方超百次，俄方称乌方违规346次",
+        "title_display": "俄乌圣诞停火首日互指对方违规：乌方记录俄方超百次，俄方称乌方违规346次",
+        "summary_zh": "中新网12月25日电 综合外媒报道，当地时间12月24日，俄罗斯与乌克兰为期48小时的圣诞停火正式生效。尽管第一轮停火期间前线大部分地区局势相对平静，但双方均指责对方在此期间违反停火协议多达百次。",
+        "summary_display": "中新网12月25日电 综合外媒报道，当地时间12月24日，俄罗斯与乌克兰为期48小时的圣诞停火正式生效。尽管第一轮停火期间前线大部分地区局势相对平静，但双方均指责对方在此期间违反停火协议多达百次。",
+        "tags": [],
+        "score": 95.46,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：停火。",
+        "highlights_zh": [
+          "核心主题：俄乌圣诞停火首日互指对方违规：乌方记录俄方超百次，俄方称乌方违规346次",
+          "信息来源：中新网国际（2026/12/25）",
+          "入选说明：命中栏目关键词：停火。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-0c2de4cfc84a",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/0bj5ZM8xwoCCOw2jbHEM",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-25T11:44:37.000Z",
+        "title_en": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+        "title_zh": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+        "title_display": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+        "summary_display": "摘要信息较少，建议阅读原文：AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+        "tags": [],
+        "score": 96,
+        "category": "ai",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI、推理。",
+        "highlights_zh": [
+          "核心主题：AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+          "信息来源：InfoQ 中文（2026/12/25）",
+          "入选说明：命中栏目关键词：AI、推理。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-88ddd46cfd45",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-24T18:13:11.000Z",
+        "title_en": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+        "title_zh": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+        "title_display": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+        "summary_zh": "摘要信息较少，建议阅读原文：刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+        "summary_display": "摘要信息较少，建议阅读原文：刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+        "tags": [],
+        "score": 89.98,
+        "category": "ai",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI、训练。",
+        "highlights_zh": [
+          "核心主题：刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+          "信息来源：InfoQ 中文（2026/12/24）",
+          "入选说明：命中栏目关键词：AI、训练。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-6a6134a311d3",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-25T12:00:00.000Z",
+        "title_en": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+        "title_zh": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+        "title_display": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+        "summary_zh": "摘要信息较少，建议阅读原文：2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+        "summary_display": "摘要信息较少，建议阅读原文：2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+          "信息来源：InfoQ 中文（2026/12/25）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-74049a68ce03",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/CctVJ3b8ja7AOIA4Hrgy",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-25T11:00:00.000Z",
+        "title_en": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+        "title_zh": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+        "title_display": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+        "summary_zh": "摘要信息较少，建议阅读原文：编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+        "summary_display": "摘要信息较少，建议阅读原文：编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+          "信息来源：InfoQ 中文（2026/12/25）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-0487631b74a3",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-25T10:00:00.000Z",
+        "title_en": "别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+        "title_zh": "别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+        "title_display": "别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+        "summary_zh": "摘要信息较少，建议阅读原文：别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+        "summary_display": "摘要信息较少，建议阅读原文：别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+          "信息来源：InfoQ 中文（2026/12/25）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-016f1fd05930",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-25/10754668.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-25T03:49:20.000Z",
+        "title_en": "南珠高铁玉林北至岑溪东段12月26日开通运营",
+        "title_zh": "南珠高铁玉林北至岑溪东段12月26日开通运营",
+        "title_display": "南珠高铁玉林北至岑溪东段12月26日开通运营",
+        "summary_zh": "记者从国铁南宁局集团了解到，南珠高铁玉林北至岑溪东段将于12月26日开通运营，乘坐高铁从广西南宁至两广交界的岑溪市，铁路行车时间将由现在的5小时缩短至约1小时30分。",
+        "summary_display": "记者从国铁南宁局集团了解到，南珠高铁玉林北至岑溪东段将于12月26日开通运营，乘坐高铁从广西南宁至两广交界的岑溪市，铁路行车时间将由现在的5小时缩短至约1小时30分。",
+        "tags": [],
+        "score": 95.74,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：铁路。",
+        "highlights_zh": [
+          "核心主题：南珠高铁玉林北至岑溪东段12月26日开通运营",
+          "信息来源：中新网社会（2026/12/25）",
+          "入选说明：命中栏目关键词：铁路。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-53e69913919b",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-25/10754639.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-25T03:17:56.000Z",
+        "title_en": "广东：到2030年新增普通高中学位100万个",
+        "title_zh": "广东：到2030年新增普通高中学位100万个",
+        "title_display": "广东：到2030年新增普通高中学位100万个",
+        "summary_zh": "中新网广州12月25日电 (程景伟 魏昱含)广东省人民政府新闻办公室25日举行《广东省教育发展“十五五”规划》新闻发布会。广东省教育厅厅长林如鹏在会上表示，“十五五”时期，广东将重点实施普通高中学位建设攻坚行动，到2030年新增普通高中学位100万个。",
+        "summary_display": "中新网广州12月25日电 (程景伟 魏昱含)广东省人民政府新闻办公室25日举行《广东省教育发展“十五五”规划》新闻发布会。广东省教育厅厅长林如鹏在会上表示，“十五五”时期，广东将重点实施普通高中学位建设攻坚行动，到2030年新增普通高中学位100万个。",
+        "tags": [],
+        "score": 95.42,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：教育。",
+        "highlights_zh": [
+          "核心主题：广东：到2030年新增普通高中学位100万个",
+          "信息来源：中新网社会（2026/12/25）",
+          "入选说明：命中栏目关键词：教育。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-8147b3bd5eb8",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-25/10754624.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-25T02:54:47.000Z",
+        "title_en": "抽卡、刮奖、三无玩具扎堆 校门口“乱象一条街”亟待整治",
+        "title_zh": "抽卡、刮奖、三无玩具扎堆 校门口“乱象一条街”亟待整治",
+        "title_display": "抽卡、刮奖、三无玩具扎堆 校门口“乱象一条街”亟待整治",
+        "summary_zh": "保护未成年人健康成长，校园周边环境是不可忽视的一环。近年来，治理校园周边交通拥堵，整治食品安全隐患，清理不适宜未成年人进入的经营场所，各地持续开展校园周边环境综合治理。然而，随着新产品、新玩法不断出现，一些值得警惕的消费乱象也在校园周边悄然滋生。",
+        "summary_display": "保护未成年人健康成长，校园周边环境是不可忽视的一环。近年来，治理校园周边交通拥堵，整治食品安全隐患，清理不适宜未成年人进入的经营场所，各地持续开展校园周边环境综合治理。然而，随着新产品、新玩法不断出现，一些值得警惕的消费乱象也在校园周边悄然滋生。",
+        "tags": [],
+        "score": 95.19,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通。",
+        "highlights_zh": [
+          "核心主题：抽卡、刮奖、三无玩具扎堆 校门口“乱象一条街”亟待整治",
+          "信息来源：中新网社会（2026/12/25）",
+          "入选说明：命中栏目关键词：交通。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-17ad3dd0ec6d",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-25/10754596.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-25T02:32:48.000Z",
+        "title_en": "长三角铁路元旦假期预计发送旅客超1650万人次",
+        "title_zh": "长三角铁路元旦假期预计发送旅客超1650万人次",
+        "title_display": "长三角铁路元旦假期预计发送旅客超1650万人次",
+        "summary_zh": "中新网合肥12月25日电 (记者 张强)记者25日从中国铁路上海局集团有限公司(以下简称“上铁集团”)获悉，2027年元旦假期运输期间，长三角铁路预计发送旅客超1650万人次。",
+        "summary_display": "中新网合肥12月25日电 (记者 张强)记者25日从中国铁路上海局集团有限公司(以下简称“上铁集团”)获悉，2027年元旦假期运输期间，长三角铁路预计发送旅客超1650万人次。",
+        "tags": [],
+        "score": 94.97,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：铁路。",
+        "highlights_zh": [
+          "核心主题：长三角铁路元旦假期预计发送旅客超1650万人次",
+          "信息来源：中新网社会（2026/12/25）",
+          "入选说明：命中栏目关键词：铁路。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-e2d07e4f9369",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-25/10754554.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-25T01:46:59.000Z",
+        "title_en": "北方出现大风降温天气 寒潮继续影响中东部地区",
+        "title_zh": "北方出现大风降温天气 寒潮继续影响中东部地区",
+        "title_display": "北方出现大风降温天气 寒潮继续影响中东部地区",
+        "summary_zh": "中新网12月25日电 据中央气象台网站消息，随着寒潮不断东移南下，其影响范围进一步扩大。24日，内蒙古中西部、青海东部、宁夏、陕西北部、山西、河北西部、北京、天津、辽宁西部和东南部、河南中西部等地出现6～8级阵风，局地10级以上；25日早晨，上述部分地区出现6～10℃降温，其中内",
+        "summary_display": "中新网12月25日电 据中央气象台网站消息，随着寒潮不断东移南下，其影响范围进一步扩大。24日，内蒙古中西部、青海东部、宁夏、陕西北部、山西、河北西部、北京、天津、辽宁西部和东南部、河南中西部等地出现6～8级阵风，局地10级以上；25日早晨，上述部分地区出现6～10℃降温，其中内",
+        "tags": [],
+        "score": 94.51,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气。",
+        "highlights_zh": [
+          "核心主题：北方出现大风降温天气 寒潮继续影响中东部地区",
+          "信息来源：中新网社会（2026/12/25）",
+          "入选说明：命中栏目关键词：天气。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-d0a9b75e77bd",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-25T12:00:00.000Z",
+      "title_en": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+      "title_zh": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+      "title_display": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+      "summary_zh": "摘要信息较少，建议阅读原文：Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+      "summary_display": "摘要信息较少，建议阅读原文：Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+        "关键内容：摘要信息较少，建议阅读原文：Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-6a6134a311d3",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-25T12:00:00.000Z",
+      "title_en": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+      "title_zh": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+      "title_display": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+      "summary_zh": "摘要信息较少，建议阅读原文：2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+      "summary_display": "摘要信息较少，建议阅读原文：2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+        "关键内容：摘要信息较少，建议阅读原文：2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-0c2de4cfc84a",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/0bj5ZM8xwoCCOw2jbHEM",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-25T11:44:37.000Z",
+      "title_en": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+      "title_zh": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+      "title_display": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+      "summary_zh": "摘要信息较少，建议阅读原文：AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+      "summary_display": "摘要信息较少，建议阅读原文：AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+        "关键内容：摘要信息较少，建议阅读原文：AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-e04fefd0a8ee",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/xLfHDakU44Cfo2aMoBeN",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-25T11:00:00.000Z",
+      "title_en": "亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+      "title_zh": "亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+      "title_display": "亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+      "summary_zh": "摘要信息较少，建议阅读原文：亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+      "summary_display": "摘要信息较少，建议阅读原文：亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+        "关键内容：摘要信息较少，建议阅读原文：亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-74049a68ce03",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/CctVJ3b8ja7AOIA4Hrgy",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-25T11:00:00.000Z",
+      "title_en": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+      "title_zh": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+      "title_display": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+      "summary_zh": "摘要信息较少，建议阅读原文：编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+      "summary_display": "摘要信息较少，建议阅读原文：编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+        "关键内容：摘要信息较少，建议阅读原文：编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 12,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 2,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
