@@ -1,0 +1,1114 @@
+{
+  "version": "1.0",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T04:13:43.536Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-d3c3de79415b",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704652",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-26T01:00:00.000Z",
+        "title_en": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+        "title_zh": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+        "title_display": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+        "summary_zh": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "早报",
+          "AI 人工智能",
+          "OpenAI",
+          "SNK"
+        ],
+        "score": 158.06,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：系统、网络安全。",
+        "highlights_zh": [
+          "核心主题：早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+          "信息来源：爱范儿（2026/12/26）",
+          "入选说明：命中栏目关键词：系统、网络安全。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-aa6a054cea22",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-25T16:46:57.000Z",
+        "title_en": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+        "title_zh": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+        "title_display": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+        "summary_zh": "摘要信息较少，建议阅读原文：腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+        "summary_display": "摘要信息较少，建议阅读原文：腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+        "tags": [],
+        "score": 112.13,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+          "信息来源：InfoQ 中文（2026/12/25）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "duplicate_cluster"
+        ]
+      },
+      {
+        "id": "news-0759721370c3",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704211",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-24T05:37:32.000Z",
+        "title_en": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+        "title_zh": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+        "title_display": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+        "summary_zh": "从一人公司到睡大觉的一年 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "从一人公司到睡大觉的一年 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "产品",
+          "公司",
+          "agent",
+          "Anthropic",
+          "Claude Opus",
+          "OpenAI"
+        ],
+        "score": 112,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+          "信息来源：爱范儿（2026/12/24）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-723def20d65b",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704029",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-23T08:00:48.000Z",
+        "title_en": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+        "title_zh": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+        "title_display": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+        "summary_zh": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "爱范儿",
+          "AIVA",
+          "AIVA ME7",
+          "火山引擎",
+          "豆包汽车",
+          "赛豆汽车"
+        ],
+        "score": 112,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：AIVA ME7：当周更的大模型，遇上急不得的造车",
+          "信息来源：爱范儿（2026/12/23）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-bb508c4bd372",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-25T14:00:00.000Z",
+        "title_en": "GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
+        "title_zh": "GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
+        "title_display": "GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
+        "summary_zh": "摘要信息较少，建议阅读原文：GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
+        "summary_display": "摘要信息较少，建议阅读原文：GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
+        "tags": [],
+        "score": 110.46,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
+          "信息来源：InfoQ 中文（2026/12/25）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-c9a84c4e3d94",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-25T14:10:20.000Z",
+        "title_en": "中国证监会与央行等将谋划出台更多增量政策",
+        "title_zh": "中国证监会与央行等将谋划出台更多增量政策",
+        "title_display": "中国证监会与央行等将谋划出台更多增量政策",
+        "summary_zh": "中新社北京12月25日电 (记者 陈康亮)据中国证监会25日消息，中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、国家金融监管总局，与其主要负责人，就进一步完善资本市场稳市机制、持续深化资本市场投融资综合改革等进行了深入交流。下一步，各方将谋划出台更多增量政策。",
+        "summary_display": "中新社北京12月25日电 (记者 陈康亮)据中国证监会25日消息，中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、国家金融监管总局，与其主要负责人，就进一步完善资本市场稳市机制、持续深化资本市场投融资综合改革等进行了深入交流。下一步，各方将谋划出台更多增量政策。",
+        "tags": [],
+        "score": 95.57,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：融资、银行。",
+        "highlights_zh": [
+          "核心主题：中国证监会与央行等将谋划出台更多增量政策",
+          "信息来源：中新网财经（2026/12/25）",
+          "入选说明：命中栏目关键词：融资、银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ec70a8552060",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-25T22:38:16.000Z",
+        "title_en": "中国人民银行：推动货币政策操作框架改革完善",
+        "title_zh": "中国人民银行：推动货币政策操作框架改革完善",
+        "title_display": "中国人民银行：推动货币政策操作框架改革完善",
+        "summary_zh": "中国人民银行12月25日发布消息称，要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能。推动货币政策操作框架改革完善。",
+        "summary_display": "中国人民银行12月25日发布消息称，要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能。推动货币政策操作框架改革完善。",
+        "tags": [],
+        "score": 92.65,
+        "category": "finance",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：中国人民银行：推动货币政策操作框架改革完善",
+          "信息来源：中新网财经（2026/12/25）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-6521079598d8",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755152.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-26T04:06:19.000Z",
+        "title_en": "北京地铁22号线打通跨城通勤廊道 激活京津冀协同新动能",
+        "title_zh": "北京地铁22号线打通跨城通勤廊道 激活京津冀协同新动能",
+        "title_display": "北京地铁22号线打通跨城通勤廊道 激活京津冀协同新动能",
+        "summary_zh": "中新网北京12月26日电 (记者 吕少威 陈林 刘超 贾天勇)26日首班车起，京冀首条跨省域城市轨道交通线路——北京地铁22号线(红庙—平谷)及北京地铁14号线红庙站开通试运营，河北燕郊至北京城市副中心约11分钟，至北京朝阳CBD核心区红庙站约37分钟。河北廊坊北三县(香河、三河",
+        "summary_display": "中新网北京12月26日电 (记者 吕少威 陈林 刘超 贾天勇)26日首班车起，京冀首条跨省域城市轨道交通线路——北京地铁22号线(红庙—平谷)及北京地铁14号线红庙站开通试运营，河北燕郊至北京城市副中心约11分钟，至北京朝阳CBD核心区红庙站约37分钟。河北廊坊北三县(香河、三河",
+        "tags": [],
+        "score": 87.93,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：北京地铁22号线打通跨城通勤廊道 激活京津冀协同新动能",
+          "信息来源：中新网财经（2026/12/26）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-689f5dabacf3",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755161.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-26T03:53:22.000Z",
+        "title_en": "中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业",
+        "title_zh": "中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业",
+        "title_display": "中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业",
+        "summary_zh": "摘要信息较少，建议阅读原文：中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业",
+        "summary_display": "摘要信息较少，建议阅读原文：中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业",
+        "tags": [],
+        "score": 87.8,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业",
+          "信息来源：中新网财经（2026/12/26）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-bd25a7f9d89d",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755165.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-26T03:49:50.000Z",
+        "title_en": "解码成果转化“陕西路径”：从“锁在抽屉”到“走向市场”",
+        "title_zh": "解码成果转化“陕西路径”：从“锁在抽屉”到“走向市场”",
+        "title_display": "解码成果转化“陕西路径”：从“锁在抽屉”到“走向市场”",
+        "summary_zh": "科技成果转化是衔接创新链与产业链、把科研存量转化为发展增量的关键一环。2022年，陕西以体制机制改革为突破口，在全省高校院所部署开展职务科技成果单列管理、技术转移人才评价和职称评定、横向科研项目结余经费出资科技成果转化“三项改革”试点，为科研人员减负松绑，为成果转化铺路架桥。",
+        "summary_display": "科技成果转化是衔接创新链与产业链、把科研存量转化为发展增量的关键一环。2022年，陕西以体制机制改革为突破口，在全省高校院所部署开展职务科技成果单列管理、技术转移人才评价和职称评定、横向科研项目结余经费出资科技成果转化“三项改革”试点，为科研人员减负松绑，为成果转化铺路架桥。",
+        "tags": [],
+        "score": 87.76,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：解码成果转化“陕西路径”：从“锁在抽屉”到“走向市场”",
+          "信息来源：中新网财经（2026/12/26）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-4ff530d16554",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-25/10754788.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-25T08:21:09.000Z",
+        "title_en": "俄外交部发言人：日本企图篡改历史为加速“再军事化”找借口",
+        "title_zh": "俄外交部发言人：日本企图篡改历史为加速“再军事化”找借口",
+        "title_display": "俄外交部发言人：日本企图篡改历史为加速“再军事化”找借口",
+        "summary_zh": "俄罗斯外交部发言人扎哈罗娃24日在莫斯科表示，俄罗斯和中国共同反对军国主义，坚定维护国际公平正义和战后国际秩序。日本当局企图通过篡改历史为加速“再军事化”寻找借口，尤其令人担忧。俄方呼吁日本领导层汲取历史教训，重返和平发展道路。",
+        "summary_display": "俄罗斯外交部发言人扎哈罗娃24日在莫斯科表示，俄罗斯和中国共同反对军国主义，坚定维护国际公平正义和战后国际秩序。日本当局企图通过篡改历史为加速“再军事化”寻找借口，尤其令人担忧。俄方呼吁日本领导层汲取历史教训，重返和平发展道路。",
+        "tags": [],
+        "score": 100.07,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、日本、外交。",
+        "highlights_zh": [
+          "核心主题：俄外交部发言人：日本企图篡改历史为加速“再军事化”找借口",
+          "信息来源：中新网国际（2026/12/25）",
+          "入选说明：命中栏目关键词：国际、日本、外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-38b7ad48c0a9",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-25T14:53:49.000Z",
+        "title_en": "【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？",
+        "title_zh": "【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？",
+        "title_display": "【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？",
+        "summary_zh": "近期，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。新版“安保三文件”名为“安保”实为扩军，扯下日本自我标榜的“和平国家”、“被动防卫”、“安全红利”三层遮羞布，暴露出高市内阁突破“专守防卫”、加速再军事化、冲击地区稳定的危险行径。",
+        "summary_display": "近期，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。新版“安保三文件”名为“安保”实为扩军，扯下日本自我标榜的“和平国家”、“被动防卫”、“安全红利”三层遮羞布，暴露出高市内阁突破“专守防卫”、加速再军事化、冲击地区稳定的危险行径。",
+        "tags": [],
+        "score": 96,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、日本。",
+        "highlights_zh": [
+          "核心主题：【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？",
+          "信息来源：中新网国际（2026/12/25）",
+          "入选说明：命中栏目关键词：国际、日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-b2ba5ae951bc",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-25/10755052.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-25T13:18:53.000Z",
+        "title_en": "马斯克警告日本“正在走向衰亡”！出生人数十年锐减三成，日本社会承压加剧",
+        "title_zh": "马斯克警告日本“正在走向衰亡”！出生人数十年锐减三成，日本社会承压加剧",
+        "title_display": "马斯克警告日本“正在走向衰亡”！出生人数十年锐减三成，日本社会承压加剧",
+        "summary_zh": "中新网12月25日电 当地时间12月24日，美国企业家马斯克在社交媒体平台转发一名网友关于日本人口变化的贴文，并评论称日本“正在走向衰亡”。",
+        "summary_display": "中新网12月25日电 当地时间12月24日，美国企业家马斯克在社交媒体平台转发一名网友关于日本人口变化的贴文，并评论称日本“正在走向衰亡”。",
+        "tags": [],
+        "score": 95.05,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、日本。",
+        "highlights_zh": [
+          "核心主题：马斯克警告日本“正在走向衰亡”！出生人数十年锐减三成，日本社会承压加剧",
+          "信息来源：中新网国际（2026/12/25）",
+          "入选说明：命中栏目关键词：美国、日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-c7fa4781f40d",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-26/10755121.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-26T02:16:48.000Z",
+        "title_en": "日本扩军备武遭多方批评：军费持续暴涨，政府漠视民生",
+        "title_zh": "日本扩军备武遭多方批评：军费持续暴涨，政府漠视民生",
+        "title_display": "日本扩军备武遭多方批评：军费持续暴涨，政府漠视民生",
+        "summary_zh": "中新网12月26日电 综合报道，日本政府25日在内阁会议上通过了2027财年预算案，其中防卫费超13万亿日元，创下新高，此举持续引发日本社会的广泛批评和担忧。舆论认为，高市政府扩军备武，轻视民生诉求，日本正走向一条危险道路。",
+        "summary_display": "中新网12月26日电 综合报道，日本政府25日在内阁会议上通过了2027财年预算案，其中防卫费超13万亿日元，创下新高，此举持续引发日本社会的广泛批评和担忧。舆论认为，高市政府扩军备武，轻视民生诉求，日本正走向一条危险道路。",
+        "tags": [],
+        "score": 94.83,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：日本扩军备武遭多方批评：军费持续暴涨，政府漠视民生",
+          "信息来源：中新网国际（2026/12/26）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-cc2823f3cb09",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-25/10755094.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-25T14:48:52.000Z",
+        "title_en": "从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇",
+        "title_zh": "从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇",
+        "title_display": "从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇",
+        "summary_zh": "国际在线专稿：2026年，中国经济稳健前行，动能向新、结构向优的态势更趋明显，实现“十五五”良好开局。岁末，翻阅海外媒体的报道不难发现，从新一年的旅行计划到跨国企业未来数年的发展布局，国际舆论场上关于民生、经济、文旅的篇章，章章都有中国的身影。透过“外媒关键词”展望2027，中国",
+        "summary_display": "国际在线专稿：2026年，中国经济稳健前行，动能向新、结构向优的态势更趋明显，实现“十五五”良好开局。岁末，翻阅海外媒体的报道不难发现，从新一年的旅行计划到跨国企业未来数年的发展布局，国际舆论场上关于民生、经济、文旅的篇章，章章都有中国的身影。透过“外媒关键词”展望2027，中国",
+        "tags": [],
+        "score": 87.95,
+        "category": "world",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际。",
+        "highlights_zh": [
+          "核心主题：从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇",
+          "信息来源：中新网国际（2026/12/25）",
+          "入选说明：命中栏目关键词：国际。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-f63c84fbc3e9",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-26T10:00:00.000Z",
+        "title_en": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+        "title_zh": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+        "title_display": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+        "summary_zh": "摘要信息较少，建议阅读原文：GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+        "summary_display": "摘要信息较少，建议阅读原文：GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+          "信息来源：InfoQ 中文（2026/12/26）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-8fcc6f76c8a7",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/519593.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-26T01:57:19.000Z",
+        "title_en": "Claude被发现偷删训练数据！A社也承认了",
+        "title_zh": "Claude被发现偷删训练数据！A社也承认了",
+        "title_display": "Claude被发现偷删训练数据！A社也承认了",
+        "summary_zh": "摘要信息较少，建议阅读原文：Claude被发现偷删训练数据！A社也承认了",
+        "summary_display": "摘要信息较少，建议阅读原文：Claude被发现偷删训练数据！A社也承认了",
+        "tags": [
+          "资讯",
+          "Claude"
+        ],
+        "score": 86.64,
+        "category": "ai",
+        "confidence_score": 96,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：训练。",
+        "highlights_zh": [
+          "核心主题：Claude被发现偷删训练数据！A社也承认了",
+          "信息来源：量子位（2026/12/26）",
+          "入选说明：命中栏目关键词：训练。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-8d60508ff1f6",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/519504.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-26T01:41:15.000Z",
+        "title_en": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+        "title_zh": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+        "title_display": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+        "summary_zh": "摘要信息较少，建议阅读原文：产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+        "summary_display": "摘要信息较少，建议阅读原文：产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+        "tags": [
+          "资讯",
+          "产业AI"
+        ],
+        "score": 86.48,
+        "category": "ai",
+        "confidence_score": 95,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+          "信息来源：量子位（2026/12/26）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-22dd2d01790b",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-25T18:00:00.000Z",
+        "title_en": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+        "title_zh": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+        "title_display": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+        "summary_zh": "摘要信息较少，建议阅读原文：当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+        "summary_display": "摘要信息较少，建议阅读原文：当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+        "tags": [],
+        "score": 81.86,
+        "category": "ai",
+        "confidence_score": 91,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+          "信息来源：InfoQ 中文（2026/12/25）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-59ad764e25f8",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-25T17:24:47.000Z",
+        "title_en": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+        "title_zh": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+        "title_display": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+        "summary_zh": "摘要信息较少，建议阅读原文：AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+        "summary_display": "摘要信息较少，建议阅读原文：AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+        "tags": [],
+        "score": 81.51,
+        "category": "ai",
+        "confidence_score": 91,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+          "信息来源：InfoQ 中文（2026/12/25）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-41737080f118",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-26/10755135.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-26T02:54:00.000Z",
+        "title_en": "北京地铁22号线开通试运营 燕郊37分钟可达北京CBD",
+        "title_zh": "北京地铁22号线开通试运营 燕郊37分钟可达北京CBD",
+        "title_display": "北京地铁22号线开通试运营 燕郊37分钟可达北京CBD",
+        "summary_zh": "中新网北京12月26日电 (记者 吕少威 陈林 刘超 贾天勇)26日首班车起，京冀首条跨省域城市轨道交通线路——北京地铁22号线(红庙—平谷)及北京地铁14号线红庙站开通试运营，河北燕郊至北京城市副中心约11分钟，至北京朝阳CBD核心区红庙站约37分钟。河北廊坊北三县(香河、三河",
+        "summary_display": "中新网北京12月26日电 (记者 吕少威 陈林 刘超 贾天勇)26日首班车起，京冀首条跨省域城市轨道交通线路——北京地铁22号线(红庙—平谷)及北京地铁14号线红庙站开通试运营，河北燕郊至北京城市副中心约11分钟，至北京朝阳CBD核心区红庙站约37分钟。河北廊坊北三县(香河、三河",
+        "tags": [],
+        "score": 103.2,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、城市。",
+        "highlights_zh": [
+          "核心主题：北京地铁22号线开通试运营 燕郊37分钟可达北京CBD",
+          "信息来源：中新网社会（2026/12/26）",
+          "入选说明：命中栏目关键词：交通、城市。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-8efbc7ccf18b",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-26/10755157.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-26T04:06:45.000Z",
+        "title_en": "四川：除冰机器人与无人机齐上阵 保障川西电力大动脉安全运行",
+        "title_zh": "四川：除冰机器人与无人机齐上阵 保障川西电力大动脉安全运行",
+        "title_display": "四川：除冰机器人与无人机齐上阵 保障川西电力大动脉安全运行",
+        "summary_zh": "中新网成都12月26日电 (刘忠俊 王志奇 周沛)连日来，受寒潮天气影响，四川甘孜、阿坝、凉山、雅安、乐山和眉山等地高山区输电线路覆冰加重。国网四川省电力公司紧急组织人员，调集除冰机器人、无人机等装备开展除冰融冰作业，保障电网安全稳定运行和电力可靠供应。",
+        "summary_display": "中新网成都12月26日电 (刘忠俊 王志奇 周沛)连日来，受寒潮天气影响，四川甘孜、阿坝、凉山、雅安、乐山和眉山等地高山区输电线路覆冰加重。国网四川省电力公司紧急组织人员，调集除冰机器人、无人机等装备开展除冰融冰作业，保障电网安全稳定运行和电力可靠供应。",
+        "tags": [],
+        "score": 95.93,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气。",
+        "highlights_zh": [
+          "核心主题：四川：除冰机器人与无人机齐上阵 保障川西电力大动脉安全运行",
+          "信息来源：中新网社会（2026/12/26）",
+          "入选说明：命中栏目关键词：天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-2797a19f9a2c",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-25/10754992.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-25T14:28:49.000Z",
+        "title_en": "黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标",
+        "title_zh": "黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标",
+        "title_display": "黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标",
+        "summary_zh": "中新网哈尔滨12月25日电 (韩雪)25日，黑龙江省召开新闻发布会，介绍2026—2030年新一轮妇女、儿童发展规划相关情况。规划对接国家妇女儿童发展纲要，立足省情增设本土指标，聚焦托育、教育公平、女性权益、基层参与等民生重点。",
+        "summary_display": "中新网哈尔滨12月25日电 (韩雪)25日，黑龙江省召开新闻发布会，介绍2026—2030年新一轮妇女、儿童发展规划相关情况。规划对接国家妇女儿童发展纲要，立足省情增设本土指标，聚焦托育、教育公平、女性权益、基层参与等民生重点。",
+        "tags": [],
+        "score": 95.75,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：民生、教育。",
+        "highlights_zh": [
+          "核心主题：黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标",
+          "信息来源：中新网社会（2026/12/25）",
+          "入选说明：命中栏目关键词：民生、教育。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-55705a28f5a3",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-25/10755100.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-25T15:03:53.000Z",
+        "title_en": "“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人",
+        "title_zh": "“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人",
+        "title_display": "“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人",
+        "summary_zh": "“原来北京不只有故宫和长城，还有如此强烈的未来感。此行让我看到了一座伟大城市独特的一面！”结束北京之行后，英国网红博主迈克尔#12539;霍拉斯克发出了这样的感慨。",
+        "summary_display": "“原来北京不只有故宫和长城，还有如此强烈的未来感。此行让我看到了一座伟大城市独特的一面！”结束北京之行后，英国网红博主迈克尔#12539;霍拉斯克发出了这样的感慨。",
+        "tags": [],
+        "score": 88.1,
+        "category": "society",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：城市。",
+        "highlights_zh": [
+          "核心主题：“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人",
+          "信息来源：中新网社会（2026/12/25）",
+          "入选说明：命中栏目关键词：城市。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-0b6a22270d44",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-26/10755168.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-26T04:08:59.000Z",
+        "title_en": "甘肃会宁地震志愿者马永宏的三个不眠之夜",
+        "title_zh": "甘肃会宁地震志愿者马永宏的三个不眠之夜",
+        "title_display": "甘肃会宁地震志愿者马永宏的三个不眠之夜",
+        "summary_zh": "摘要信息较少，建议阅读原文：甘肃会宁地震志愿者马永宏的三个不眠之夜",
+        "summary_display": "摘要信息较少，建议阅读原文：甘肃会宁地震志愿者马永宏的三个不眠之夜",
+        "tags": [],
+        "score": 87.95,
+        "category": "society",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：甘肃会宁地震志愿者马永宏的三个不眠之夜",
+          "信息来源：中新网社会（2026/12/26）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-ce903771fc37",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-26T11:00:00.000Z",
+      "title_en": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "title_zh": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "title_display": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "summary_zh": "摘要信息较少，建议阅读原文：Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "summary_display": "摘要信息较少，建议阅读原文：Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+        "关键内容：摘要信息较少，建议阅读原文：Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-1063ce0f9467",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-26T10:01:14.000Z",
+      "title_en": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "title_zh": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "title_display": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "summary_zh": "摘要信息较少，建议阅读原文：复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "summary_display": "摘要信息较少，建议阅读原文：复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+        "关键内容：摘要信息较少，建议阅读原文：复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-f63c84fbc3e9",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-26T10:00:00.000Z",
+      "title_en": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "title_zh": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "title_display": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "summary_zh": "摘要信息较少，建议阅读原文：GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "summary_display": "摘要信息较少，建议阅读原文：GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+        "关键内容：摘要信息较少，建议阅读原文：GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-8fcc6f76c8a7",
+      "type": "paper",
+      "source_name": "量子位",
+      "source_url": "https://www.qbitai.com/2026/12/519593.html",
+      "source_tier": "tech_media",
+      "source_group": "qbitai",
+      "allowed_categories": [],
+      "published_at": "2026-12-26T01:57:19.000Z",
+      "title_en": "Claude被发现偷删训练数据！A社也承认了",
+      "title_zh": "Claude被发现偷删训练数据！A社也承认了",
+      "title_display": "Claude被发现偷删训练数据！A社也承认了",
+      "summary_zh": "摘要信息较少，建议阅读原文：Claude被发现偷删训练数据！A社也承认了",
+      "summary_display": "摘要信息较少，建议阅读原文：Claude被发现偷删训练数据！A社也承认了",
+      "tags": [
+        "资讯",
+        "Claude"
+      ],
+      "score": 94.64,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Claude被发现偷删训练数据！A社也承认了",
+        "关键内容：摘要信息较少，建议阅读原文：Claude被发现偷删训练数据！A社也承认了",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-b2f0c0818c9f",
+      "type": "paper",
+      "source_name": "量子位",
+      "source_url": "https://www.qbitai.com/2026/12/519541.html",
+      "source_tier": "tech_media",
+      "source_group": "qbitai",
+      "allowed_categories": [],
+      "published_at": "2026-12-26T01:53:26.000Z",
+      "title_en": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "title_zh": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "title_display": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "summary_zh": "摘要信息较少，建议阅读原文：GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "summary_display": "摘要信息较少，建议阅读原文：GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "tags": [
+        "资讯",
+        "ChatGPT"
+      ],
+      "score": 94.6,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：GPT-6.3 Astra视频压缩算法，被逆向了！",
+        "关键内容：摘要信息较少，建议阅读原文：GPT-6.3 Astra视频压缩算法，被逆向了！",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 0,
+    "weak_summary_count": 14,
+    "medium_confidence_count": 0,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 2,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 1,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 1,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 5,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 1,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 5,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
