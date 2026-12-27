@@ -1,0 +1,1115 @@
+{
+  "version": "1.0",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T03:54:14.078Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-d3c3de79415b",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704652",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-26T01:00:00.000Z",
+        "title_en": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+        "title_zh": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+        "title_display": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+        "summary_zh": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "早报",
+          "AI 人工智能",
+          "OpenAI",
+          "SNK"
+        ],
+        "score": 143.86,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：系统、网络安全。",
+        "highlights_zh": [
+          "核心主题：早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+          "信息来源：爱范儿（2026/12/26）",
+          "入选说明：命中栏目关键词：系统、网络安全。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-de18cc5f69e2",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-27T11:00:00.000Z",
+        "title_en": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+        "title_zh": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+        "title_display": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+        "summary_zh": "摘要信息较少，建议阅读原文：Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+        "summary_display": "摘要信息较少，建议阅读原文：Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+        "tags": [],
+        "score": 119,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+          "信息来源：InfoQ 中文（2026/12/27）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-ffa8f5a1587c",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-27T10:00:00.000Z",
+        "title_en": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+        "title_zh": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+        "title_display": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+        "summary_display": "摘要信息较少，建议阅读原文：AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+        "tags": [],
+        "score": 114,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：服务器。",
+        "highlights_zh": [
+          "核心主题：AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+          "信息来源：InfoQ 中文（2026/12/27）",
+          "入选说明：命中栏目关键词：服务器。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-0759721370c3",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704211",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-24T05:37:32.000Z",
+        "title_en": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+        "title_zh": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+        "title_display": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+        "summary_zh": "从一人公司到睡大觉的一年 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "从一人公司到睡大觉的一年 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "产品",
+          "公司",
+          "agent",
+          "Anthropic",
+          "Claude Opus",
+          "OpenAI"
+        ],
+        "score": 112,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+          "信息来源：爱范儿（2026/12/24）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-019a5129df5a",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704626",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-27T03:00:43.000Z",
+        "title_en": "鸿蒙的第一个 1 亿，属于谁？",
+        "title_zh": "鸿蒙的第一个 1 亿，属于谁？",
+        "title_display": "鸿蒙的第一个 1 亿，属于谁？",
+        "summary_zh": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "人物",
+          "公司",
+          "商业",
+          "HarmonyOS",
+          "华为",
+          "鸿蒙"
+        ],
+        "score": 108.47,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：系统、操作系统。",
+        "highlights_zh": [
+          "核心主题：鸿蒙的第一个 1 亿，属于谁？",
+          "信息来源：爱范儿（2026/12/27）",
+          "入选说明：命中栏目关键词：系统、操作系统。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-96e29bd475ea",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-27/10755491.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-27T02:51:03.000Z",
+        "title_en": "国家推出30项举措促进民营经济高质量发展",
+        "title_zh": "国家推出30项举措促进民营经济高质量发展",
+        "title_display": "国家推出30项举措促进民营经济高质量发展",
+        "summary_zh": "央视网消息(新闻联播)：国家发展改革委、最高人民法院等七部门近日联合实施“法治护航民营经济”行动，出台30项务实举措，深入落实民营经济促进法。这批举措聚焦保障公平竞争、规范涉企执法、依法保护合法权益、完善投融资支持等七个方面。",
+        "summary_display": "央视网消息(新闻联播)：国家发展改革委、最高人民法院等七部门近日联合实施“法治护航民营经济”行动，出台30项务实举措，深入落实民营经济促进法。这批举措聚焦保障公平竞争、规范涉企执法、依法保护合法权益、完善投融资支持等七个方面。",
+        "tags": [],
+        "score": 95.37,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：融资。",
+        "highlights_zh": [
+          "核心主题：国家推出30项举措促进民营经济高质量发展",
+          "信息来源：中新网财经（2026/12/27）",
+          "入选说明：命中栏目关键词：融资。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-145fda293788",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-27/10755448.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-27T01:06:28.000Z",
+        "title_en": "南防铁路钦防段增建二线全线开通",
+        "title_zh": "南防铁路钦防段增建二线全线开通",
+        "title_display": "南防铁路钦防段增建二线全线开通",
+        "summary_zh": "中新网南宁12月27日电(黄有贤 罗婕 陈宙)12月26日5时32分，一列货运列车平稳驶过防城港北站普速场新铺设的股道。以此为标志，防城港北站改造工程圆满完成，南宁至防城港铁路钦州至防城港段增建二线(以下简称“钦防增建二线”)全线贯通，西部陆海新通道运输能力进一步提升。",
+        "summary_display": "中新网南宁12月27日电(黄有贤 罗婕 陈宙)12月26日5时32分，一列货运列车平稳驶过防城港北站普速场新铺设的股道。以此为标志，防城港北站改造工程圆满完成，南宁至防城港铁路钦州至防城港段增建二线(以下简称“钦防增建二线”)全线贯通，西部陆海新通道运输能力进一步提升。",
+        "tags": [],
+        "score": 94.32,
+        "category": "finance",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股。",
+        "highlights_zh": [
+          "核心主题：南防铁路钦防段增建二线全线开通",
+          "信息来源：中新网财经（2026/12/27）",
+          "入选说明：命中栏目关键词：股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-55ea973e6d35",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-27/10755509.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-27T03:44:02.000Z",
+        "title_en": "湖南“跨境贸易”加速跑 催生国际青年创业潮",
+        "title_zh": "湖南“跨境贸易”加速跑 催生国际青年创业潮",
+        "title_display": "湖南“跨境贸易”加速跑 催生国际青年创业潮",
+        "summary_zh": "中新社长沙12月27日电 题：湖南“跨境贸易”加速跑 催生国际青年创业潮",
+        "summary_display": "中新社长沙12月27日电 题：湖南“跨境贸易”加速跑 催生国际青年创业潮",
+        "tags": [],
+        "score": 87.9,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：湖南“跨境贸易”加速跑 催生国际青年创业潮",
+          "信息来源：中新网财经（2026/12/27）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-a91e129d5813",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-27/10755504.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-27T03:24:23.000Z",
+        "title_en": "涨价、爆单 这一行业月薪过万 急缺人",
+        "title_zh": "涨价、爆单 这一行业月薪过万 急缺人",
+        "title_display": "涨价、爆单 这一行业月薪过万 急缺人",
+        "summary_zh": "随着元旦、春节临近，家政市场迎来一年中的旺季。预约订单持续增长，不少家政公司通过涨时薪、加强跨省劳务协作等方式，保障节前用工稳定。家政员介绍，平常一个月能收入1万元左右，春节期间可以拿到约一万五千元。",
+        "summary_display": "随着元旦、春节临近，家政市场迎来一年中的旺季。预约订单持续增长，不少家政公司通过涨时薪、加强跨省劳务协作等方式，保障节前用工稳定。家政员介绍，平常一个月能收入1万元左右，春节期间可以拿到约一万五千元。",
+        "tags": [],
+        "score": 87.7,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：涨价、爆单 这一行业月薪过万 急缺人",
+          "信息来源：中新网财经（2026/12/27）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ac2e8bd85455",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-27/10755483.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-27T02:42:54.000Z",
+        "title_en": "2026中国经济回眸丨巩固“稳”的基础",
+        "title_zh": "2026中国经济回眸丨巩固“稳”的基础",
+        "title_display": "2026中国经济回眸丨巩固“稳”的基础",
+        "summary_zh": "“中国经济在复杂环境中保持了总体稳定的发展势头，这种‘稳’，本身就是全球的‘稀缺资源’和最宝贵的资产，特别是在当下动荡不安的世界经济当中显得尤为可贵。”",
+        "summary_display": "“中国经济在复杂环境中保持了总体稳定的发展势头，这种‘稳’，本身就是全球的‘稀缺资源’和最宝贵的资产，特别是在当下动荡不安的世界经济当中显得尤为可贵。”",
+        "tags": [],
+        "score": 87.29,
+        "category": "finance",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：2026中国经济回眸丨巩固“稳”的基础",
+          "信息来源：中新网财经（2026/12/27）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-75b2f1a9012f",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-27/10755498.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-27T03:03:27.000Z",
+        "title_en": "大批日本民众集会批评自卫队乱象 反对扩军修宪",
+        "title_zh": "大批日本民众集会批评自卫队乱象 反对扩军修宪",
+        "title_display": "大批日本民众集会批评自卫队乱象 反对扩军修宪",
+        "summary_zh": "26日，部分日本民众在东京新宿车站附近举行集会，批评日本自卫队霸凌事件等乱象。集会参加者表示，自卫队内部管理混乱，信息不透明。此外，日本政府不断增加防卫费、推动修宪，可能进一步加剧自卫队失控的风险。",
+        "summary_display": "26日，部分日本民众在东京新宿车站附近举行集会，批评日本自卫队霸凌事件等乱象。集会参加者表示，自卫队内部管理混乱，信息不透明。此外，日本政府不断增加防卫费、推动修宪，可能进一步加剧自卫队失控的风险。",
+        "tags": [],
+        "score": 95.49,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：大批日本民众集会批评自卫队乱象 反对扩军修宪",
+          "信息来源：中新网国际（2026/12/27）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-82a8c4705bd8",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-26/10755302.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-26T09:36:11.000Z",
+        "title_en": "日本新版“安保三文件”的三重危险转向（环球热点）",
+        "title_zh": "日本新版“安保三文件”的三重危险转向（环球热点）",
+        "title_display": "日本新版“安保三文件”的三重危险转向（环球热点）",
+        "summary_zh": "12月18日，日本政府内阁会议正式通过新版“安保三文件”(下称新版三文件)，即《国家安全保障战略》《国家防卫战略》及《防卫力量整备计划》，将防卫费增幅提到战后最高，强化进攻性军事力量，并称将研究引进核动力潜艇，引发日本国内舆论及国际各方高度警惕与强烈反对。",
+        "summary_display": "12月18日，日本政府内阁会议正式通过新版“安保三文件”(下称新版三文件)，即《国家安全保障战略》《国家防卫战略》及《防卫力量整备计划》，将防卫费增幅提到战后最高，强化进攻性军事力量，并称将研究引进核动力潜艇，引发日本国内舆论及国际各方高度警惕与强烈反对。",
+        "tags": [],
+        "score": 93.02,
+        "category": "world",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、日本。",
+        "highlights_zh": [
+          "核心主题：日本新版“安保三文件”的三重危险转向（环球热点）",
+          "信息来源：中新网国际（2026/12/26）",
+          "入选说明：命中栏目关键词：国际、日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-e2f0aaa57d80",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-26T09:01:21.000Z",
+        "title_en": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
+        "title_zh": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
+        "title_display": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
+        "summary_zh": "12月25日，商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问时重申，美国国会推动的相关立法严重干涉他国主权，严重破坏国际经贸秩序，严重冲击全球产供链稳定，严重阻碍科技普惠发展与良性竞争，对此坚决反对。美相关立法如若实施，必将引发国际产供链的巨大震荡和混乱，美方",
+        "summary_display": "12月25日，商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问时重申，美国国会推动的相关立法严重干涉他国主权，严重破坏国际经贸秩序，严重冲击全球产供链稳定，严重阻碍科技普惠发展与良性竞争，对此坚决反对。美相关立法如若实施，必将引发国际产供链的巨大震荡和混乱，美方",
+        "tags": [],
+        "score": 92.67,
+        "category": "world",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、美国。",
+        "highlights_zh": [
+          "核心主题：全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
+          "信息来源：中新网国际（2026/12/26）",
+          "入选说明：命中栏目关键词：国际、美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-bfe63212099f",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-27/10755428.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-26T22:01:32.000Z",
+        "title_en": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
+        "title_zh": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
+        "title_display": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
+        "summary_zh": "中新社阿斯塔纳12月26日电 (记者 单璐)哈萨克斯坦阿斯塔纳电视台26日援引哈国家统计局数据称，2026—2027学年，哈萨克斯坦高校新招收中国本科留学生1447人，同比增长约33%。在本学年新招收的本科留学生中，中国留学生人数位居第二，仅次于土库曼斯坦留学生人数。",
+        "summary_display": "中新社阿斯塔纳12月26日电 (记者 单璐)哈萨克斯坦阿斯塔纳电视台26日援引哈国家统计局数据称，2026—2027学年，哈萨克斯坦高校新招收中国本科留学生1447人，同比增长约33%。在本学年新招收的本科留学生中，中国留学生人数位居第二，仅次于土库曼斯坦留学生人数。",
+        "tags": [],
+        "score": 92.47,
+        "category": "world",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际。",
+        "highlights_zh": [
+          "核心主题：哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
+          "信息来源：中新网国际（2026/12/26）",
+          "入选说明：命中栏目关键词：国际。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-c95a6cd31415",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-27T03:35:47.000Z",
+        "title_en": "沙特拦截胡塞武装巡航导弹 造成2死24伤",
+        "title_zh": "沙特拦截胡塞武装巡航导弹 造成2死24伤",
+        "title_display": "沙特拦截胡塞武装巡航导弹 造成2死24伤",
+        "summary_zh": "中新社北京12月27日电 综合消息：沙特阿拉伯民防部门当地时间26日晚通报称，一枚也门胡塞武装向该国首都利雅得发射的巡航导弹被拦截，该事件造成2人死亡、24人受伤。也门胡塞武装27日称，沙特对该国首都萨那发动空袭。",
+        "summary_display": "中新社北京12月27日电 综合消息：沙特阿拉伯民防部门当地时间26日晚通报称，一枚也门胡塞武装向该国首都利雅得发射的巡航导弹被拦截，该事件造成2人死亡、24人受伤。也门胡塞武装27日称，沙特对该国首都萨那发动空袭。",
+        "tags": [],
+        "score": 87.82,
+        "category": "world",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：沙特拦截胡塞武装巡航导弹 造成2死24伤",
+          "信息来源：中新网国际（2026/12/27）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-726e77b2cdd8",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-26T15:42:31.000Z",
+        "title_en": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+        "title_zh": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+        "title_display": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+        "summary_display": "摘要信息较少，建议阅读原文：AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+        "tags": [],
+        "score": 80.68,
+        "category": "ai",
+        "confidence_score": 90,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+          "信息来源：InfoQ 中文（2026/12/26）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-f63c84fbc3e9",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-26T10:00:00.000Z",
+        "title_en": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+        "title_zh": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+        "title_display": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+        "summary_zh": "摘要信息较少，建议阅读原文：GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+        "summary_display": "摘要信息较少，建议阅读原文：GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+        "tags": [],
+        "score": 77.26,
+        "category": "ai",
+        "confidence_score": 86,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+          "信息来源：InfoQ 中文（2026/12/26）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-8fcc6f76c8a7",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/519593.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-26T01:57:19.000Z",
+        "title_en": "Claude被发现偷删训练数据！A社也承认了",
+        "title_zh": "Claude被发现偷删训练数据！A社也承认了",
+        "title_display": "Claude被发现偷删训练数据！A社也承认了",
+        "summary_zh": "摘要信息较少，建议阅读原文：Claude被发现偷删训练数据！A社也承认了",
+        "summary_display": "摘要信息较少，建议阅读原文：Claude被发现偷删训练数据！A社也承认了",
+        "tags": [
+          "资讯",
+          "Claude"
+        ],
+        "score": 72.43,
+        "category": "ai",
+        "confidence_score": 81,
+        "confidence_level": "medium",
+        "selection_reason": "命中栏目关键词：训练。",
+        "highlights_zh": [
+          "核心主题：Claude被发现偷删训练数据！A社也承认了",
+          "信息来源：量子位（2026/12/26）",
+          "入选说明：命中栏目关键词：训练。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source",
+          "borderline"
+        ]
+      },
+      {
+        "id": "news-8d60508ff1f6",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/519504.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-26T01:41:15.000Z",
+        "title_en": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+        "title_zh": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+        "title_display": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+        "summary_zh": "摘要信息较少，建议阅读原文：产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+        "summary_display": "摘要信息较少，建议阅读原文：产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+        "tags": [
+          "资讯",
+          "产业AI"
+        ],
+        "score": 72.27,
+        "category": "ai",
+        "confidence_score": 81,
+        "confidence_level": "medium",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+          "信息来源：量子位（2026/12/26）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source",
+          "borderline"
+        ]
+      },
+      {
+        "id": "news-ce903771fc37",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-26T11:00:00.000Z",
+        "title_en": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+        "title_zh": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+        "title_display": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+        "summary_zh": "摘要信息较少，建议阅读原文：Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+        "summary_display": "摘要信息较少，建议阅读原文：Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+        "tags": [],
+        "score": 69.86,
+        "category": "ai",
+        "confidence_score": 79,
+        "confidence_level": "medium",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+          "信息来源：InfoQ 中文（2026/12/26）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source",
+          "borderline"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-3dce98e6e24f",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-27/10755459.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-27T01:23:03.000Z",
+        "title_en": "中央气象台：全国大部天气晴好 西藏西部南部等地有降雪",
+        "title_zh": "中央气象台：全国大部天气晴好 西藏西部南部等地有降雪",
+        "title_display": "中央气象台：全国大部天气晴好 西藏西部南部等地有降雪",
+        "summary_zh": "中新网12月27日电 据中央气象台网站消息，昨日，全国大部降水稀少，新疆西部山区、山东半岛等地降雪较强。预计未来三天，新疆西部、西藏西部和南部等地部分地区将有较强降雪，关注对交通、农牧业、生产生活、旅游等的影响；27日，西藏、青海、内蒙古和南部海区仍有大风天气，关注对简易搭建物及",
+        "summary_display": "中新网12月27日电 据中央气象台网站消息，昨日，全国大部降水稀少，新疆西部山区、山东半岛等地降雪较强。预计未来三天，新疆西部、西藏西部和南部等地部分地区将有较强降雪，关注对交通、农牧业、生产生活、旅游等的影响；27日，西藏、青海、内蒙古和南部海区仍有大风天气，关注对简易搭建物及",
+        "tags": [],
+        "score": 102.49,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、天气。",
+        "highlights_zh": [
+          "核心主题：中央气象台：全国大部天气晴好 西藏西部南部等地有降雪",
+          "信息来源：中新网社会（2026/12/27）",
+          "入选说明：命中栏目关键词：交通、天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-2dcd1c6c3eaa",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-27/10755510.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-27T03:45:52.000Z",
+        "title_en": "（八闽千姿）从庙檐到航站楼：厦门高崎机场的城市记忆",
+        "title_zh": "（八闽千姿）从庙檐到航站楼：厦门高崎机场的城市记忆",
+        "title_display": "（八闽千姿）从庙檐到航站楼：厦门高崎机场的城市记忆",
+        "summary_zh": "摘要信息较少，建议阅读原文：（八闽千姿）从庙檐到航站楼：厦门高崎机场的城市记忆",
+        "summary_display": "摘要信息较少，建议阅读原文：（八闽千姿）从庙檐到航站楼：厦门高崎机场的城市记忆",
+        "tags": [],
+        "score": 95.92,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：城市。",
+        "highlights_zh": [
+          "核心主题：（八闽千姿）从庙檐到航站楼：厦门高崎机场的城市记忆",
+          "信息来源：中新网社会（2026/12/27）",
+          "入选说明：命中栏目关键词：城市。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-5191b589b20b",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-27/10755500.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-27T03:05:40.000Z",
+        "title_en": "第八批中国援巴巴多斯医疗队收获当地广泛赞誉——“最可靠的白衣卫士”",
+        "title_zh": "第八批中国援巴巴多斯医疗队收获当地广泛赞誉——“最可靠的白衣卫士”",
+        "title_display": "第八批中国援巴巴多斯医疗队收获当地广泛赞誉——“最可靠的白衣卫士”",
+        "summary_zh": "摘要信息较少，建议阅读原文：第八批中国援巴巴多斯医疗队收获当地广泛赞誉——“最可靠的白衣卫士”",
+        "summary_display": "摘要信息较少，建议阅读原文：第八批中国援巴巴多斯医疗队收获当地广泛赞誉——“最可靠的白衣卫士”",
+        "tags": [],
+        "score": 95.51,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：医疗。",
+        "highlights_zh": [
+          "核心主题：第八批中国援巴巴多斯医疗队收获当地广泛赞誉——“最可靠的白衣卫士”",
+          "信息来源：中新网社会（2026/12/27）",
+          "入选说明：命中栏目关键词：医疗。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-47d00686f1af",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-26/10755381.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-26T13:03:22.000Z",
+        "title_en": "云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员",
+        "title_zh": "云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员",
+        "title_display": "云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员",
+        "summary_zh": "中新网昆明12月26日电 (时文枝)2026年7月11日7时59分，云南省曲靖市富源县老厂镇沈珠公路K14+100M(老厂镇新堡村委会上普鲁村路段)发生一起道路交通事故，造成6人死亡，两车不同程度受损，直接经济损失达662.09万元。日前，云南省曲靖市应急管理局公布《曲靖富源“7",
+        "summary_display": "中新网昆明12月26日电 (时文枝)2026年7月11日7时59分，云南省曲靖市富源县老厂镇沈珠公路K14+100M(老厂镇新堡村委会上普鲁村路段)发生一起道路交通事故，造成6人死亡，两车不同程度受损，直接经济损失达662.09万元。日前，云南省曲靖市应急管理局公布《曲靖富源“7",
+        "tags": [],
+        "score": 95.09,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、应急。",
+        "highlights_zh": [
+          "核心主题：云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员",
+          "信息来源：中新网社会（2026/12/26）",
+          "入选说明：命中栏目关键词：交通、应急。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-7ebfa60859c9",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-26/10755397.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-26T13:01:18.000Z",
+        "title_en": "停航巡查、护航设施农业……各地全力应对寒潮 “多点发力”保安全保民生",
+        "title_zh": "停航巡查、护航设施农业……各地全力应对寒潮 “多点发力”保安全保民生",
+        "title_display": "停航巡查、护航设施农业……各地全力应对寒潮 “多点发力”保安全保民生",
+        "summary_zh": "央视网消息：12月26日和27日两天寒潮天气继续向东向南铺展。中央气象台26日晨继续发布寒潮蓝色预警：预计，当前至27日08时，我国东部部分地区气温将下降6—8℃，福建东部、广东东北部等地部分地区降温8—10℃，局地降温可达12℃以上。12月27日早晨，最低气温0℃线将南压至云南",
+        "summary_display": "央视网消息：12月26日和27日两天寒潮天气继续向东向南铺展。中央气象台26日晨继续发布寒潮蓝色预警：预计，当前至27日08时，我国东部部分地区气温将下降6—8℃，福建东部、广东东北部等地部分地区降温8—10℃，局地降温可达12℃以上。12月27日早晨，最低气温0℃线将南压至云南",
+        "tags": [],
+        "score": 95.07,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：民生、天气。",
+        "highlights_zh": [
+          "核心主题：停航巡查、护航设施农业……各地全力应对寒潮 “多点发力”保安全保民生",
+          "信息来源：中新网社会（2026/12/26）",
+          "入选说明：命中栏目关键词：民生、天气。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-de18cc5f69e2",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-27T11:00:00.000Z",
+      "title_en": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "title_zh": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "title_display": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "summary_zh": "摘要信息较少，建议阅读原文：Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "summary_display": "摘要信息较少，建议阅读原文：Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+        "关键内容：摘要信息较少，建议阅读原文：Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-ffa8f5a1587c",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-27T10:00:00.000Z",
+      "title_en": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "title_zh": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "title_display": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "summary_zh": "摘要信息较少，建议阅读原文：AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "summary_display": "摘要信息较少，建议阅读原文：AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+        "关键内容：摘要信息较少，建议阅读原文：AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-019a5129df5a",
+      "type": "paper",
+      "source_name": "爱范儿",
+      "source_url": "https://www.ifanr.com/1704626",
+      "source_tier": "tech_media",
+      "source_group": "ifanr",
+      "allowed_categories": [],
+      "published_at": "2026-12-27T03:00:43.000Z",
+      "title_en": "鸿蒙的第一个 1 亿，属于谁？",
+      "title_zh": "鸿蒙的第一个 1 亿，属于谁？",
+      "title_display": "鸿蒙的第一个 1 亿，属于谁？",
+      "summary_zh": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_display": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "tags": [
+        "人物",
+        "公司",
+        "商业",
+        "HarmonyOS",
+        "华为",
+        "鸿蒙"
+      ],
+      "score": 95.46,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：鸿蒙的第一个 1 亿，属于谁？",
+        "关键内容：一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": []
+    },
+    {
+      "id": "paper-d3bc2deae510",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-26T17:54:43.000Z",
+      "title_en": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+      "title_zh": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+      "title_display": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+      "summary_zh": "摘要信息较少，建议阅读原文：复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+      "summary_display": "摘要信息较少，建议阅读原文：复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+      "tags": [],
+      "score": 90,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+        "关键内容：摘要信息较少，建议阅读原文：复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-726e77b2cdd8",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-26T15:42:31.000Z",
+      "title_en": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "title_zh": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "title_display": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "summary_zh": "摘要信息较少，建议阅读原文：AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "summary_display": "摘要信息较少，建议阅读原文：AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "tags": [],
+      "score": 88.68,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+        "关键内容：摘要信息较少，建议阅读原文：AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 3,
+    "weak_summary_count": 13,
+    "medium_confidence_count": 3,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 2,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 3,
+        "weak_summary_count": 5,
+        "borderline_count": 3,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 2,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 4,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
