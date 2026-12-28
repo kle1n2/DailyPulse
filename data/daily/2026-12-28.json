@@ -1,0 +1,1081 @@
+{
+  "version": "1.0",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T04:20:37.787Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 4
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-d3c3de79415b",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704652",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-26T01:00:00.000Z",
+        "title_en": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+        "title_zh": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+        "title_display": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+        "summary_zh": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "早报",
+          "AI 人工智能",
+          "OpenAI",
+          "SNK"
+        ],
+        "score": 136,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：系统、网络安全。",
+        "highlights_zh": [
+          "核心主题：早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+          "信息来源：爱范儿（2026/12/26）",
+          "入选说明：命中栏目关键词：系统、网络安全。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-aa7c75e10829",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704735",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-28T04:02:15.000Z",
+        "title_en": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+        "title_zh": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+        "title_display": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+        "summary_zh": "Ling-3.3-flash拿下开源flash模型最高分41分 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "Ling-3.3-flash拿下开源flash模型最高分41分 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "公司",
+          "AI Agent",
+          "多模态",
+          "大语言模型"
+        ],
+        "score": 135.82,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：开源。",
+        "highlights_zh": [
+          "核心主题：花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+          "信息来源：爱范儿（2026/12/28）",
+          "入选说明：命中栏目关键词：开源。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-429dc694cc52",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704750",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-28T00:00:56.000Z",
+        "title_en": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+        "title_zh": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+        "title_display": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+        "summary_zh": "· 我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统 · SK 海力士提前量产 HBM4E，先推 8 层 32GB 版 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "· 我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统 · SK 海力士提前量产 HBM4E，先推 8 层 32GB 版 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "早报",
+          "OpenAI",
+          "人形机器人",
+          "具身智能",
+          "存储芯片",
+          "比亚迪"
+        ],
+        "score": 135.4,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：芯片、系统。",
+        "highlights_zh": [
+          "核心主题：早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+          "信息来源：爱范儿（2026/12/28）",
+          "入选说明：命中栏目关键词：芯片、系统。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-64a895dc48e0",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-28T11:15:36.000Z",
+        "title_en": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+        "title_zh": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+        "title_display": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+        "summary_zh": "摘要信息较少，建议阅读原文：为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+        "summary_display": "摘要信息较少，建议阅读原文：为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+        "tags": [],
+        "score": 131,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：系统。",
+        "highlights_zh": [
+          "核心主题：为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+          "信息来源：InfoQ 中文（2026/12/28）",
+          "入选说明：命中栏目关键词：系统。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-494366a6e8da",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1704707",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-28T02:00:38.000Z",
+        "title_en": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+        "title_zh": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+        "title_display": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+        "summary_zh": "让 AI 视频模型按需上岗 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "summary_display": "让 AI 视频模型按需上岗 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "tags": [
+          "AIGC",
+          "AI",
+          "筷子科技"
+        ],
+        "score": 122.6,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+          "信息来源：爱范儿（2026/12/28）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-5ef91d3ce8e5",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-28/10755802.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-28T02:18:40.000Z",
+        "title_en": "A股周一开盘：超4000只个股飘绿，三大指数集体低开",
+        "title_zh": "A股周一开盘：超4000只个股飘绿，三大指数集体低开",
+        "title_display": "A股周一开盘：超4000只个股飘绿，三大指数集体低开",
+        "summary_zh": "A股周一开盘：超4000只个股飘绿，三大指数集体低开；通信设备、房地产、半导体下跌；油气、银行上涨",
+        "summary_display": "A股周一开盘：超4000只个股飘绿，三大指数集体低开；通信设备、房地产、半导体下跌；油气、银行上涨",
+        "tags": [],
+        "score": 110.78,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股、银行。",
+        "highlights_zh": [
+          "核心主题：A股周一开盘：超4000只个股飘绿，三大指数集体低开",
+          "信息来源：中新网财经（2026/12/28）",
+          "入选说明：命中栏目关键词：股、A股、银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-e03f069401e0",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-28/10755879.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-28T03:50:53.000Z",
+        "title_en": "A股午评：小过山车日，超3100只个股飘绿，沪指、深指微跌，创业板指收涨",
+        "title_zh": "A股午评：小过山车日，超3100只个股飘绿，沪指、深指微跌，创业板指收涨",
+        "title_display": "A股午评：小过山车日，超3100只个股飘绿，沪指、深指微跌，创业板指收涨",
+        "summary_zh": "A股午评：小过山车日，超3100只个股飘绿，沪指、深指微跌，创业板指收涨；通信设备领涨，玻璃纤维、CPO大涨；贵金属、汽车、酒类下跌",
+        "summary_display": "A股午评：小过山车日，超3100只个股飘绿，沪指、深指微跌，创业板指收涨；通信设备领涨，玻璃纤维、CPO大涨；贵金属、汽车、酒类下跌",
+        "tags": [],
+        "score": 103.7,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：股、A股。",
+        "highlights_zh": [
+          "核心主题：A股午评：小过山车日，超3100只个股飘绿，沪指、深指微跌，创业板指收涨",
+          "信息来源：中新网财经（2026/12/28）",
+          "入选说明：命中栏目关键词：股、A股。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-9731706ccdcf",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-28/10755760.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-28T02:09:09.000Z",
+        "title_en": "12月28日央行开展560亿元隔夜逆回购操作",
+        "title_zh": "12月28日央行开展560亿元隔夜逆回购操作",
+        "title_display": "12月28日央行开展560亿元隔夜逆回购操作",
+        "summary_zh": "中新网12月28日电 据中国人民银行网站消息，2026年12月28日中国人民银行以固定利率、数量招标方式开展了560亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+        "summary_display": "中新网12月28日电 据中国人民银行网站消息，2026年12月28日中国人民银行以固定利率、数量招标方式开展了560亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+        "tags": [],
+        "score": 94.69,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：12月28日央行开展560亿元隔夜逆回购操作",
+          "信息来源：中新网财经（2026/12/28）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-1587b998a439",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-28/10755753.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-28T01:58:42.000Z",
+        "title_en": "12月28日人民币对美元中间价报6.7017 下调13个基点",
+        "title_zh": "12月28日人民币对美元中间价报6.7017 下调13个基点",
+        "title_display": "12月28日人民币对美元中间价报6.7017 下调13个基点",
+        "summary_zh": "中新网12月28日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月28日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7017元，下调13个基点。",
+        "summary_display": "中新网12月28日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月28日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7017元，下调13个基点。",
+        "tags": [],
+        "score": 94.58,
+        "category": "finance",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：12月28日人民币对美元中间价报6.7017 下调13个基点",
+          "信息来源：中新网财经（2026/12/28）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-5e8f5f85a65a",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-28/10755869.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2026-12-28T03:37:19.000Z",
+        "title_en": "圣农集团：把产业链“种”进乡村 让乡亲们在家门口端稳饭碗",
+        "title_zh": "圣农集团：把产业链“种”进乡村 让乡亲们在家门口端稳饭碗",
+        "title_display": "圣农集团：把产业链“种”进乡村 让乡亲们在家门口端稳饭碗",
+        "summary_zh": "中新网南平12月28日电 题：圣农集团：把产业链“种”进乡村 让乡亲们在家门口端稳饭碗",
+        "summary_display": "中新网南平12月28日电 题：圣农集团：把产业链“种”进乡村 让乡亲们在家门口端稳饭碗",
+        "tags": [],
+        "score": 87.57,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：圣农集团：把产业链“种”进乡村 让乡亲们在家门口端稳饭碗",
+          "信息来源：中新网财经（2026/12/28）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-64c2fd1cef3a",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-28/10755747.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-28T00:49:24.000Z",
+        "title_en": "格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”",
+        "title_zh": "格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”",
+        "title_display": "格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”",
+        "summary_zh": "中新网12月28日电 据丹麦《政治报》当地时间27日报道，在格陵兰岛归属问题引发的紧张局势期间，格陵兰岛自治政府总理延斯-弗雷德里克·尼尔森曾四次拒绝美国总统特朗普的通话请求。",
+        "summary_display": "中新网12月28日电 据丹麦《政治报》当地时间27日报道，在格陵兰岛归属问题引发的紧张局势期间，格陵兰岛自治政府总理延斯-弗雷德里克·尼尔森曾四次拒绝美国总统特朗普的通话请求。",
+        "tags": [],
+        "score": 101.89,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国、欧洲。",
+        "highlights_zh": [
+          "核心主题：格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”",
+          "信息来源：中新网国际（2026/12/28）",
+          "入选说明：命中栏目关键词：美国、欧洲。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ab45ce16410a",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-28/10755755.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-28T02:39:37.000Z",
+        "title_en": "苏丹指控埃塞俄比亚实施“侵略” 召回驻埃塞大使",
+        "title_zh": "苏丹指控埃塞俄比亚实施“侵略” 召回驻埃塞大使",
+        "title_display": "苏丹指控埃塞俄比亚实施“侵略” 召回驻埃塞大使",
+        "summary_zh": "中新社北京12月28日电 喀土穆消息：苏丹国防部长哈桑·卡布伦当地时间27日表示，该国已掌握足够证据认定埃塞俄比亚对苏丹实施了“侵略”。同日，苏丹外交部召回驻埃塞俄比亚大使。",
+        "summary_display": "中新社北京12月28日电 喀土穆消息：苏丹国防部长哈桑·卡布伦当地时间27日表示，该国已掌握足够证据认定埃塞俄比亚对苏丹实施了“侵略”。同日，苏丹外交部召回驻埃塞俄比亚大使。",
+        "tags": [],
+        "score": 94.99,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：外交。",
+        "highlights_zh": [
+          "核心主题：苏丹指控埃塞俄比亚实施“侵略” 召回驻埃塞大使",
+          "信息来源：中新网国际（2026/12/28）",
+          "入选说明：命中栏目关键词：外交。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-37247ffe7e50",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-28/10755800.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-28T02:11:21.000Z",
+        "title_en": "与高市早苗会谈20分钟 日本文部科学大臣宣布已递交辞呈",
+        "title_zh": "与高市早苗会谈20分钟 日本文部科学大臣宣布已递交辞呈",
+        "title_display": "与高市早苗会谈20分钟 日本文部科学大臣宣布已递交辞呈",
+        "summary_zh": "中新网12月28日电 据日本广播协会(NHK)报道，当地时间28日，日本文部科学大臣关芳弘向首相高市早苗递交辞呈。",
+        "summary_display": "中新网12月28日电 据日本广播协会(NHK)报道，当地时间28日，日本文部科学大臣关芳弘向首相高市早苗递交辞呈。",
+        "tags": [],
+        "score": 94.71,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：与高市早苗会谈20分钟 日本文部科学大臣宣布已递交辞呈",
+          "信息来源：中新网国际（2026/12/28）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-871947cde747",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-28/10755769.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-28T01:58:52.000Z",
+        "title_en": "日本“海外拜鬼”露出认知战獠牙",
+        "title_zh": "日本“海外拜鬼”露出认知战獠牙",
+        "title_display": "日本“海外拜鬼”露出认知战獠牙",
+        "summary_zh": "日本在海外的“拜鬼”行径近年来愈发张狂，其本质是有组织、系统性地推进一场海外历史认知战，对其他国家展开系统性渗透，这些渗透动作与日本海外军事部署同步，危害极大",
+        "summary_display": "日本在海外的“拜鬼”行径近年来愈发张狂，其本质是有组织、系统性地推进一场海外历史认知战，对其他国家展开系统性渗透，这些渗透动作与日本海外军事部署同步，危害极大",
+        "tags": [],
+        "score": 94.58,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：日本。",
+        "highlights_zh": [
+          "核心主题：日本“海外拜鬼”露出认知战獠牙",
+          "信息来源：中新网国际（2026/12/28）",
+          "入选说明：命中栏目关键词：日本。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-5a9a7c6be9a2",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2026-12-27T23:45:52.000Z",
+        "title_en": "特朗普：古巴拥有并正在生产导弹和无人机",
+        "title_zh": "特朗普：古巴拥有并正在生产导弹和无人机",
+        "title_display": "特朗普：古巴拥有并正在生产导弹和无人机",
+        "summary_zh": "中新网12月28日电 据美国福克斯新闻网当地时间27日报道，美国总统特朗普表示，古巴拥有并正在生产导弹和无人机。",
+        "summary_display": "中新网12月28日电 据美国福克斯新闻网当地时间27日报道，美国总统特朗普表示，古巴拥有并正在生产导弹和无人机。",
+        "tags": [],
+        "score": 93.25,
+        "category": "world",
+        "confidence_score": 98,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：特朗普：古巴拥有并正在生产导弹和无人机",
+          "信息来源：中新网国际（2026/12/27）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-5560a457d96e",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/E31vw6hU1RLvEwPOGBQP",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-28T10:50:43.000Z",
+        "title_en": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+        "title_zh": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+        "title_display": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+        "summary_zh": "摘要信息较少，建议阅读原文：海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+        "summary_display": "摘要信息较少，建议阅读原文：海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+        "tags": [],
+        "score": 80,
+        "category": "ai",
+        "confidence_score": 89,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+          "信息来源：InfoQ 中文（2026/12/28）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-49d00ae51089",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/wqtuJFsx5KqFuyzqmEvI",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-28T10:45:38.000Z",
+        "title_en": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+        "title_zh": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+        "title_display": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+        "summary_zh": "摘要信息较少，建议阅读原文：浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+        "summary_display": "摘要信息较少，建议阅读原文：浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+        "tags": [],
+        "score": 80,
+        "category": "ai",
+        "confidence_score": 89,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+          "信息来源：InfoQ 中文（2026/12/28）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-564ddf703baa",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/519778.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-27T04:32:38.000Z",
+        "title_en": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+        "title_zh": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+        "title_display": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+        "summary_zh": "摘要信息较少，建议阅读原文：237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+        "summary_display": "摘要信息较少，建议阅读原文：237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+        "tags": [
+          "资讯",
+          "首页轮播",
+          "OpenAI",
+          "纯代码"
+        ],
+        "score": 73.72,
+        "category": "ai",
+        "confidence_score": 83,
+        "confidence_level": "medium",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+          "信息来源：量子位（2026/12/27）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source",
+          "borderline"
+        ]
+      },
+      {
+        "id": "news-5eabffcba495",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2026/12/519757.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2026-12-27T02:15:14.000Z",
+        "title_en": "原来OpenAI找到了数学猜想的万能钥匙！",
+        "title_zh": "原来OpenAI找到了数学猜想的万能钥匙！",
+        "title_display": "原来OpenAI找到了数学猜想的万能钥匙！",
+        "summary_zh": "摘要信息较少，建议阅读原文：原来OpenAI找到了数学猜想的万能钥匙！",
+        "summary_display": "摘要信息较少，建议阅读原文：原来OpenAI找到了数学猜想的万能钥匙！",
+        "tags": [
+          "资讯",
+          "首页轮播",
+          "AI for math",
+          "OpenAI",
+          "数学"
+        ],
+        "score": 72.35,
+        "category": "ai",
+        "confidence_score": 81,
+        "confidence_level": "medium",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：原来OpenAI找到了数学猜想的万能钥匙！",
+          "信息来源：量子位（2026/12/27）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source",
+          "borderline"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-9158390a0802",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-28/10755743.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-28T00:30:16.000Z",
+        "title_en": "中东部气温回升昼夜温差加大 新疆西藏等地警惕较强降雪",
+        "title_zh": "中东部气温回升昼夜温差加大 新疆西藏等地警惕较强降雪",
+        "title_display": "中东部气温回升昼夜温差加大 新疆西藏等地警惕较强降雪",
+        "summary_zh": "中国天气网讯 今明天(12月28日至29日)，我国中东部大部地区以晴为主，气温逐步回升，仅在新疆、西藏等部分地区有较强降雪。受静稳天气影响，华北、黄淮等地能见度转差。低能见度、道路湿滑天气出行需注意交通安全，气温回升昼夜温差加大，注意调整着装谨防感冒。",
+        "summary_display": "中国天气网讯 今明天(12月28日至29日)，我国中东部大部地区以晴为主，气温逐步回升，仅在新疆、西藏等部分地区有较强降雪。受静稳天气影响，华北、黄淮等地能见度转差。低能见度、道路湿滑天气出行需注意交通安全，气温回升昼夜温差加大，注意调整着装谨防感冒。",
+        "tags": [],
+        "score": 101.7,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、天气。",
+        "highlights_zh": [
+          "核心主题：中东部气温回升昼夜温差加大 新疆西藏等地警惕较强降雪",
+          "信息来源：中新网社会（2026/12/28）",
+          "入选说明：命中栏目关键词：交通、天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-25c37e46240c",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-28/10755738.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-28T00:21:34.000Z",
+        "title_en": "未来三天全国大部天气晴好 31日起寒潮影响中东部大部",
+        "title_zh": "未来三天全国大部天气晴好 31日起寒潮影响中东部大部",
+        "title_display": "未来三天全国大部天气晴好 31日起寒潮影响中东部大部",
+        "summary_zh": "中新网12月28日电 据中央气象台网站消息，昨日，全国大部降水稀少，新疆、西藏、黑龙江、吉林等地降雪较强。预计28日至29日，新疆西部、西藏西部和南部多降雪，高海拔山区局地有大暴雪，关注强降雪对交通、农牧业、生产生活、旅游等的影响。关注31日起中东部地区冷空气过程。",
+        "summary_display": "中新网12月28日电 据中央气象台网站消息，昨日，全国大部降水稀少，新疆、西藏、黑龙江、吉林等地降雪较强。预计28日至29日，新疆西部、西藏西部和南部多降雪，高海拔山区局地有大暴雪，关注强降雪对交通、农牧业、生产生活、旅游等的影响。关注31日起中东部地区冷空气过程。",
+        "tags": [],
+        "score": 101.61,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、天气。",
+        "highlights_zh": [
+          "核心主题：未来三天全国大部天气晴好 31日起寒潮影响中东部大部",
+          "信息来源：中新网社会（2026/12/28）",
+          "入选说明：命中栏目关键词：交通、天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-cbe477937093",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-28/10755726.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-27T23:35:35.000Z",
+        "title_en": "今明天北京以晴为主气温有所回升 后天西部北部将迎弱降雪",
+        "title_zh": "今明天北京以晴为主气温有所回升 后天西部北部将迎弱降雪",
+        "title_display": "今明天北京以晴为主气温有所回升 后天西部北部将迎弱降雪",
+        "summary_zh": "中国天气网讯 今明两天(12月28日至29日)，北京以晴为主，最高气温仍将有所回升，但最低气温持续低迷，早晚寒意突出。此外，明天夜间起北京云量将逐渐增多，后天夜间西部、北部有小雪或零星小雪，需注意交通安全。",
+        "summary_display": "中国天气网讯 今明两天(12月28日至29日)，北京以晴为主，最高气温仍将有所回升，但最低气温持续低迷，早晚寒意突出。此外，明天夜间起北京云量将逐渐增多，后天夜间西部、北部有小雪或零星小雪，需注意交通安全。",
+        "tags": [],
+        "score": 101.15,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：交通、天气。",
+        "highlights_zh": [
+          "核心主题：今明天北京以晴为主气温有所回升 后天西部北部将迎弱降雪",
+          "信息来源：中新网社会（2026/12/27）",
+          "入选说明：命中栏目关键词：交通、天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ac4064b73c8a",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-28/10755874.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-28T03:44:33.000Z",
+        "title_en": "中东部先回温后迎跨年寒潮 气温起伏剧烈",
+        "title_zh": "中东部先回温后迎跨年寒潮 气温起伏剧烈",
+        "title_display": "中东部先回温后迎跨年寒潮 气温起伏剧烈",
+        "summary_zh": "中国天气网讯 未来三天(12月28日至30日)，中东部最高气温将持续回升，但最低气温仍然低迷，白天与早晚的体感差异明显。12月31日至1月2日，新一轮寒潮天气将来袭，中东部将再度由偏暖转为偏冷，部分地区降温剧烈，需及时增添衣物。",
+        "summary_display": "中国天气网讯 未来三天(12月28日至30日)，中东部最高气温将持续回升，但最低气温仍然低迷，白天与早晚的体感差异明显。12月31日至1月2日，新一轮寒潮天气将来袭，中东部将再度由偏暖转为偏冷，部分地区降温剧烈，需及时增添衣物。",
+        "tags": [],
+        "score": 95.64,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：天气。",
+        "highlights_zh": [
+          "核心主题：中东部先回温后迎跨年寒潮 气温起伏剧烈",
+          "信息来源：中新网社会（2026/12/28）",
+          "入选说明：命中栏目关键词：天气。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-64231d9d9486",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-28/10755854.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2026-12-28T03:09:47.000Z",
+        "title_en": "地下管网织密民生脉 长春把“暖意”送到百姓家",
+        "title_zh": "地下管网织密民生脉 长春把“暖意”送到百姓家",
+        "title_display": "地下管网织密民生脉 长春把“暖意”送到百姓家",
+        "summary_zh": "中新网长春12月28日电 题：地下管网织密民生脉 长春把“暖意”送到百姓家",
+        "summary_display": "中新网长春12月28日电 题：地下管网织密民生脉 长春把“暖意”送到百姓家",
+        "tags": [],
+        "score": 95.29,
+        "category": "society",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：民生。",
+        "highlights_zh": [
+          "核心主题：地下管网织密民生脉 长春把“暖意”送到百姓家",
+          "信息来源：中新网社会（2026/12/28）",
+          "入选说明：命中栏目关键词：民生。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-b95a063230fe",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-28T12:00:00.000Z",
+      "title_en": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+      "title_zh": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+      "title_display": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+      "summary_zh": "摘要信息较少，建议阅读原文：亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+      "summary_display": "摘要信息较少，建议阅读原文：亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+        "关键内容：摘要信息较少，建议阅读原文：亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-64a895dc48e0",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-28T11:15:36.000Z",
+      "title_en": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+      "title_zh": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+      "title_display": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+      "summary_zh": "摘要信息较少，建议阅读原文：为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+      "summary_display": "摘要信息较少，建议阅读原文：为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+        "关键内容：摘要信息较少，建议阅读原文：为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-5560a457d96e",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/E31vw6hU1RLvEwPOGBQP",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-28T10:50:43.000Z",
+      "title_en": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+      "title_zh": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+      "title_display": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+      "summary_zh": "摘要信息较少，建议阅读原文：海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+      "summary_display": "摘要信息较少，建议阅读原文：海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+        "关键内容：摘要信息较少，建议阅读原文：海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-49d00ae51089",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/wqtuJFsx5KqFuyzqmEvI",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2026-12-28T10:45:38.000Z",
+      "title_en": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+      "title_zh": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+      "title_display": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+      "summary_zh": "摘要信息较少，建议阅读原文：浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+      "summary_display": "摘要信息较少，建议阅读原文：浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+        "关键内容：摘要信息较少，建议阅读原文：浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-aa7c75e10829",
+      "type": "paper",
+      "source_name": "爱范儿",
+      "source_url": "https://www.ifanr.com/1704735",
+      "source_tier": "tech_media",
+      "source_group": "ifanr",
+      "allowed_categories": [],
+      "published_at": "2026-12-28T04:02:15.000Z",
+      "title_en": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+      "title_zh": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+      "title_display": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+      "summary_zh": "Ling-3.3-flash拿下开源flash模型最高分41分 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_display": "Ling-3.3-flash拿下开源flash模型最高分41分 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "tags": [
+        "公司",
+        "AI Agent",
+        "多模态",
+        "大语言模型"
+      ],
+      "score": 95.82,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+        "关键内容：Ling-3.3-flash拿下开源flash模型最高分41分 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": []
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 4,
+        "target": 5,
+        "ratio": 0.8,
+        "status": "partial"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 2,
+    "weak_summary_count": 9,
+    "medium_confidence_count": 2,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 1,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 4,
+        "medium_confidence_count": 2,
+        "weak_summary_count": 4,
+        "borderline_count": 2,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 4
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 4,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 24,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 4,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
