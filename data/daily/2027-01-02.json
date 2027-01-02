@@ -1,0 +1,1103 @@
+{
+  "version": "1.0",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T04:32:04.160Z",
+  "constraints": {
+    "category_targets": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "paper_target_min": 3,
+    "paper_target_max": 5
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "技术前沿",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "finance",
+      "label": "产业财经",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "world",
+      "label": "国际要闻",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "ai",
+      "label": "AI 焦点",
+      "target": 5,
+      "available": 5
+    },
+    {
+      "id": "society",
+      "label": "社会热点",
+      "target": 5,
+      "available": 5
+    }
+  ],
+  "news": {
+    "technology": [
+      {
+        "id": "news-b665321b1e5f",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2027/01/520632.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2027-01-01T14:33:22.000Z",
+        "title_en": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+        "title_zh": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+        "title_display": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+        "summary_zh": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+        "summary_display": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+        "tags": [
+          "资讯",
+          "爱思科技"
+        ],
+        "score": 127.61,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：编程。",
+        "highlights_zh": [
+          "核心主题：爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+          "信息来源：量子位（2027/1/1）",
+          "入选说明：命中栏目关键词：编程。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-49591489e57e",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2027-01-02T11:00:00.000Z",
+        "title_en": "AI 系统测试：新场景下的同源技术",
+        "title_zh": "AI 系统测试：新场景下的同源技术",
+        "title_display": "AI 系统测试：新场景下的同源技术",
+        "summary_zh": "摘要信息较少，建议阅读原文：AI 系统测试：新场景下的同源技术",
+        "summary_display": "摘要信息较少，建议阅读原文：AI 系统测试：新场景下的同源技术",
+        "tags": [],
+        "score": 118,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：系统、技术。",
+        "highlights_zh": [
+          "核心主题：AI 系统测试：新场景下的同源技术",
+          "信息来源：InfoQ 中文（2027/1/2）",
+          "入选说明：命中栏目关键词：系统、技术。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-17ad323cc24b",
+        "type": "news",
+        "source_name": "爱范儿",
+        "source_url": "https://www.ifanr.com/1705509",
+        "source_tier": "tech_media",
+        "source_group": "ifanr",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2026-12-31T00:13:44.000Z",
+        "title_en": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+        "title_zh": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+        "title_display": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+        "summary_zh": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50% #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：if",
+        "summary_display": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50% #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：if",
+        "tags": [
+          "早报",
+          "Anthropic",
+          "Claude",
+          "人形机器人",
+          "华为",
+          "豆包"
+        ],
+        "score": 107,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+          "信息来源：爱范儿（2026/12/31）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-f0f05e8137e4",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2027/01/520603.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai",
+          "technology"
+        ],
+        "published_at": "2027-01-01T08:22:55.000Z",
+        "title_en": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+        "title_zh": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+        "title_display": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+        "summary_zh": "摘要信息较少，建议阅读原文：一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+        "summary_display": "摘要信息较少，建议阅读原文：一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+        "tags": [
+          "资讯"
+        ],
+        "score": 106.91,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：开源、代码。",
+        "highlights_zh": [
+          "核心主题：一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+          "信息来源：量子位（2027/1/1）",
+          "入选说明：命中栏目关键词：开源、代码。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-04ad7401bdeb",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "technology",
+          "ai"
+        ],
+        "published_at": "2027-01-02T10:00:00.000Z",
+        "title_en": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "title_zh": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "title_display": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "summary_zh": "摘要信息较少，建议阅读原文：Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "summary_display": "摘要信息较少，建议阅读原文：Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "tags": [],
+        "score": 102,
+        "category": "technology",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：平台。",
+        "highlights_zh": [
+          "核心主题：Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+          "信息来源：InfoQ 中文（2027/1/2）",
+          "入选说明：命中栏目关键词：平台。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "id": "news-996fa6516127",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2027-01-02T01:19:39.000Z",
+        "title_en": "1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
+        "title_zh": "1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
+        "title_display": "1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
+        "summary_zh": "工商银行、农业银行、中国银行等多家银行日前发布个人消费贷款贴息实施细则，从1月1日起，居民申请个人消费贷款和信用卡分期业务，符合贴息条件的消费可以享受最长1年的财政贴息。贴息比例为年化1个百分点。已经签署过相关贴息服务协议的客户，不需要重新签订协议。",
+        "summary_display": "工商银行、农业银行、中国银行等多家银行日前发布个人消费贷款贴息实施细则，从1月1日起，居民申请个人消费贷款和信用卡分期业务，符合贴息条件的消费可以享受最长1年的财政贴息。贴息比例为年化1个百分点。已经签署过相关贴息服务协议的客户，不需要重新签订协议。",
+        "tags": [],
+        "score": 94.08,
+        "category": "finance",
+        "confidence_score": 99,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：银行。",
+        "highlights_zh": [
+          "核心主题：1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
+          "信息来源：中新网财经（2027/1/2）",
+          "入选说明：命中栏目关键词：银行。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-30866c127be8",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2027/01-02/10758877.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2027-01-02T04:09:30.000Z",
+        "title_en": "三部门联合印发《网络交易小程序平台合规经营指引》",
+        "title_zh": "三部门联合印发《网络交易小程序平台合规经营指引》",
+        "title_display": "三部门联合印发《网络交易小程序平台合规经营指引》",
+        "summary_zh": "中新网1月2日电 据“市说新语”微信公众号消息，日前，市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》(以下简称《指引》)，为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。",
+        "summary_display": "中新网1月2日电 据“市说新语”微信公众号消息，日前，市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》(以下简称《指引》)，为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。",
+        "tags": [],
+        "score": 87.77,
+        "category": "finance",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：三部门联合印发《网络交易小程序平台合规经营指引》",
+          "信息来源：中新网财经（2027/1/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-865024ddfc83",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2027-01-02T02:52:21.000Z",
+        "title_en": "（经济观察）国际美妆品牌入华 海南试点辟新路",
+        "title_zh": "（经济观察）国际美妆品牌入华 海南试点辟新路",
+        "title_display": "（经济观察）国际美妆品牌入华 海南试点辟新路",
+        "summary_zh": "中新社海口1月2日电 (记者 王子谦)自2027年1月1日起，海南自贸港开展为期两年的优化离岛免税进口化妆品注册备案试点。业内人士认为，此举为国际美妆品牌进入中国市场开辟新路径，也释放出海南加速培育首发经济的强烈信号。",
+        "summary_display": "中新社海口1月2日电 (记者 王子谦)自2027年1月1日起，海南自贸港开展为期两年的优化离岛免税进口化妆品注册备案试点。业内人士认为，此举为国际美妆品牌进入中国市场开辟新路径，也释放出海南加速培育首发经济的强烈信号。",
+        "tags": [],
+        "score": 87,
+        "category": "finance",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：（经济观察）国际美妆品牌入华 海南试点辟新路",
+          "信息来源：中新网财经（2027/1/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-ec97ded72034",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2027/01-02/10758859.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2027-01-02T02:09:28.000Z",
+        "title_en": "地面低空太空三层布局 长春新一代通信网迭代成型",
+        "title_zh": "地面低空太空三层布局 长春新一代通信网迭代成型",
+        "title_display": "地面低空太空三层布局 长春新一代通信网迭代成型",
+        "summary_zh": "中新网长春1月2日电 题：地面低空太空三层布局 长春新一代通信网迭代成型",
+        "summary_display": "中新网长春1月2日电 题：地面低空太空三层布局 长春新一代通信网迭代成型",
+        "tags": [],
+        "score": 86.57,
+        "category": "finance",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：地面低空太空三层布局 长春新一代通信网迭代成型",
+          "信息来源：中新网财经（2027/1/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-8205a85ea130",
+        "type": "news",
+        "source_name": "中新网财经",
+        "source_url": "https://www.chinanews.com.cn/cj/2027/01-02/10758857.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "finance"
+        ],
+        "published_at": "2027-01-02T02:06:14.000Z",
+        "title_en": "海口空港综合保税区扩区开工 拓展“修全球飞机”产业空间",
+        "title_zh": "海口空港综合保税区扩区开工 拓展“修全球飞机”产业空间",
+        "title_display": "海口空港综合保税区扩区开工 拓展“修全球飞机”产业空间",
+        "summary_zh": "中新网海口1月2日电 (曹柳)海口空港综合保税区扩区建设项目1日开工，为保税维修、航材贸易等重点业态集聚发展与深度融合提供载体支撑，为“修全球飞机”提供更大空间。",
+        "summary_display": "中新网海口1月2日电 (曹柳)海口空港综合保税区扩区建设项目1日开工，为保税维修、航材贸易等重点业态集聚发展与深度融合提供载体支撑，为“修全球飞机”提供更大空间。",
+        "tags": [],
+        "score": 86.54,
+        "category": "finance",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：海口空港综合保税区扩区开工 拓展“修全球飞机”产业空间",
+          "信息来源：中新网财经（2027/1/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "world": [
+      {
+        "id": "news-399024722e36",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2027/01-02/10758858.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2027-01-02T01:56:41.000Z",
+        "title_en": "伊朗谴责美以军事袭击“公然违反国际法”",
+        "title_zh": "伊朗谴责美以军事袭击“公然违反国际法”",
+        "title_display": "伊朗谴责美以军事袭击“公然违反国际法”",
+        "summary_zh": "中新网1月2日电 综合外媒报道，伊朗常驻联合国代表团谴责美国和以色列对伊朗的军事袭击“公然违反国际法”。",
+        "summary_display": "中新网1月2日电 综合外媒报道，伊朗常驻联合国代表团谴责美国和以色列对伊朗的军事袭击“公然违反国际法”。",
+        "tags": [],
+        "score": 110.45,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：国际、美国、联合国。",
+        "highlights_zh": [
+          "核心主题：伊朗谴责美以军事袭击“公然违反国际法”",
+          "信息来源：中新网国际（2027/1/2）",
+          "入选说明：命中栏目关键词：国际、美国、联合国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-22efd095a579",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2027/01-02/10758901.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2027-01-02T04:15:44.000Z",
+        "title_en": "伊朗伊斯兰革命卫队：摧毁以色列国防部建筑",
+        "title_zh": "伊朗伊斯兰革命卫队：摧毁以色列国防部建筑",
+        "title_display": "伊朗伊斯兰革命卫队：摧毁以色列国防部建筑",
+        "summary_zh": "中新网1月2日电 据法新社最新消息，伊朗伊斯兰革命卫队表示，已对中东地区的美军基地以及以色列国防部建筑发动了打击，袭击了位于以色列、科威特、沙特阿拉伯、卡塔尔和阿联酋的相关目标。",
+        "summary_display": "中新网1月2日电 据法新社最新消息，伊朗伊斯兰革命卫队表示，已对中东地区的美军基地以及以色列国防部建筑发动了打击，袭击了位于以色列、科威特、沙特阿拉伯、卡塔尔和阿联酋的相关目标。",
+        "tags": [],
+        "score": 95.84,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：中东。",
+        "highlights_zh": [
+          "核心主题：伊朗伊斯兰革命卫队：摧毁以色列国防部建筑",
+          "信息来源：中新网国际（2027/1/2）",
+          "入选说明：命中栏目关键词：中东。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-377482a8b238",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2027/01-02/10758897.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2027-01-02T04:06:03.000Z",
+        "title_en": "伊朗称打击中东多国美军基地",
+        "title_zh": "伊朗称打击中东多国美军基地",
+        "title_display": "伊朗称打击中东多国美军基地",
+        "summary_zh": "伊朗伊斯兰革命卫队2日发表声明称，伊朗打击了位于科威特、沙特阿拉伯、卡塔尔和阿联酋的美军基地。",
+        "summary_display": "伊朗伊斯兰革命卫队2日发表声明称，伊朗打击了位于科威特、沙特阿拉伯、卡塔尔和阿联酋的美军基地。",
+        "tags": [],
+        "score": 95.74,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：中东。",
+        "highlights_zh": [
+          "核心主题：伊朗称打击中东多国美军基地",
+          "信息来源：中新网国际（2027/1/2）",
+          "入选说明：命中栏目关键词：中东。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-31106d934d7c",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2027/01-02/10758823.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2027-01-02T03:46:52.000Z",
+        "title_en": "美以对伊朗发动新一轮军事打击",
+        "title_zh": "美以对伊朗发动新一轮军事打击",
+        "title_display": "美以对伊朗发动新一轮军事打击",
+        "summary_zh": "中新社华盛顿1月1日电 美东时间2027年1月1日晚，美国总统特朗普在社交媒体上发表声明称，美国对伊朗发动新一轮导弹和无人机打击。以色列军方亦证实，以国防军与美军针对伊朗境内目标发起联合军事打击。",
+        "summary_display": "中新社华盛顿1月1日电 美东时间2027年1月1日晚，美国总统特朗普在社交媒体上发表声明称，美国对伊朗发动新一轮导弹和无人机打击。以色列军方亦证实，以国防军与美军针对伊朗境内目标发起联合军事打击。",
+        "tags": [],
+        "score": 95.55,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：美以对伊朗发动新一轮军事打击",
+          "信息来源：中新网国际（2027/1/2）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-dc92e8ca490d",
+        "type": "news",
+        "source_name": "中新网国际",
+        "source_url": "https://www.chinanews.com.cn/gj/2027/01-02/10758874.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "world"
+        ],
+        "published_at": "2027-01-02T02:28:25.000Z",
+        "title_en": "特朗普：美国和以色列对伊朗发动的军事行动“远未结束”",
+        "title_zh": "特朗普：美国和以色列对伊朗发动的军事行动“远未结束”",
+        "title_display": "特朗普：美国和以色列对伊朗发动的军事行动“远未结束”",
+        "summary_zh": "当地时间1月1日晚，美国总统特朗普在接受采访时表示，美国和以色列对伊朗发动的军事行动“远未结束”，并称此次军事行动将持续很长时间，“无论付出什么代价”。",
+        "summary_display": "当地时间1月1日晚，美国总统特朗普在接受采访时表示，美国和以色列对伊朗发动的军事行动“远未结束”，并称此次军事行动将持续很长时间，“无论付出什么代价”。",
+        "tags": [],
+        "score": 94.76,
+        "category": "world",
+        "confidence_score": 100,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：美国。",
+        "highlights_zh": [
+          "核心主题：特朗普：美国和以色列对伊朗发动的军事行动“远未结束”",
+          "信息来源：中新网国际（2027/1/2）",
+          "入选说明：命中栏目关键词：美国。"
+        ],
+        "quality_flags": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "news-04ad7401bdeb",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2027-01-02T10:00:00.000Z",
+        "title_en": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "title_zh": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "title_display": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "summary_zh": "摘要信息较少，建议阅读原文：Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "summary_display": "摘要信息较少，建议阅读原文：Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "tags": [],
+        "score": 88,
+        "category": "ai",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+          "信息来源：InfoQ 中文（2027/1/2）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-e1d8143478ea",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2027-01-01T11:00:00.000Z",
+        "title_en": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+        "title_zh": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+        "title_display": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+        "summary_zh": "摘要信息较少，建议阅读原文：Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+        "summary_display": "摘要信息较少，建议阅读原文：Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+        "tags": [],
+        "score": 77.48,
+        "category": "ai",
+        "confidence_score": 86,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：智能体。",
+        "highlights_zh": [
+          "核心主题：Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+          "信息来源：InfoQ 中文（2027/1/1）",
+          "入选说明：命中栏目关键词：智能体。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-442ed453559f",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2027/01/520618.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2027-01-01T08:24:00.000Z",
+        "title_en": "把AI训疯的研究，顶会ICLR给全满分",
+        "title_zh": "把AI训疯的研究，顶会ICLR给全满分",
+        "title_display": "把AI训疯的研究，顶会ICLR给全满分",
+        "summary_zh": "摘要信息较少，建议阅读原文：把AI训疯的研究，顶会ICLR给全满分",
+        "summary_display": "摘要信息较少，建议阅读原文：把AI训疯的研究，顶会ICLR给全满分",
+        "tags": [
+          "资讯"
+        ],
+        "score": 75.92,
+        "category": "ai",
+        "confidence_score": 85,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：把AI训疯的研究，顶会ICLR给全满分",
+          "信息来源：量子位（2027/1/1）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source"
+        ]
+      },
+      {
+        "id": "news-72455508e627",
+        "type": "news",
+        "source_name": "量子位",
+        "source_url": "https://www.qbitai.com/2027/01/520518.html",
+        "source_tier": "tech_media",
+        "source_group": "qbitai",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2027-01-01T07:35:00.000Z",
+        "title_en": "OpenAI也在偷偷回传用户隐私数据……",
+        "title_zh": "OpenAI也在偷偷回传用户隐私数据……",
+        "title_display": "OpenAI也在偷偷回传用户隐私数据……",
+        "summary_zh": "摘要信息较少，建议阅读原文：OpenAI也在偷偷回传用户隐私数据……",
+        "summary_display": "摘要信息较少，建议阅读原文：OpenAI也在偷偷回传用户隐私数据……",
+        "tags": [
+          "资讯"
+        ],
+        "score": 75.43,
+        "category": "ai",
+        "confidence_score": 84,
+        "confidence_level": "medium",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：OpenAI也在偷偷回传用户隐私数据……",
+          "信息来源：量子位（2027/1/1）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source",
+          "borderline"
+        ]
+      },
+      {
+        "id": "news-dbded3912ec0",
+        "type": "news",
+        "source_name": "InfoQ 中文",
+        "source_url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP",
+        "source_tier": "tech_media",
+        "source_group": "infoq",
+        "allowed_categories": [
+          "ai"
+        ],
+        "published_at": "2027-01-01T00:12:00.000Z",
+        "title_en": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+        "title_zh": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+        "title_display": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+        "summary_zh": "摘要信息较少，建议阅读原文：2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+        "summary_display": "摘要信息较少，建议阅读原文：2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+        "tags": [],
+        "score": 71,
+        "category": "ai",
+        "confidence_score": 80,
+        "confidence_level": "medium",
+        "selection_reason": "命中栏目关键词：AI。",
+        "highlights_zh": [
+          "核心主题：2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+          "信息来源：InfoQ 中文（2027/1/1）",
+          "入选说明：命中栏目关键词：AI。"
+        ],
+        "quality_flags": [
+          "weak_summary",
+          "supplemental_source",
+          "borderline"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "news-cdab9f30ed78",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2027/01-02/10758800.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2027-01-01T22:41:45.000Z",
+        "title_en": "“忽悠人”的医疗保健品广告真假难辨 律师建议：用AI等技术加强监测",
+        "title_zh": "“忽悠人”的医疗保健品广告真假难辨 律师建议：用AI等技术加强监测",
+        "title_display": "“忽悠人”的医疗保健品广告真假难辨 律师建议：用AI等技术加强监测",
+        "summary_zh": "摘要信息较少，建议阅读原文：“忽悠人”的医疗保健品广告真假难辨 律师建议：用AI等技术加强监测",
+        "summary_display": "摘要信息较少，建议阅读原文：“忽悠人”的医疗保健品广告真假难辨 律师建议：用AI等技术加强监测",
+        "tags": [],
+        "score": 92.5,
+        "category": "society",
+        "confidence_score": 97,
+        "confidence_level": "high",
+        "selection_reason": "命中栏目关键词：医疗。",
+        "highlights_zh": [
+          "核心主题：“忽悠人”的医疗保健品广告真假难辨 律师建议：用AI等技术加强监测",
+          "信息来源：中新网社会（2027/1/1）",
+          "入选说明：命中栏目关键词：医疗。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-e6f5f116fe2f",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2027/01-02/10758886.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2027-01-02T04:17:28.000Z",
+        "title_en": "全球跨入2027 世界各地民众有什么新年愿望？",
+        "title_zh": "全球跨入2027 世界各地民众有什么新年愿望？",
+        "title_display": "全球跨入2027 世界各地民众有什么新年愿望？",
+        "summary_zh": "摘要信息较少，建议阅读原文：全球跨入2027 世界各地民众有什么新年愿望？",
+        "summary_display": "摘要信息较少，建议阅读原文：全球跨入2027 世界各地民众有什么新年愿望？",
+        "tags": [],
+        "score": 87.85,
+        "category": "society",
+        "confidence_score": 93,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：全球跨入2027 世界各地民众有什么新年愿望？",
+          "信息来源：中新网社会（2027/1/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": [
+          "weak_summary"
+        ]
+      },
+      {
+        "id": "news-09ad879b1823",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2027/01-02/10758876.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2027-01-02T02:37:50.000Z",
+        "title_en": "元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴",
+        "title_zh": "元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴",
+        "title_display": "元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴",
+        "summary_zh": "中新网南昌1月2日电 题：元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴",
+        "summary_display": "中新网南昌1月2日电 题：元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴",
+        "tags": [],
+        "score": 86.86,
+        "category": "society",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴",
+          "信息来源：中新网社会（2027/1/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-5b6d28ba63df",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2027/01-02/10758865.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2027-01-02T02:12:30.000Z",
+        "title_en": "四川泸州市泸县发生4.2级地震 暂未收到伤损报告",
+        "title_zh": "四川泸州市泸县发生4.2级地震 暂未收到伤损报告",
+        "title_display": "四川泸州市泸县发生4.2级地震 暂未收到伤损报告",
+        "summary_zh": "中新社成都1月2日电 (记者 岳依桐)2027年1月2日7时45分，四川省泸州市泸县发生4.2级地震。据泸县县委宣传部消息，目前当地暂未收到伤损报告，民众生活一切如常。",
+        "summary_display": "中新社成都1月2日电 (记者 岳依桐)2027年1月2日7时45分，四川省泸州市泸县发生4.2级地震。据泸县县委宣传部消息，目前当地暂未收到伤损报告，民众生活一切如常。",
+        "tags": [],
+        "score": 86.6,
+        "category": "society",
+        "confidence_score": 92,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：四川泸州市泸县发生4.2级地震 暂未收到伤损报告",
+          "信息来源：中新网社会（2027/1/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      },
+      {
+        "id": "news-58b625d46668",
+        "type": "news",
+        "source_name": "中新网社会",
+        "source_url": "https://www.chinanews.com.cn/sh/2027/01-02/10758850.shtml",
+        "source_tier": "mainstream",
+        "source_group": "chinanews",
+        "allowed_categories": [
+          "society"
+        ],
+        "published_at": "2027-01-02T01:53:19.000Z",
+        "title_en": "贵州石阡：九村众筹办刨汤宴 百桌千人热闹过元旦",
+        "title_zh": "贵州石阡：九村众筹办刨汤宴 百桌千人热闹过元旦",
+        "title_display": "贵州石阡：九村众筹办刨汤宴 百桌千人热闹过元旦",
+        "summary_zh": "中新网贵州石阡1月2日电 (黎祖艳 钱昌江 杨佳骏)元旦假期首日，贵州省石阡县村味广场暖意融融，一场百桌千人刨汤宴热闹开席。与以往一户一寨自办刨汤不同，这场宴席由甘溪乡九个村共同举办，大家自发众筹食材，围坐共享热气腾腾的刨汤，在浓浓烟火气与邻里温情中欢度元旦假期。",
+        "summary_display": "中新网贵州石阡1月2日电 (黎祖艳 钱昌江 杨佳骏)元旦假期首日，贵州省石阡县村味广场暖意融融，一场百桌千人刨汤宴热闹开席。与以往一户一寨自办刨汤不同，这场宴席由甘溪乡九个村共同举办，大家自发众筹食材，围坐共享热气腾腾的刨汤，在浓浓烟火气与邻里温情中欢度元旦假期。",
+        "tags": [],
+        "score": 86.41,
+        "category": "society",
+        "confidence_score": 91,
+        "confidence_level": "high",
+        "selection_reason": "来源与内容均满足栏目过滤规则。",
+        "highlights_zh": [
+          "核心主题：贵州石阡：九村众筹办刨汤宴 百桌千人热闹过元旦",
+          "信息来源：中新网社会（2027/1/2）",
+          "入选说明：来源与内容均满足栏目过滤规则。"
+        ],
+        "quality_flags": []
+      }
+    ]
+  },
+  "papers": [
+    {
+      "id": "paper-49591489e57e",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2027-01-02T11:00:00.000Z",
+      "title_en": "AI 系统测试：新场景下的同源技术",
+      "title_zh": "AI 系统测试：新场景下的同源技术",
+      "title_display": "AI 系统测试：新场景下的同源技术",
+      "summary_zh": "摘要信息较少，建议阅读原文：AI 系统测试：新场景下的同源技术",
+      "summary_display": "摘要信息较少，建议阅读原文：AI 系统测试：新场景下的同源技术",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：AI 系统测试：新场景下的同源技术",
+        "关键内容：摘要信息较少，建议阅读原文：AI 系统测试：新场景下的同源技术",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-04ad7401bdeb",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2027-01-02T10:00:00.000Z",
+      "title_en": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "title_zh": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "title_display": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "summary_zh": "摘要信息较少，建议阅读原文：Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "summary_display": "摘要信息较少，建议阅读原文：Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "tags": [],
+      "score": 96,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "关键内容：摘要信息较少，建议阅读原文：Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-b665321b1e5f",
+      "type": "paper",
+      "source_name": "量子位",
+      "source_url": "https://www.qbitai.com/2027/01/520632.html",
+      "source_tier": "tech_media",
+      "source_group": "qbitai",
+      "allowed_categories": [],
+      "published_at": "2027-01-01T14:33:22.000Z",
+      "title_en": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "title_zh": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "title_display": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "summary_zh": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "summary_display": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "tags": [
+        "资讯",
+        "爱思科技"
+      ],
+      "score": 87.61,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+        "关键内容：全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": []
+    },
+    {
+      "id": "paper-18daa035bd99",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2027-01-01T12:00:00.000Z",
+      "title_en": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "title_zh": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "title_display": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "summary_zh": "摘要信息较少，建议阅读原文：深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "summary_display": "摘要信息较少，建议阅读原文：深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "tags": [],
+      "score": 86.08,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+        "关键内容：摘要信息较少，建议阅读原文：深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    },
+    {
+      "id": "paper-e1d8143478ea",
+      "type": "paper",
+      "source_name": "InfoQ 中文",
+      "source_url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d",
+      "source_tier": "tech_media",
+      "source_group": "infoq",
+      "allowed_categories": [],
+      "published_at": "2027-01-01T11:00:00.000Z",
+      "title_en": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "title_zh": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "title_display": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "summary_zh": "摘要信息较少，建议阅读原文：Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "summary_display": "摘要信息较少，建议阅读原文：Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "tags": [],
+      "score": 85.48,
+      "category": "paper",
+      "confidence_score": 86,
+      "confidence_level": "high",
+      "selection_reason": "来自中文技术资讯源，按时效与可读性入选。",
+      "highlights_zh": [
+        "研究主题：Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+        "关键内容：摘要信息较少，建议阅读原文：Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+        "阅读建议：优先关注方法创新点、实验设置与可复现性。"
+      ],
+      "quality_flags": [
+        "weak_summary"
+      ]
+    }
+  ],
+  "coverage": {
+    "overall_status": "healthy",
+    "category_coverage": {
+      "technology": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "finance": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "world": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "ai": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      },
+      "society": {
+        "available": 5,
+        "target": 5,
+        "ratio": 1,
+        "status": "full"
+      }
+    },
+    "papers": {
+      "available": 5,
+      "min_target": 3,
+      "max_target": 5,
+      "status": "healthy"
+    }
+  },
+  "quality": {
+    "sourceFailures": [
+      {
+        "source": "36氪",
+        "category": "news",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "36氪",
+        "category": "paper",
+        "reason": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      }
+    ],
+    "generatedBy": "pipeline-v2.0-tiered-quality",
+    "quality_version": "2.0",
+    "boundary_item_count": 2,
+    "weak_summary_count": 14,
+    "medium_confidence_count": 2,
+    "category_quality": {
+      "technology": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 3,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "finance": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "world": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 0,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      },
+      "ai": {
+        "item_count": 5,
+        "medium_confidence_count": 2,
+        "weak_summary_count": 5,
+        "borderline_count": 2,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 5
+      },
+      "society": {
+        "item_count": 5,
+        "medium_confidence_count": 0,
+        "weak_summary_count": 2,
+        "borderline_count": 0,
+        "duplicate_cluster_count": 0,
+        "supplemental_count": 0
+      }
+    },
+    "paper_quality": {
+      "item_count": 5,
+      "medium_confidence_count": 0,
+      "weak_summary_count": 4,
+      "borderline_count": 0,
+      "duplicate_cluster_count": 0,
+      "supplemental_count": 0
+    }
+  },
+  "stats": {
+    "news_total": 25,
+    "paper_total": 5,
+    "news_counts": {
+      "technology": 5,
+      "finance": 5,
+      "world": 5,
+      "ai": 5,
+      "society": 5
+    },
+    "source_failure_count": 2
+  }
+}
